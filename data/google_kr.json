@@ -1,225 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-11-29T02:37:15+00:00",
+  "fetched_at": "2026-11-29T10:57:48+00:00",
   "items": [
     {
-      "title": "반도체산업",
-      "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261128000200003"
-        },
-        {
-          "title": "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261127_0003886673"
-        },
-        {
-          "title": "전남광주 광산구, 청소년 반도체 체험 캠프 운영…진로 탐색 지원",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/gwangju-jeonnam/6368767"
-        }
-      ]
-    },
-    {
-      "title": "휴스턴 대 필라데피아",
-      "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
-        },
-        {
-          "title": "LeBron James, Joel Embiid to sit Saturday's game against Rockets",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/news/lebron-james-joel-embiid-out-with-injury-management"
-        },
-        {
-          "title": "LeBron, Embiid, Brown among several Sixers out vs. Rockets",
-          "source": "Liberty Ballers",
-          "url": "https://www.libertyballers.com/76ers-injury-report/102952/sixers-injury-report-lebron-james-joel-embiid-jaylen-brown-rockets"
-        }
-      ]
-    },
-    {
-      "title": "고우석",
-      "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "고우석 손가락 골절 숨기고 던졌다, 대체 왜…속구 134km 찍고서야 멈췄다, 너무 간절해서",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022309"
-        },
-        {
-          "title": "\"ML 3년 결코 아깝지 않아\"…고우석 \"수건으로 쉐도우 피칭하다 손가락 골절→성격상 숨겨야 했다\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-11-27/202611280100173090016102"
-        },
-        {
-          "title": "“韓돌아가겠다는 얘기를 한번도 한 적이 없는데…” 고우석 3년의 마이너 생활, 야구인생에 피와 살이 됐던 시간",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026112811282539971"
-        }
-      ]
-    },
-    {
-      "title": "수도권 전철 1호선",
-      "approx_traffic": "1000+",
-      "published": "Sat, 28 Nov 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "철도노조 준법투쟁 첫 주말…“큰 불편 없어”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725252"
-        },
-        {
-          "title": "밤샘 교섭 끝에 넘긴 고비…서울 지하철 노사는 왜 매년 맞서나[대중교통 분쟁②]",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261127_0003886873"
-        },
-        {
-          "title": "1부 오늘의 주요뉴스",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869234_37012.html"
-        }
-      ]
-    },
-    {
-      "title": "산불",
-      "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6869374_36918.html"
-        },
-        {
-          "title": "경주·인천서 산불...강한 바람 진화 어려움 겪기도",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0115_202611291058027883"
-        },
-        {
-          "title": "강풍 속 경주 산불…7시간여 만에 주불 진화(종합2보)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129018500053"
-        }
-      ]
-    },
-    {
-      "title": "안형일",
+      "title": "유지애",
       "approx_traffic": "200+",
-      "published": "Sat, 28 Nov 2026 17:20:00 -0800",
+      "published": "Sun, 29 Nov 2026 01:50:00 -0800",
       "news": [
         {
-          "title": "1958년부터 35년간 오페라 주역…원로 테너 안형일 별세",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20240220126700505"
+          "title": "\"저 오늘 결혼해요\"…곽시양♥유지애, 웨딩화보 공개하고 큰절 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/28/2026112819095924141"
         },
         {
-          "title": "‘황금 트럼펫’ 테너 안형일 100세 별세",
+          "title": "'러블리즈 찐팬' 노브레인 이성우, 유지애♥곽시양 결혼식 축가..\"다음은 누구?\"",
           "source": "조선일보",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/11/29/NUHDNQLLORBLDG6IGRSK5B3VLE/"
+          "url": "https://www.chosun.com/entertainments/music/2026/11/29/GU3TOZLCMFRDMMRWGZRTSNJZGQ/"
         },
         {
-          "title": "1958년 데뷔한 '한국 성악가 대부'…안형일 테너 별세",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261129_0003887483"
+          "title": "'곽시양♥' 유지애, 결혼식서 웨딩드레스 입은 모습 공개…\"현모양처 꿈 이루길\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6369340"
         }
       ]
     },
     {
-      "title": "김가연",
-      "approx_traffic": "100+",
-      "published": "Sat, 28 Nov 2026 17:10:00 -0800",
+      "title": "치지직컵 2026",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 01:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "꿈꾸던 어른이 되었나요",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 01:40:00 -0800",
       "news": [
         {
-          "title": "“엉터리 옷 한복인 양” 김가연, 경복궁 한복 대여점 ‘공개 저격’",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202611281503003"
+          "title": "해외서는 ‘퇴출’, 국내서는 ‘차트 1위’···쏟아지는 AI 음악에 고심 깊어진 플랫폼들",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611291451001"
         },
         {
-          "title": "\"임금님 옷에 갓이라니\"…경복궁 찾은 김가연 '소신 발언'",
+          "title": "'꿈꾸던 어른이' 2주째 음원차트 정상…저작권료는 0원",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867488"
+        },
+        {
+          "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/music/2026/11/29/MZRWGOBSHA3DON3BMYYDMNRRMY/"
+        }
+      ]
+    },
+    {
+      "title": "김기인",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 01:10:00 -0800",
+      "news": [
+        {
+          "title": "[오피셜] 한화생명, 2027시즌 마지막 퍼즐 ‘커리어’ 영입… 1군 로스터 완성",
+          "source": "OSEN",
+          "url": "https://www.osen.co.kr/article/G1112916516"
+        },
+        {
+          "title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2222565"
+        },
+        {
+          "title": "결승서 한화생명 꺾은 그 듀오...기인·캐니언 한화생명행",
+          "source": "게임와이",
+          "url": "https://www.gamey.kr/news/articleView.html?idxno=3019981"
+        }
+      ]
+    },
+    {
+      "title": "종합부동산세",
+      "approx_traffic": "1000+",
+      "published": "Sun, 29 Nov 2026 01:00:00 -0800",
+      "news": [
+        {
+          "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026112860987"
+          "url": "https://www.hankyung.com/article/202611296957i"
         },
         {
-          "title": "‘임요한♥’ 김가연, ‘경복궁 한복’에 소신 발언..“이상한 것 많아, 자각할 필요 有” (게임부부)",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/ME4WEOJTMY2TSNZZME4TANTDG4/"
+          "title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060"
+        },
+        {
+          "title": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447066"
         }
       ]
     },
     {
-      "title": "대리모",
+      "title": "england vs australia",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 01:00:00 -0800",
+      "news": [
+        {
+          "title": "Australia vs England, fourth T20, Sydney Cricket Ground",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/live-blog/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win"
+        },
+        {
+          "title": "Billy Stanlake: Aneurin Donald and Phil Salt make history as first Wales-born England opening pair",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/8385320/"
+        },
+        {
+          "title": "AUS vs ENG, 4th T20I, England tour of Australia, 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/live-cricket-scores/151363/eng-vs-aus-4th-t20i-england-tour-of-australia-2026"
+        }
+      ]
+    },
+    {
+      "title": "서우",
       "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 17:00:00 -0800",
+      "published": "Sun, 29 Nov 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "대리모 출산에 탈세 논란…연예계 퇴출된 유명 여배우가 5년만에 전한 근황",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12220644"
+          "title": "'7년 공백' 서우, 갑작스런 사과 \"보기 불편할 수 있다\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261128_0003887310"
         },
         {
-          "title": "중국 배우 정솽 근황 전해…대리모 논란 처음 입장 밝혀 : 연예",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1129426"
+          "title": "‘7년째 활동중단’ 서우, 반전 근황…“보기 불편하실 수도 있다”",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10952638"
         },
         {
-          "title": "정솽은 실수를 인정하며 미국에서의 삶이 쉽지 않다고 털어놓았다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/trinh-sang-thua-nhan-mac-sai-lam-he-lo-cuoc-song-khong-de-dang-tai-my"
+          "title": "서우, 7년째 공백기 중 갑작스런 사과 왜?..\"보기 불편하실 수 있어\"[핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/GQ2GMZDGGU4TMMBUG4ZTQMBQMM/"
         }
       ]
     },
     {
-      "title": "논술",
+      "title": "당뇨병",
+      "approx_traffic": "10000+",
+      "published": "Sun, 29 Nov 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "“혈당 높은 사람은 무조건 끊어라”… 당뇨병 부르는 ‘최악의 음식’ 5가지",
+          "source": "헬스조선",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701994.html"
+        },
+        {
+          "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261128504260?OutUrl=google"
+        },
+        {
+          "title": "생존의 단서 블랙박스 39회",
+          "source": "채널A",
+          "url": "https://ichannela.com/program/clip/000000561979.do"
+        }
+      ]
+    },
+    {
+      "title": "persita vs persib bandung",
       "approx_traffic": "500+",
-      "published": "Sat, 28 Nov 2026 16:50:00 -0800",
+      "published": "Sun, 29 Nov 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "'AI 커닝'에 토익도 비상...안경 전수검사·금속탐지기 운용",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202611291008319367"
+          "title": "Link Live Streaming Persita vs Persib di Super League 2026/2027",
+          "source": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/olahraga/20261128152243-142-1432685/link-live-streaming-persita-vs-persib-di-super-league-2026-2027"
         },
         {
-          "title": "부산대 논술고사서 전자기기 2건 적발",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725330"
+          "title": "Polsek Legok Monitor Keberangkatan 46 Suporter Persita LBV Legok Raya Menuju Banten International Stadium",
+          "source": "Kicaunews",
+          "url": "https://kicaunews.com/2026/11/29/polsek-legok-monitor-keberangkatan-46-suporter-persita-lbv-legok-raya-menuju-banten-international-stadium/"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129021000011"
+          "title": "Gol Telat Hokky Caraka Buyarkan Keunggulan Persib di Babak Pertama",
+          "source": "Jakarta Review",
+          "url": "https://jakrev.com/olahraga/gol-telat-hokky-caraka-buyarkan-keunggulan-persib-di-babak-pertama/"
         }
       ]
     },
     {
-      "title": "엘에이 fc 대 세인트루이스 시티 sc",
-      "approx_traffic": "50000+",
-      "published": "Sat, 28 Nov 2026 16:40:00 -0800",
+      "title": "함익병",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "Son Heung-min Faces Jeong Sang-bin in Crucial MLS Playoff Clash",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/sports-en/2026/11/29/C2JUUBKNABDSBLNOT5T32N5X4I/"
+          "title": "함익병, 아내 몰래 여자들과 2박3일 일본여행 계획 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908572142829"
         },
         {
-          "title": "LAFC vs St. Louis City: Lineups, Prediction, Odds & Bet Builder Tip",
-          "source": "WhoScored.com",
-          "url": "https://www.whoscored.com/articles/Rtay-JQyZkKzHRR9-eHOzQ/show/cng111-20261128-lafc-vs-st-louis-city-prediction-1795887427"
+          "title": "“남편 함익병, 나 몰래 女아나운서와 일본行” 아내의 폭로",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11634830"
         },
         {
-          "title": "\"Son Heung-min's presence was almost nonexistent, and if this continues, it will be the end...\" MLS Office Delivers \"Cold-Hearted Blow\" in Official Preview",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/en/sports/2026/11/27/2026112708524741334"
+          "title": "강미형 \"남편 함익병, 나 몰래 여자와 日 여행 떠나\"…서운함 폭발",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6369323"
         }
       ]
     }
