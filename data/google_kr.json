@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-11-29T10:57:48+00:00",
+  "fetched_at": "2026-11-29T19:12:38+00:00",
   "items": [
     {
-      "title": "유지애",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 01:50:00 -0800",
+      "title": "호펜하임 대 아우크스부르크",
+      "approx_traffic": "100+",
+      "published": "Sun, 29 Nov 2026 09:40:00 -0800",
       "news": [
         {
-          "title": "\"저 오늘 결혼해요\"…곽시양♥유지애, 웨딩화보 공개하고 큰절 - 머니투데이",
+          "title": "German President Steinmeier arrives in Kenya for talks with Ruto",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630"
+        },
+        {
+          "title": "Licensable picture: 1899 Hoffenheim vs. FC Augsburg",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/1899-hoffenheim-vs-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjlYOTlYNDI3MTc4"
+        },
+        {
+          "title": "Kenyans working in Germany increase by 2,500 in two years, Ruto says",
+          "source": "The Standard",
+          "url": "https://www.standardmedia.co.ke/article/2001563010/kenyans-working-in-germany-increase-by-2-500-in-two-years-ruto-says"
+        }
+      ]
+    },
+    {
+      "title": "f1",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Antonelli wins Qatar GP as car damage denies Russell",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        },
+        {
+          "title": "F1 2026 Qatar Grand Prix race result",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/"
+        },
+        {
+          "title": "George Russell resigned after the Qatar GP: \"I'm looking forward to next year.\"",
+          "source": "https://www.autohebdof1.com/",
+          "url": "https://www.autohebdof1.com/news/f1/George-Russell--fatalistic-after-the-Qatar-GP--I%27m-eagerly-awaiting-next-year..html"
+        }
+      ]
+    },
+    {
+      "title": "la liga",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Deportivo de A Coruna vs Barcelona Confirmed Lineups",
+          "source": "WhoScored.com",
+          "url": "https://www.whoscored.com/news/kZ1byApc-UWzvTT_g_2w5w/show/cng112-20261129-deportivo-de-a-coruna-vs-barcelona-confirmed-lineup-1795961833"
+        },
+        {
+          "title": "Dani Olmo hails Pedri: \"He is the complete player\"",
+          "source": "BeSoccer Livescore",
+          "url": "https://www.besoccer.com/new/dani-olmo-hails-pedri-he-is-the-complete-player-1444423"
+        },
+        {
+          "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+        }
+      ]
+    },
+    {
+      "title": "라리가",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "라리가 우승 향방, 12월 3일 갈린다",
+          "source": "주간동아",
+          "url": "https://weekly.donga.com/List/article/all/11/6479596/1"
+        },
+        {
+          "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/11/29/GA2GMNJZGFSGKZTEMEYDONJSMQ/"
+        },
+        {
+          "title": "레알 마드리드의 굴욕적인 하루, 이강인에게 순위 밀리고 벨링엄은 다이빙하다 퇴장...알라베스에 1-2 충격패→리그 3위 추락 - 머니투데이",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/28/2026112819095924141"
-        },
-        {
-          "title": "'러블리즈 찐팬' 노브레인 이성우, 유지애♥곽시양 결혼식 축가..\"다음은 누구?\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/music/2026/11/29/GU3TOZLCMFRDMMRWGZRTSNJZGQ/"
-        },
-        {
-          "title": "'곽시양♥' 유지애, 결혼식서 웨딩드레스 입은 모습 공개…\"현모양처 꿈 이루길\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6369340"
+          "url": "https://www.mt.co.kr/sports/2026/11/29/202611290945775293O"
         }
       ]
     },
     {
-      "title": "치지직컵 2026",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 01:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "꿈꾸던 어른이 되었나요",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 01:40:00 -0800",
+      "title": "아스날",
+      "approx_traffic": "2000+",
+      "published": "Sun, 29 Nov 2026 08:40:00 -0800",
       "news": [
         {
-          "title": "해외서는 ‘퇴출’, 국내서는 ‘차트 1위’···쏟아지는 AI 음악에 고심 깊어진 플랫폼들",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611291451001"
+          "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
+          "source": "Manchester City FC",
+          "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398"
         },
         {
-          "title": "'꿈꾸던 어른이' 2주째 음원차트 정상…저작권료는 0원",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867488"
+          "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202611280937003"
         },
         {
-          "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/music/2026/11/29/MZRWGOBSHA3DON3BMYYDMNRRMY/"
+          "title": "5연속 무승→경기장에서 분노 폭발! 부쩍 화 많아진 홀란드 감싼 마레스카 감독, \"지면 화나는 건 당연한 일\"",
+          "source": "Your Field",
+          "url": "https://yourfield.nexon.com/today/view/2025052909553739381?type=all"
         }
       ]
     },
     {
-      "title": "김기인",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "[오피셜] 한화생명, 2027시즌 마지막 퍼즐 ‘커리어’ 영입… 1군 로스터 완성",
-          "source": "OSEN",
-          "url": "https://www.osen.co.kr/article/G1112916516"
-        },
-        {
-          "title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
-          "source": "www.xportsnews.com",
-          "url": "https://www.xportsnews.com/article/2222565"
-        },
-        {
-          "title": "결승서 한화생명 꺾은 그 듀오...기인·캐니언 한화생명행",
-          "source": "게임와이",
-          "url": "https://www.gamey.kr/news/articleView.html?idxno=3019981"
-        }
-      ]
-    },
-    {
-      "title": "종합부동산세",
+      "title": "arsenal vs man city",
       "approx_traffic": "1000+",
-      "published": "Sun, 29 Nov 2026 01:00:00 -0800",
+      "published": "Sun, 29 Nov 2026 07:50:00 -0800",
       "news": [
         {
-          "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611296957i"
+          "title": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
         },
         {
-          "title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060"
+          "title": "Arteta makes claim about potential City sanctions",
+          "source": "Daily Cannon",
+          "url": "https://dailycannon.com/2026/11/arteta-arsenal-city-charges/"
         },
         {
-          "title": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447066"
+          "title": "Premier League - Arsenal v Manchester City",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/premier-league-arsenal-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxRFZMUVY"
         }
       ]
     },
     {
-      "title": "england vs australia",
+      "title": "피에르에므리크 오바메양",
       "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 01:00:00 -0800",
+      "published": "Sun, 29 Nov 2026 07:40:00 -0800",
       "news": [
         {
-          "title": "Australia vs England, fourth T20, Sydney Cricket Ground",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/live-blog/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win"
+          "title": "Pierre-Emerick Aubameyang slots in the goal for Deportivo La Coruña",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50633266/pierre-emerick-aubameyang-slots-goal-deportivo-la-coruna"
         },
         {
-          "title": "Billy Stanlake: Aneurin Donald and Phil Salt make history as first Wales-born England opening pair",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/8385320/"
+          "title": "Aubameyang Sets LaLiga Record Against Former Club Barcelona",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/aubameyang-laliga-record-barcelona"
         },
         {
-          "title": "AUS vs ENG, 4th T20I, England tour of Australia, 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/151363/eng-vs-aus-4th-t20i-england-tour-of-australia-2026"
+          "title": "Aubameyang dances on Barcelona's ruins and breaks a historic record",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/aubameyang-dances-on-barcelona-s-ruins-and-breaks-a-historic-record/bltb373f5714ea4405e"
         }
       ]
     },
     {
-      "title": "서우",
-      "approx_traffic": "500+",
-      "published": "Sun, 29 Nov 2026 00:30:00 -0800",
+      "title": "바르셀로나",
+      "approx_traffic": "5000+",
+      "published": "Sun, 29 Nov 2026 07:30:00 -0800",
       "news": [
         {
-          "title": "'7년 공백' 서우, 갑작스런 사과 \"보기 불편할 수 있다\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261128_0003887310"
+          "title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129007100007"
         },
         {
-          "title": "‘7년째 활동중단’ 서우, 반전 근황…“보기 불편하실 수도 있다”",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10952638"
+          "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/11/29/MVSDINTEGJTDKNBRGZRDEZBSMQ/"
         },
         {
-          "title": "서우, 7년째 공백기 중 갑작스런 사과 왜?..\"보기 불편하실 수 있어\"[핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/GQ2GMZDGGU4TMMBUG4ZTQMBQMM/"
-        }
-      ]
-    },
-    {
-      "title": "당뇨병",
-      "approx_traffic": "10000+",
-      "published": "Sun, 29 Nov 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "“혈당 높은 사람은 무조건 끊어라”… 당뇨병 부르는 ‘최악의 음식’ 5가지",
-          "source": "헬스조선",
-          "url": "https://health.chosun.com/site/data/html_dir/2026/11/27/2026112701994.html"
-        },
-        {
-          "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261128504260?OutUrl=google"
-        },
-        {
-          "title": "생존의 단서 블랙박스 39회",
-          "source": "채널A",
-          "url": "https://ichannela.com/program/clip/000000561979.do"
-        }
-      ]
-    },
-    {
-      "title": "persita vs persib bandung",
-      "approx_traffic": "500+",
-      "published": "Sun, 29 Nov 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "Link Live Streaming Persita vs Persib di Super League 2026/2027",
-          "source": "CNN Indonesia",
-          "url": "https://www.cnnindonesia.com/olahraga/20261128152243-142-1432685/link-live-streaming-persita-vs-persib-di-super-league-2026-2027"
-        },
-        {
-          "title": "Polsek Legok Monitor Keberangkatan 46 Suporter Persita LBV Legok Raya Menuju Banten International Stadium",
-          "source": "Kicaunews",
-          "url": "https://kicaunews.com/2026/11/29/polsek-legok-monitor-keberangkatan-46-suporter-persita-lbv-legok-raya-menuju-banten-international-stadium/"
-        },
-        {
-          "title": "Gol Telat Hokky Caraka Buyarkan Keunggulan Persib di Babak Pertama",
-          "source": "Jakarta Review",
-          "url": "https://jakrev.com/olahraga/gol-telat-hokky-caraka-buyarkan-keunggulan-persib-di-babak-pertama/"
-        }
-      ]
-    },
-    {
-      "title": "함익병",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "함익병, 아내 몰래 여자들과 2박3일 일본여행 계획 - 머니투데이",
+          "title": "'드디어 터졌다' 이강인, 무려 11경기 만에 득점포→스페인 현지 모처럼 극찬 \"스스로 만든 골\" - 머니투데이",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908572142829"
+          "url": "https://www.mt.co.kr/sports/2026/11/29/2026112910000658958"
+        }
+      ]
+    },
+    {
+      "title": "김재윤",
+      "approx_traffic": "100+",
+      "published": "Sun, 29 Nov 2026 07:00:00 -0800",
+      "news": [
+        {
+          "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370"
         },
         {
-          "title": "“남편 함익병, 나 몰래 女아나운서와 일본行” 아내의 폭로",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11634830"
+          "title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658"
         },
         {
-          "title": "강미형 \"남편 함익병, 나 몰래 여자와 日 여행 떠나\"…서운함 폭발",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6369323"
+          "title": "평생을 기다린 세이브왕, 딸 축하로 최고 행복했던 '아빠 김재윤' [잠실 현장]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/11/26/GBRDCOJSGNSTIMRYGY4DGZBWMY/"
+        }
+      ]
+    },
+    {
+      "title": "크리스탈 팰리스",
+      "approx_traffic": "100+",
+      "published": "Sun, 29 Nov 2026 07:00:00 -0800",
+      "news": [
+        {
+          "title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129017900007"
+        },
+        {
+          "title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O"
+        },
+        {
+          "title": "\"맨유라는 이름이 강등 막아주지 않아\" 포체티노의 충격 발언...리그 19위 추락에 선수단 겨냥 \"생각부터 바꿔라\" 일갈",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/11/29/GZSTKMJQGEYDSNDDMVRTQYLGME/"
         }
       ]
     }
