@@ -1,204 +1,215 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-11-30T01:21:44+00:00",
+  "fetched_at": "2026-11-30T10:35:13+00:00",
   "items": [
     {
-      "title": "부산 도시철도",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 16:10:00 -0800",
+      "title": "채영인",
+      "approx_traffic": "100+",
+      "published": "Mon, 30 Nov 2026 01:20:00 -0800",
       "news": [
         {
-          "title": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
-          "source": "아시아경제",
-          "url": "https://www.asiae.co.kr/article/2026113009123922754"
-        },
-        {
-          "title": "부산교통공사, 마술 공연으로 승강기 안전수칙 실천 유도",
-          "source": "중도일보",
-          "url": "https://m.joongdo.co.kr/view.php?key=20261130010010173"
-        },
-        {
-          "title": "부산교통공사, ‘승강기 안전 스토리텔링 매직쇼’ 개최",
-          "source": "환경일보",
-          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=839888"
-        }
-      ]
-    },
-    {
-      "title": "대한민국 국회 법제사법위원회",
-      "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 16:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "토론토 블루제이스",
-      "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "MLB 좌완 모레혼, 불펜 최고액 1천540억원에 토론토와 5년 계약",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129012700007"
-        },
-        {
-          "title": "토론토가 미쳤어요! 1538억 역대 불펜 최고 계약, 이번 겨울 2876억 썼다 \"훌륭한 영입 성과\"",
+          "title": "‘아내의 유혹’ 채영인, 이혼했다... “95kg까지 찌고 40kg 감량”",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/11/29/MIZTQOBZGFSTSZBZMVTDKMRRGA/"
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/MNQWCZJUMMZDQMZUHBRTAN3EGM/"
         },
         {
-          "title": "추수감사절 연휴에도 멈추지 않은 FA 시장...이번주, 합의된 FA 계약 및 트레이드 총정리",
-          "source": "https://www.mlbkor.com/",
-          "url": "https://www.mlbkor.com/news/articleView.html?idxno=35555"
+          "title": "'아내의 유혹' 채영인, 7년간 은둔생활…폭식으로 95kg까지 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113008483884357"
+        },
+        {
+          "title": "'아내의 유혹' 민소희 役 채영인 \"7년 은둔했다…40㎏ 감량\"",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261130_0003889053"
         }
       ]
     },
     {
-      "title": "원자력 발전소",
-      "approx_traffic": "1000+",
-      "published": "Sun, 29 Nov 2026 15:50:00 -0800",
-      "news": [
-        {
-          "title": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026112972671"
-        },
-        {
-          "title": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611275161i"
-        },
-        {
-          "title": "우리기술, 월요일도 상승세 이어갈까…기관 수급·원전주 흐름 주목",
-          "source": "CBC뉴스",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631723"
-        }
-      ]
-    },
-    {
-      "title": "보험회사",
-      "approx_traffic": "1000+",
-      "published": "Sun, 29 Nov 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "0.80%→1.74%, 반년 만에 두 배 넘었다…보험사 연체율 끌어올린 中企대출",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=355828"
-        },
-        {
-          "title": "건설·부동산 경기 부진, 금리 상승세 영향…3분기 보험사 대출채권 연체율 '껑충' [1분 브리프]",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026113007341349217"
-        },
-        {
-          "title": "보험사 기업 부실채권비율 10년 최고…중소기업 연체율 1년 새 두 배 넘겨 By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2191468"
-        }
-      ]
-    },
-    {
-      "title": "농지",
-      "approx_traffic": "2000+",
-      "published": "Sun, 29 Nov 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "‘농지법 처분 유예’ 발의…‘거래 절벽’은?",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725493"
-        },
-        {
-          "title": "“불법이 더 유리”…농지특별법 ‘부담금 역전’ 논란",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20120368"
-        },
-        {
-          "title": "[채수환 칼럼] 갈등이 있다고 덮으면 안 된다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/culture/12220093"
-        }
-      ]
-    },
-    {
-      "title": "포티나이너스 대 시호크스",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 15:20:00 -0800",
-      "news": [
-        {
-          "title": "Mac Jones-led 49ers rally to beat Seahawks, sacking Sam Darnold 9 times in his return",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/live/49ers-seahawks-score-live-updates-stats-highlights-where-to-watch-week-12-brock-purdy-out-195739189.html"
-        },
-        {
-          "title": "NFL week 12: Niners roar back to stun Seahawks, Texans edge Ravens in OT – as it happened",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live"
-        },
-        {
-          "title": "49ers overcome Mac Jones meltdown in Week 12",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/49ers-overcome-mac-jones-meltdown-in-week-12"
-        }
-      ]
-    },
-    {
-      "title": "lg에너지솔루션",
+      "title": "헥스: 마녀왕국",
       "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 15:20:00 -0800",
+      "published": "Mon, 30 Nov 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "[빅데이터로본다] 전기제품 상장기업 2026년 11월 브랜드평판... 1위 LG에너지솔루션, 2위 삼성SDI, 3위 에코프로비엠",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807037"
-        },
-        {
-          "title": "LG에너지솔루션, 11월 전기제품 상장기업 브랜드평판 1위…삼성SDI·에코프로비엠 순",
-          "source": "빅데이터뉴스",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202611300739514661d0a8833aad_23"
-        },
-        {
-          "title": "LG에너지솔루션 브랜드평판 1위…삼성SDI·에코프로비엠과 격차",
-          "source": "핀포인트뉴스",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509370"
-        }
-      ]
-    },
-    {
-      "title": "대치동은마아파트",
-      "approx_traffic": "20000+",
-      "published": "Sun, 29 Nov 2026 15:00:00 -0800",
-      "news": [
-        {
-          "title": "서울 대치동 아파트 1층서 불…2명 사망",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725350"
-        },
-        {
-          "title": "40억대 강남 아파트도 ‘화재 사각지대’…스프링클러 없는 구축의 민낯",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261129/135111607/1"
-        },
-        {
-          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
+          "title": "디즈니 새 마녀 판타지...엔딩곡에 '리센느' 신곡",
           "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859"
+          "url": "https://www.ytn.co.kr/_ln/0106_202611280651459283"
+        },
+        {
+          "title": "'헥스: 마녀왕국' 쿠키영상 몇 개?... 리센느 참여곡 뭐길래",
+          "source": "금강일보",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196433"
+        },
+        {
+          "title": "공주 괴롭히는 ‘빌런’에서",
+          "source": "캐나다 한국일보",
+          "url": "https://www.koreatimes.net/weekly/180862"
         }
       ]
     },
     {
-      "title": "lng선",
+      "title": "우선주",
       "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 15:00:00 -0800",
+      "published": "Mon, 30 Nov 2026 00:40:00 -0800",
       "news": [
         {
-          "title": "후동중화, LNG선 12척 인도 신기록…페트로나스 물량도 따냈다",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281246339187fbbec65dfb_1"
+          "title": "특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1207963"
         },
         {
-          "title": "보니 가스 트랜스포트, 후동중화조선에 LNG 운반선 2척 추가 발주",
-          "source": "IndexBox",
-          "url": "https://www.indexbox.io/ko/blog/bonny-gas-transport-orders-two-more-lng-carriers-at-hudong-zhonghua/"
+          "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120623"
+        },
+        {
+          "title": "11월 4주차 삼성전자우 주가 14만원대 등락 마감",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288321"
+        }
+      ]
+    },
+    {
+      "title": "이기인",
+      "approx_traffic": "200+",
+      "published": "Mon, 30 Nov 2026 00:30:00 -0800",
+      "news": [
+        {
+          "title": "법관회의, ‘조희대 탄핵’ 입장 표명키로…109명중 94명 찬성",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261130/135116595/1"
+        },
+        {
+          "title": "사법부 독립-정치적 선동 사이… 여야 서로 다른 ‘민주주의 수호’",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1775681"
+        },
+        {
+          "title": "[속보]법관대표회의, ‘대법원장 탄핵 관련 사법 독립’ 안건 2건 상정",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611301642011"
+        }
+      ]
+    },
+    {
+      "title": "엔비디아 ai 칩 중국 유입에 대한 미국 정부의 대응과 최신 뉴스 알려줘",
+      "approx_traffic": "500+",
+      "published": "Mon, 30 Nov 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "Jensen Huang’s return reveals the cost of irreplaceability",
+          "source": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606"
+        }
+      ]
+    },
+    {
+      "title": "보검 매직컬2",
+      "approx_traffic": "500+",
+      "published": "Mon, 30 Nov 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "'음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011173843799"
+        },
+        {
+          "title": "'현역' 곽동연, 박보검이 잘라줬던 짧은 머리 공개…\"휴가 나가면 또 방문할 것\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6371014"
+        },
+        {
+          "title": "박보검, 첫 손님 파마 성공에 \"뭉클\"→최고 4.3% 동시간대 1위 ('보검 매직컬2')",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/MI4DEMJXG44TSZBRGQ4GGYRTGY/"
+        }
+      ]
+    },
+    {
+      "title": "두산에너 빌리티",
+      "approx_traffic": "2000+",
+      "published": "Mon, 30 Nov 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130149900003"
+        },
+        {
+          "title": "대당 ‘2000억’인데 없어서 못 판다…美 데이터센터가 쓸어가는 K-터빈",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12221590"
+        },
+        {
+          "title": "두산에너빌리티, 고양시 가스복합발전소 EPC 사업 수주",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261130172423"
+        }
+      ]
+    },
+    {
+      "title": "2028",
+      "approx_traffic": "1000+",
+      "published": "Mon, 30 Nov 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "The 2028 Democratic draft campaigns are here — and they’re gunning for a few candidates",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign"
+        },
+        {
+          "title": "Who could run for president in 2028 — and what they’ve said about it",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/2028-election/potential-2028-presidential-candidates-what-they-said-about-running-rcna610200"
+        },
+        {
+          "title": "Five Big Questions for the 2028 Presidential Race",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html"
+        }
+      ]
+    },
+    {
+      "title": "미스 유니버스 베트남",
+      "approx_traffic": "1000+",
+      "published": "Mon, 30 Nov 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026113076807"
+        },
+        {
+          "title": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202611290828293967"
+        },
+        {
+          "title": "미인대회 우승자, 왕관 빼앗겼다…단톡방 충격 대화 뭐길래",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261129165800812"
+        }
+      ]
+    },
+    {
+      "title": "문화일보",
+      "approx_traffic": "2000+",
+      "published": "Mon, 30 Nov 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "‘장관되기도 전에’…시민에게 고발당한 강유정 후보자, 왜?",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11635145"
+        },
+        {
+          "title": "출판·영상업계 \"강유정 문체장관 후보 지명 환영…업계 전문가\"(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130051451005"
+        },
+        {
+          "title": "[단독] 전세보증금 4억 신고 누락?…강유정 \"청문회서 답할 것\"",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868862"
         }
       ]
     }
