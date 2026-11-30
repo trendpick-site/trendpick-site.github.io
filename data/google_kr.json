@@ -1,225 +1,204 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-11-29T19:12:38+00:00",
+  "fetched_at": "2026-11-30T01:21:44+00:00",
   "items": [
     {
-      "title": "호펜하임 대 아우크스부르크",
+      "title": "부산 도시철도",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 16:10:00 -0800",
+      "news": [
+        {
+          "title": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
+          "source": "아시아경제",
+          "url": "https://www.asiae.co.kr/article/2026113009123922754"
+        },
+        {
+          "title": "부산교통공사, 마술 공연으로 승강기 안전수칙 실천 유도",
+          "source": "중도일보",
+          "url": "https://m.joongdo.co.kr/view.php?key=20261130010010173"
+        },
+        {
+          "title": "부산교통공사, ‘승강기 안전 스토리텔링 매직쇼’ 개최",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=839888"
+        }
+      ]
+    },
+    {
+      "title": "대한민국 국회 법제사법위원회",
       "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 09:40:00 -0800",
-      "news": [
-        {
-          "title": "German President Steinmeier arrives in Kenya for talks with Ruto",
-          "source": "Daily Nation",
-          "url": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630"
-        },
-        {
-          "title": "Licensable picture: 1899 Hoffenheim vs. FC Augsburg",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/1899-hoffenheim-vs-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjlYOTlYNDI3MTc4"
-        },
-        {
-          "title": "Kenyans working in Germany increase by 2,500 in two years, Ruto says",
-          "source": "The Standard",
-          "url": "https://www.standardmedia.co.ke/article/2001563010/kenyans-working-in-germany-increase-by-2-500-in-two-years-ruto-says"
-        }
-      ]
+      "published": "Sun, 29 Nov 2026 16:10:00 -0800",
+      "news": []
     },
     {
-      "title": "f1",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 09:30:00 -0800",
+      "title": "토론토 블루제이스",
+      "approx_traffic": "100+",
+      "published": "Sun, 29 Nov 2026 16:00:00 -0800",
       "news": [
         {
-          "title": "Antonelli wins Qatar GP as car damage denies Russell",
-          "source": "Formula 1",
-          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+          "title": "MLB 좌완 모레혼, 불펜 최고액 1천540억원에 토론토와 5년 계약",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129012700007"
         },
         {
-          "title": "F1 2026 Qatar Grand Prix race result",
-          "source": "The Race",
-          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/"
-        },
-        {
-          "title": "George Russell resigned after the Qatar GP: \"I'm looking forward to next year.\"",
-          "source": "https://www.autohebdof1.com/",
-          "url": "https://www.autohebdof1.com/news/f1/George-Russell--fatalistic-after-the-Qatar-GP--I%27m-eagerly-awaiting-next-year..html"
-        }
-      ]
-    },
-    {
-      "title": "la liga",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Deportivo de A Coruna vs Barcelona Confirmed Lineups",
-          "source": "WhoScored.com",
-          "url": "https://www.whoscored.com/news/kZ1byApc-UWzvTT_g_2w5w/show/cng112-20261129-deportivo-de-a-coruna-vs-barcelona-confirmed-lineup-1795961833"
-        },
-        {
-          "title": "Dani Olmo hails Pedri: \"He is the complete player\"",
-          "source": "BeSoccer Livescore",
-          "url": "https://www.besoccer.com/new/dani-olmo-hails-pedri-he-is-the-complete-player-1444423"
-        },
-        {
-          "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
-        }
-      ]
-    },
-    {
-      "title": "라리가",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "라리가 우승 향방, 12월 3일 갈린다",
-          "source": "주간동아",
-          "url": "https://weekly.donga.com/List/article/all/11/6479596/1"
-        },
-        {
-          "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+          "title": "토론토가 미쳤어요! 1538억 역대 불펜 최고 계약, 이번 겨울 2876억 썼다 \"훌륭한 영입 성과\"",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/11/29/GA2GMNJZGFSGKZTEMEYDONJSMQ/"
+          "url": "https://www.chosun.com/sports/world-baseball/2026/11/29/MIZTQOBZGFSTSZBZMVTDKMRRGA/"
         },
         {
-          "title": "레알 마드리드의 굴욕적인 하루, 이강인에게 순위 밀리고 벨링엄은 다이빙하다 퇴장...알라베스에 1-2 충격패→리그 3위 추락 - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/29/202611290945775293O"
+          "title": "추수감사절 연휴에도 멈추지 않은 FA 시장...이번주, 합의된 FA 계약 및 트레이드 총정리",
+          "source": "https://www.mlbkor.com/",
+          "url": "https://www.mlbkor.com/news/articleView.html?idxno=35555"
         }
       ]
     },
     {
-      "title": "아스날",
-      "approx_traffic": "2000+",
-      "published": "Sun, 29 Nov 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
-          "source": "Manchester City FC",
-          "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398"
-        },
-        {
-          "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202611280937003"
-        },
-        {
-          "title": "5연속 무승→경기장에서 분노 폭발! 부쩍 화 많아진 홀란드 감싼 마레스카 감독, \"지면 화나는 건 당연한 일\"",
-          "source": "Your Field",
-          "url": "https://yourfield.nexon.com/today/view/2025052909553739381?type=all"
-        }
-      ]
-    },
-    {
-      "title": "arsenal vs man city",
+      "title": "원자력 발전소",
       "approx_traffic": "1000+",
-      "published": "Sun, 29 Nov 2026 07:50:00 -0800",
+      "published": "Sun, 29 Nov 2026 15:50:00 -0800",
       "news": [
         {
-          "title": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
+          "title": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026112972671"
         },
         {
-          "title": "Arteta makes claim about potential City sanctions",
-          "source": "Daily Cannon",
-          "url": "https://dailycannon.com/2026/11/arteta-arsenal-city-charges/"
+          "title": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202611275161i"
         },
         {
-          "title": "Premier League - Arsenal v Manchester City",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/premier-league-arsenal-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxRFZMUVY"
+          "title": "우리기술, 월요일도 상승세 이어갈까…기관 수급·원전주 흐름 주목",
+          "source": "CBC뉴스",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631723"
         }
       ]
     },
     {
-      "title": "피에르에므리크 오바메양",
-      "approx_traffic": "200+",
-      "published": "Sun, 29 Nov 2026 07:40:00 -0800",
+      "title": "보험회사",
+      "approx_traffic": "1000+",
+      "published": "Sun, 29 Nov 2026 15:40:00 -0800",
       "news": [
         {
-          "title": "Pierre-Emerick Aubameyang slots in the goal for Deportivo La Coruña",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50633266/pierre-emerick-aubameyang-slots-goal-deportivo-la-coruna"
+          "title": "0.80%→1.74%, 반년 만에 두 배 넘었다…보험사 연체율 끌어올린 中企대출",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=355828"
         },
         {
-          "title": "Aubameyang Sets LaLiga Record Against Former Club Barcelona",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/aubameyang-laliga-record-barcelona"
+          "title": "건설·부동산 경기 부진, 금리 상승세 영향…3분기 보험사 대출채권 연체율 '껑충' [1분 브리프]",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026113007341349217"
         },
         {
-          "title": "Aubameyang dances on Barcelona's ruins and breaks a historic record",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/aubameyang-dances-on-barcelona-s-ruins-and-breaks-a-historic-record/bltb373f5714ea4405e"
+          "title": "보험사 기업 부실채권비율 10년 최고…중소기업 연체율 1년 새 두 배 넘겨 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2191468"
         }
       ]
     },
     {
-      "title": "바르셀로나",
-      "approx_traffic": "5000+",
-      "published": "Sun, 29 Nov 2026 07:30:00 -0800",
+      "title": "농지",
+      "approx_traffic": "2000+",
+      "published": "Sun, 29 Nov 2026 15:40:00 -0800",
       "news": [
         {
-          "title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129007100007"
-        },
-        {
-          "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/11/29/MVSDINTEGJTDKNBRGZRDEZBSMQ/"
-        },
-        {
-          "title": "'드디어 터졌다' 이강인, 무려 11경기 만에 득점포→스페인 현지 모처럼 극찬 \"스스로 만든 골\" - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/29/2026112910000658958"
-        }
-      ]
-    },
-    {
-      "title": "김재윤",
-      "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
+          "title": "‘농지법 처분 유예’ 발의…‘거래 절벽’은?",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370"
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725493"
         },
         {
-          "title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658"
+          "title": "“불법이 더 유리”…농지특별법 ‘부담금 역전’ 논란",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120368"
         },
         {
-          "title": "평생을 기다린 세이브왕, 딸 축하로 최고 행복했던 '아빠 김재윤' [잠실 현장]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/11/26/GBRDCOJSGNSTIMRYGY4DGZBWMY/"
+          "title": "[채수환 칼럼] 갈등이 있다고 덮으면 안 된다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/culture/12220093"
         }
       ]
     },
     {
-      "title": "크리스탈 팰리스",
-      "approx_traffic": "100+",
-      "published": "Sun, 29 Nov 2026 07:00:00 -0800",
+      "title": "포티나이너스 대 시호크스",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 15:20:00 -0800",
       "news": [
         {
-          "title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129017900007"
+          "title": "Mac Jones-led 49ers rally to beat Seahawks, sacking Sam Darnold 9 times in his return",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/49ers-seahawks-score-live-updates-stats-highlights-where-to-watch-week-12-brock-purdy-out-195739189.html"
         },
         {
-          "title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O"
+          "title": "NFL week 12: Niners roar back to stun Seahawks, Texans edge Ravens in OT – as it happened",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live"
         },
         {
-          "title": "\"맨유라는 이름이 강등 막아주지 않아\" 포체티노의 충격 발언...리그 19위 추락에 선수단 겨냥 \"생각부터 바꿔라\" 일갈",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/11/29/GZSTKMJQGEYDSNDDMVRTQYLGME/"
+          "title": "49ers overcome Mac Jones meltdown in Week 12",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/49ers-overcome-mac-jones-meltdown-in-week-12"
+        }
+      ]
+    },
+    {
+      "title": "lg에너지솔루션",
+      "approx_traffic": "100+",
+      "published": "Sun, 29 Nov 2026 15:20:00 -0800",
+      "news": [
+        {
+          "title": "[빅데이터로본다] 전기제품 상장기업 2026년 11월 브랜드평판... 1위 LG에너지솔루션, 2위 삼성SDI, 3위 에코프로비엠",
+          "source": "일간투데이",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807037"
+        },
+        {
+          "title": "LG에너지솔루션, 11월 전기제품 상장기업 브랜드평판 1위…삼성SDI·에코프로비엠 순",
+          "source": "빅데이터뉴스",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202611300739514661d0a8833aad_23"
+        },
+        {
+          "title": "LG에너지솔루션 브랜드평판 1위…삼성SDI·에코프로비엠과 격차",
+          "source": "핀포인트뉴스",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509370"
+        }
+      ]
+    },
+    {
+      "title": "대치동은마아파트",
+      "approx_traffic": "20000+",
+      "published": "Sun, 29 Nov 2026 15:00:00 -0800",
+      "news": [
+        {
+          "title": "서울 대치동 아파트 1층서 불…2명 사망",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725350"
+        },
+        {
+          "title": "40억대 강남 아파트도 ‘화재 사각지대’…스프링클러 없는 구축의 민낯",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261129/135111607/1"
+        },
+        {
+          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859"
+        }
+      ]
+    },
+    {
+      "title": "lng선",
+      "approx_traffic": "200+",
+      "published": "Sun, 29 Nov 2026 15:00:00 -0800",
+      "news": [
+        {
+          "title": "후동중화, LNG선 12척 인도 신기록…페트로나스 물량도 따냈다",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281246339187fbbec65dfb_1"
+        },
+        {
+          "title": "보니 가스 트랜스포트, 후동중화조선에 LNG 운반선 2척 추가 발주",
+          "source": "IndexBox",
+          "url": "https://www.indexbox.io/ko/blog/bonny-gas-transport-orders-two-more-lng-carriers-at-hudong-zhonghua/"
         }
       ]
     }
