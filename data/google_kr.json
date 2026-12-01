@@ -1,225 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-11-30T23:41:08+00:00",
+  "fetched_at": "2026-12-01T12:13:23+00:00",
   "items": [
     {
-      "title": "히샬리송",
+      "title": "유시민",
       "approx_traffic": "200+",
-      "published": "Mon, 30 Nov 2026 14:30:00 -0800",
+      "published": "Tue, 1 Dec 2026 03:10:00 -0800",
       "news": [
         {
-          "title": "충격! '19위 추락' 맨유, 정신줄 놨나...'토트넘 방출 명단' 히샬리송 영입 검토 \"겨울 이적시장 공격수 후보 명단에 포함\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/11/30/GJQTCZDBGQ4DOZTBMEYTAMJXGU/"
+          "title": "‘동물농장’ 꺼낸 유시민…“청와대·민주당, 개들 시켜 경쟁자 물어 죽여”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1290049.html"
         },
         {
-          "title": "'진짜 답 없는' 맨유 충격 행보, '토트넘 명단 제외' 몰락한 스트라이커 영입 추진... '역대급 무리수'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/30/2026113020193751430"
-        },
-        {
-          "title": "맨유, 토트넘이 '버린' 공격수 영입하나",
-          "source": "뉴데일리",
-          "url": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050290.html"
-        }
-      ]
-    },
-    {
-      "title": "new zealand vs india",
-      "approx_traffic": "200+",
-      "published": "Mon, 30 Nov 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "NZ vs IND, 2nd Test, India tour of New Zealand 2026 - Live Stream",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-stream/161296/nz-vs-ind-2nd-test-india-tour-of-new-zealand-2026"
-        },
-        {
-          "title": "Rain in Christchurch could impede India, New Zealand's push for a result",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/rain-in-christchurch-on-day-five-could-impede-india-new-zealand-s-push-for-a-result-1564753"
-        },
-        {
-          "title": "Licensable picture: Day five of the second test cricket match between New Zealand and India",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/day-five-of-the-second-test-cricket-match-between-new-zealand-and-india/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMDFQVE9RMQ"
-        }
-      ]
-    },
-    {
-      "title": "수소연료전지",
-      "approx_traffic": "1000+",
-      "published": "Mon, 30 Nov 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129032500003"
-        },
-        {
-          "title": "현장서 울린 경고등…\"가격 지원·상용차·국산화로 생태계 재건해야\" [K수소, 녹색성장의 판을 바꾸다]",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261127_0003885393"
-        },
-        {
-          "title": "'수소차 심장' 만드는 현대차 中공장의 3일[르포] - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/industry/2026/11/30/2026113008421567663"
-        }
-      ]
-    },
-    {
-      "title": "지역화폐",
-      "approx_traffic": "500+",
-      "published": "Mon, 30 Nov 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "남는 카드포인트 지역화폐로 바꾼다…행안부·금융위 등 맞손",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130049600530"
-        },
-        {
-          "title": "잠자는 카드포인트, 지역상품권으로 바꿔 쓴다…내년 5월 개통 추진",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011720"
-        },
-        {
-          "title": "잠자는 카드포인트로 지역경제 살린다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611302049025"
-        }
-      ]
-    },
-    {
-      "title": "국민연금공단",
-      "approx_traffic": "2000+",
-      "published": "Mon, 30 Nov 2026 14:10:00 -0800",
-      "news": [
-        {
-          "title": "아이 낳으면 국민연금 더 준다더니…혜택 받은 97%가 남성?",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261201580011"
-        },
-        {
-          "title": "처음엔 고작 5명, 올해는 1만2천명…난리난 국민연금 이 제도",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12222286"
-        },
-        {
-          "title": "아이 낳으면 국민연금 더 준다는데…출산크레딧 수급자 97%가 남성",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10954520"
-        }
-      ]
-    },
-    {
-      "title": "미세먼지",
-      "approx_traffic": "200+",
-      "published": "Mon, 30 Nov 2026 14:10:00 -0800",
-      "news": [
-        {
-          "title": "경기도, 12월부터 제8차 미세먼지 계절관리제 시행. 초미세먼지 농도 22㎍/㎥ 목표",
-          "source": "경기도뉴스포털",
-          "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72121"
-        },
-        {
-          "title": "전남광주시, 미세먼지 계절관리제 시행…노후 5등급차 운행제한",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130045500054"
-        },
-        {
-          "title": "겨울철 '미세먼지 계절관리제' 가동! 시민 참여혜택은?",
-          "source": "서울시청",
-          "url": "https://mediahub.seoul.go.kr/archives/2020204"
-        }
-      ]
-    },
-    {
-      "title": "재건축",
-      "approx_traffic": "1000+",
-      "published": "Mon, 30 Nov 2026 14:00:00 -0800",
-      "news": [
-        {
-          "title": "DL이앤씨, 광명 하안주공9단지 재건축 시공사 선정",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261130135822Vgw"
-        },
-        {
-          "title": "IPARK현산, 서울·광주서 9천700억원 규모 재개발 시공권 확보",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1208180"
-        },
-        {
-          "title": "IPARK현대산업개발, 광주 산수·서울 방화서 잇달아 수주",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447247"
-        }
-      ]
-    },
-    {
-      "title": "세균",
-      "approx_traffic": "100+",
-      "published": "Mon, 30 Nov 2026 14:00:00 -0800",
-      "news": [
-        {
-          "title": "내성 생긴 대장균에 ‘세균 먹어 치우는 세균’ 넣었더니 생균 수 ‘뚝’",
-          "source": "BRIC",
-          "url": "https://www.ibric.org/bric/trend/bio-news.do?mode=view&articleNo=10067079&title=%EB%82%B4%EC%84%B1+%EC%83%9D%EA%B8%B4+%EB%8C%80%EC%9E%A5%EA%B7%A0%EC%97%90+%E2%80%98%EC%84%B8%EA%B7%A0+%EB%A8%B9%EC%96%B4+%EC%B9%98%EC%9A%B0%EB%8A%94+%EC%84%B8%EA%B7%A0%E2%80%99+%EB%84%A3%EC%97%88%EB%8D%94%EB%8B%88+%EC%83%9D%EA%B7%A0+%EC%88%98+%E2%80%98%EB%9A%9D%E2%80%99"
-        },
-        {
-          "title": "\"항생제·포식성 세균 함께 쓰면 내성 생긴 대장균도 제거\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130122700057"
-        },
-        {
-          "title": "내성균의 빈틈 찾았다…항생제+포식성 세균 병용 효과 확인",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20120438"
-        }
-      ]
-    },
-    {
-      "title": "글리코상",
-      "approx_traffic": "100+",
-      "published": "Mon, 30 Nov 2026 14:00:00 -0800",
-      "news": [
-        {
-          "title": "오늘부터 자취 감추는 日 오사카 명물 ‘글리코 간판’… 왜?",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/japan/2026/11/30/2DPLOFBV5FBX3FQYAWM6STWESA/"
-        },
-        {
-          "title": "당분간 굿바이…일본 오사카 인증샷 명소 ‘글리코 간판’ 노후 교체 [잇슈 SNS]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726748"
-        },
-        {
-          "title": "오사카 명물 '글리코 간판' 내일부터 가림막‥내년 봄 재공개",
+          "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/6869765_36925.html"
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html"
+        },
+        {
+          "title": "“어물전 썩은내” “필연적 실패” 유시민 이번엔 어떤 독설?",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612011139001"
         }
       ]
     },
     {
-      "title": "경산시",
-      "approx_traffic": "100+",
-      "published": "Mon, 30 Nov 2026 14:00:00 -0800",
+      "title": "채림",
+      "approx_traffic": "500+",
+      "published": "Tue, 1 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "경북 경산시, 경산사랑(愛)카드 연말감사 이벤트 실시",
+          "title": "‘채림 전 남편’ 가오쯔치, 새 여친과 예능도 출연…“채림이 대인배네”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612011453003"
+        },
+        {
+          "title": "'위자료 포기' 채림, 前남편 공개 열애에도 \"아들 보러 와\" 쿨한 반응",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-01/202612010100008650000298"
+        },
+        {
+          "title": "채림 전 남편, 예능에서 여친 공개 `싸늘`한 반응…\"子 모른다면서 방송을?\"",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026112712272139082"
+        }
+      ]
+    },
+    {
+      "title": "에프앤가이드",
+      "approx_traffic": "200+",
+      "published": "Tue, 1 Dec 2026 02:40:00 -0800",
+      "news": [
+        {
+          "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612011600516592"
+        },
+        {
+          "title": "NH투자증권 해킹으로 5102명 정보유출…증권가 해킹 '비상'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/01/2026120112012055574"
+        },
+        {
+          "title": "한국거래소도 털렸다…악성코드에 138명 정보 유출",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261130095320"
+        }
+      ]
+    },
+    {
+      "title": "dazn",
+      "approx_traffic": "100+",
+      "published": "Tue, 1 Dec 2026 02:20:00 -0800",
+      "news": [
+        {
+          "title": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
+          "source": "BoxingScene",
+          "url": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions"
+        },
+        {
+          "title": "Glamorous DAZN presenter Eleonora Incardona's see-through top leaves fans stunned",
+          "source": "Daily Star",
+          "url": "https://www.dailystar.co.uk/sport/football/eleonora-incardona-dazn-presenter-italy-37931890"
+        },
+        {
+          "title": "DAZN presenter Eleonora Incardona stuns in see-through top on sidelines of Serie A clash as fans hail 'goddess'",
+          "source": "The Sun",
+          "url": "https://www.thesun.co.uk/sport/41215292/eleonora-incardona-stuns-serie-a-fans/"
+        }
+      ]
+    },
+    {
+      "title": "포항 대 상하이 하이강",
+      "approx_traffic": "5000+",
+      "published": "Tue, 1 Dec 2026 01:10:00 -0800",
+      "news": [
+        {
+          "title": "Pohang Steelers Face Shanghai Haihuang in ACLE Home Clash",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/sports-en/2026/11/30/6A6RLLI7SFDNDJKB6MUIRJUPIQ/"
+        },
+        {
+          "title": "\"I'll save what I can do well.\" This is the story of Kim Sung-jae, acting coach of Pohang Steelers.P..",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/sports/12221665"
+        },
+        {
+          "title": "Hwang Seo-woong (21, Pohang Steelers) vowed to win.Pohang will face Shanghai Haigang (China) in Game..",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/sports/12221676"
+        }
+      ]
+    },
+    {
+      "title": "피의 게임",
+      "approx_traffic": "1000+",
+      "published": "Tue, 1 Dec 2026 01:10:00 -0800",
+      "news": [
+        {
+          "title": "박명수·정준하, 10년 만에 출근했는데 해고 위기?…'무한상사'의 귀환",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_sn/0117_202611301052051989"
+        },
+        {
+          "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201048700005"
+        },
+        {
+          "title": "웨이브, ‘피의 게임5’ 띄운다...새 서바이벌엔 AI가 참가자로",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261201151316"
+        }
+      ]
+    },
+    {
+      "title": "mc 캉캉",
+      "approx_traffic": "5000+",
+      "published": "Tue, 1 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201108000005"
+        },
+        {
+          "title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600"
+        },
+        {
+          "title": "개그맨 김보규, 지병으로 별세…향년 45세",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612011303003"
+        }
+      ]
+    },
+    {
+      "title": "중국 무비자",
+      "approx_traffic": "200+",
+      "published": "Tue, 1 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201162200083"
+        },
+        {
+          "title": "중국 무비자 여행 내년에도 가능하다…한국 등 49개국 대상 연장",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612012011001"
+        },
+        {
+          "title": "한국행 무비자 이어지는데…중국행 무비자 만료 앞두고 여행업계 촉각",
           "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261130501358"
+          "url": "https://www.viva100.com/article/20261127500788"
+        }
+      ]
+    },
+    {
+      "title": "ตรวจหวย",
+      "approx_traffic": "2000+",
+      "published": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "ตรวจหวย 1/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 1 ธ.ค. 69",
+          "source": "Sanook",
+          "url": "https://www.sanook.com/news/9913910/"
         },
         {
-          "title": "경산시, 지역사랑카드 10만원 이상 결제하면 5천~3만p 지급",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370644"
+          "title": "ตรวจหวย 1 ธันวาคม 2569 หวยออกอะไร เช็กผลสลากกินแบ่งรัฐบาล 1/12/69",
+          "source": "thairath.co.th",
+          "url": "https://www.thairath.co.th/lottery/news/2975546"
         },
         {
-          "title": "경산사랑카드 연말 이벤트…\"1000명 추첨해 포인트 지급\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261130_0003889206"
+          "title": "ผลรางวัลสลากกินแบ่งรัฐบาลงวดประจำวันที่ 1 ธันวาคม 2569",
+          "source": "LINE TODAY",
+          "url": "https://today.line.me/th/v3/article/XYmBPYX?referral=linetodaytopten"
+        }
+      ]
+    },
+    {
+      "title": "사보타주",
+      "approx_traffic": "500+",
+      "published": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+        },
+        {
+          "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
+        },
+        {
+          "title": "Why is Estonia closing all border crossings with Russia?",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
         }
       ]
     }
