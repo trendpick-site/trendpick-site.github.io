@@ -1,227 +1,195 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-01T12:13:23+00:00",
+  "fetched_at": "2026-12-02T11:18:32+00:00",
   "items": [
     {
-      "title": "유시민",
+      "title": "배그",
       "approx_traffic": "200+",
-      "published": "Tue, 1 Dec 2026 03:10:00 -0800",
+      "published": "Wed, 2 Dec 2026 02:10:00 -0800",
       "news": [
         {
-          "title": "‘동물농장’ 꺼낸 유시민…“청와대·민주당, 개들 시켜 경쟁자 물어 죽여”",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1290049.html"
+          "title": "2026년 12월 상점 안내 - 뉴스 - PUBG: 배틀그라운드",
+          "source": "PUBG: BATTLEGROUNDS",
+          "url": "https://pubg.com/ko/news/11420"
         },
         {
-          "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html"
+          "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/GE4WENDBGI3GKYJTMM4GEN3CGI/"
         },
         {
-          "title": "“어물전 썩은내” “필연적 실패” 유시민 이번엔 어떤 독설?",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612011139001"
+          "title": "아이브, 배틀그라운드 음악 프로젝트 첫 주자...신곡 '레니게이드' 발매",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3770009"
         }
       ]
     },
     {
-      "title": "채림",
+      "title": "구속영장",
       "approx_traffic": "500+",
-      "published": "Tue, 1 Dec 2026 03:00:00 -0800",
+      "published": "Wed, 2 Dec 2026 01:50:00 -0800",
       "news": [
         {
-          "title": "‘채림 전 남편’ 가오쯔치, 새 여친과 예능도 출연…“채림이 대인배네”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612011453003"
-        },
-        {
-          "title": "'위자료 포기' 채림, 前남편 공개 열애에도 \"아들 보러 와\" 쿨한 반응",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-01/202612010100008650000298"
-        },
-        {
-          "title": "채림 전 남편, 예능에서 여친 공개 `싸늘`한 반응…\"子 모른다면서 방송을?\"",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026112712272139082"
-        }
-      ]
-    },
-    {
-      "title": "에프앤가이드",
-      "approx_traffic": "200+",
-      "published": "Tue, 1 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612011600516592"
-        },
-        {
-          "title": "NH투자증권 해킹으로 5102명 정보유출…증권가 해킹 '비상'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/01/2026120112012055574"
-        },
-        {
-          "title": "한국거래소도 털렸다…악성코드에 138명 정보 유출",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261130095320"
-        }
-      ]
-    },
-    {
-      "title": "dazn",
-      "approx_traffic": "100+",
-      "published": "Tue, 1 Dec 2026 02:20:00 -0800",
-      "news": [
-        {
-          "title": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
-          "source": "BoxingScene",
-          "url": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions"
-        },
-        {
-          "title": "Glamorous DAZN presenter Eleonora Incardona's see-through top leaves fans stunned",
-          "source": "Daily Star",
-          "url": "https://www.dailystar.co.uk/sport/football/eleonora-incardona-dazn-presenter-italy-37931890"
-        },
-        {
-          "title": "DAZN presenter Eleonora Incardona stuns in see-through top on sidelines of Serie A clash as fans hail 'goddess'",
-          "source": "The Sun",
-          "url": "https://www.thesun.co.uk/sport/41215292/eleonora-incardona-stuns-serie-a-fans/"
-        }
-      ]
-    },
-    {
-      "title": "포항 대 상하이 하이강",
-      "approx_traffic": "5000+",
-      "published": "Tue, 1 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Pohang Steelers Face Shanghai Haihuang in ACLE Home Clash",
+          "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
           "source": "조선일보",
-          "url": "https://www.chosun.com/english/sports-en/2026/11/30/6A6RLLI7SFDNDJKB6MUIRJUPIQ/"
+          "url": "https://www.chosun.com/national/court_law/2026/12/02/6CQKW66O4JDEBADWOQGHRTYEPI/"
         },
         {
-          "title": "\"I'll save what I can do well.\" This is the story of Kim Sung-jae, acting coach of Pohang Steelers.P..",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/sports/12221665"
+          "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8728390"
         },
         {
-          "title": "Hwang Seo-woong (21, Pohang Steelers) vowed to win.Pohang will face Shanghai Haigang (China) in Game..",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/sports/12221676"
+          "title": "투표지 심사계수기 특혜 의혹, 특검 수사로 밝혀질까",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290316"
         }
       ]
     },
     {
-      "title": "피의 게임",
-      "approx_traffic": "1000+",
-      "published": "Tue, 1 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "박명수·정준하, 10년 만에 출근했는데 해고 위기?…'무한상사'의 귀환",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202611301052051989"
-        },
-        {
-          "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261201048700005"
-        },
-        {
-          "title": "웨이브, ‘피의 게임5’ 띄운다...새 서바이벌엔 AI가 참가자로",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261201151316"
-        }
-      ]
-    },
-    {
-      "title": "mc 캉캉",
-      "approx_traffic": "5000+",
-      "published": "Tue, 1 Dec 2026 00:50:00 -0800",
-      "news": [
-        {
-          "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261201108000005"
-        },
-        {
-          "title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600"
-        },
-        {
-          "title": "개그맨 김보규, 지병으로 별세…향년 45세",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612011303003"
-        }
-      ]
-    },
-    {
-      "title": "중국 무비자",
-      "approx_traffic": "200+",
-      "published": "Tue, 1 Dec 2026 00:50:00 -0800",
-      "news": [
-        {
-          "title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261201162200083"
-        },
-        {
-          "title": "중국 무비자 여행 내년에도 가능하다…한국 등 49개국 대상 연장",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612012011001"
-        },
-        {
-          "title": "한국행 무비자 이어지는데…중국행 무비자 만료 앞두고 여행업계 촉각",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261127500788"
-        }
-      ]
-    },
-    {
-      "title": "ตรวจหวย",
+      "title": "대구 대 화성",
       "approx_traffic": "2000+",
-      "published": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "published": "Wed, 2 Dec 2026 01:30:00 -0800",
       "news": [
         {
-          "title": "ตรวจหวย 1/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 1 ธ.ค. 69",
-          "source": "Sanook",
-          "url": "https://www.sanook.com/news/9913910/"
+          "title": "내일 K리그2 준플레이오프...1부 리그 승격 전쟁 시작",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0107_202612012346302844"
         },
         {
-          "title": "ตรวจหวย 1 ธันวาคม 2569 หวยออกอะไร เช็กผลสลากกินแบ่งรัฐบาล 1/12/69",
-          "source": "thairath.co.th",
-          "url": "https://www.thairath.co.th/lottery/news/2975546"
+          "title": "'비겨도 PO 생존' 최성용 대구 감독 \"무승부 생각 없다... 공·수 밸런스 유지할 것\" [대구 현장]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/02/2026120217075566269"
         },
         {
-          "title": "ผลรางวัลสลากกินแบ่งรัฐบาลงวดประจำวันที่ 1 ธันวาคม 2569",
-          "source": "LINE TODAY",
-          "url": "https://today.line.me/th/v3/article/XYmBPYX?referral=linetodaytopten"
+          "title": "비겨도 되는 김도균 감독은 선제 득점을, 무조건 이겨야 하는 조성환 감독은 선제 실점을 강조했다[현장 인터뷰]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/02/HAZGGM3DHEYWKMRXMJSTSYRSMY/"
         }
       ]
     },
     {
-      "title": "사보타주",
-      "approx_traffic": "500+",
-      "published": "Tue, 1 Dec 2026 00:40:00 -0800",
+      "title": "티오더",
+      "approx_traffic": "200+",
+      "published": "Wed, 2 Dec 2026 01:30:00 -0800",
       "news": [
         {
-          "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+          "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261202_0003893233"
         },
         {
-          "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
+          "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12224361"
         },
         {
-          "title": "Why is Estonia closing all border crossings with Russia?",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+          "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202001833302"
         }
       ]
+    },
+    {
+      "title": "fc 서울 대 멜버른 빅토리",
+      "approx_traffic": "5000+",
+      "published": "Wed, 2 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "ACL TWO TALK: Victory’s Savarese and Ziereis speak on eve of group decider",
+          "source": "Melbourne Victory Football Club",
+          "url": "https://melbournevictory.com.au/news/acl-two-talk-victorys-savarese-and-ziereis-speak-on-eve-of-group-decider/"
+        },
+        {
+          "title": "Victory star ready to seize ‘high-pressure’ week",
+          "source": "A-Leagues",
+          "url": "https://aleagues.com.au/news/victory-star-ready-to-seize-high-pressure-week/"
+        },
+        {
+          "title": "FC Seoul vs Melbourne Victory AFC Champions League 2 Tips, Prediction & Live Stream - Seoul to knock out Victory at home",
+          "source": "Bets.com.au",
+          "url": "https://www.bets.com.au/soccer/asian-champions-league/fc-seoul-vs-melbourne-victory-afc-champions-league-2-tips-prediction-live-stream-20261201-0004/"
+        }
+      ]
+    },
+    {
+      "title": "전북 대 감바 오사카",
+      "approx_traffic": "5000+",
+      "published": "Wed, 2 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "‘너무 아쉽다!’ 이동준 선제골 취소…전북, 감바와 전반전 0-0 무승부 [오!쎈 전주]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/02/202612021942776516O"
+        },
+        {
+          "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/"
+        },
+        {
+          "title": "‘와 1위부터 4위까지 모두 J1리그다!’ 일본이 아챔 접수한 이유? 일본 감독에게 직접 들었다 [현장 인터뷰]",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261130232102703"
+        }
+      ]
+    },
+    {
+      "title": "australia vs england",
+      "approx_traffic": "500+",
+      "published": "Wed, 2 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "Australia vs England, fifth T20, Manuka Oval, Canberra",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/live-blog/13618863/australia-vs-england-fifth-t20-live-latest-cricket-score-and-updates-from-canberra-as-thomas-rew-makes-debut-and-tom-banton-captains"
+        },
+        {
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686"
+        },
+        {
+          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
+        }
+      ]
+    },
+    {
+      "title": "cgv",
+      "approx_traffic": "200+",
+      "published": "Wed, 2 Dec 2026 00:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "지귀연",
+      "approx_traffic": "500+",
+      "published": "Wed, 2 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "'술접대 의혹' 지귀연 판사 측, 첫 재판서 \"공수처 기소권 없어\" 주장",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6870364_36918.html"
+        },
+        {
+          "title": "‘술 접대 의혹’ 지귀연 부장판사, 오늘 재판 시작",
+          "source": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230456"
+        },
+        {
+          "title": "공수처 \"지귀연, 같은 업소 또 방문\"... 대법원 발표와 충돌",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290550"
+        }
+      ]
+    },
+    {
+      "title": "009150",
+      "approx_traffic": "1000+",
+      "published": "Tue, 1 Dec 2026 23:50:00 -0800",
+      "news": []
     }
   ]
 }
