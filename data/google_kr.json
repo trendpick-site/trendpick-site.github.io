@@ -1,195 +1,206 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-02T11:18:32+00:00",
+  "fetched_at": "2026-12-03T13:50:13+00:00",
   "items": [
     {
-      "title": "배그",
+      "title": "금융 포용",
       "approx_traffic": "200+",
-      "published": "Wed, 2 Dec 2026 02:10:00 -0800",
+      "published": "Thu, 3 Dec 2026 04:20:00 -0800",
       "news": [
         {
-          "title": "2026년 12월 상점 안내 - 뉴스 - PUBG: 배틀그라운드",
-          "source": "PUBG: BATTLEGROUNDS",
-          "url": "https://pubg.com/ko/news/11420"
-        },
-        {
-          "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/GE4WENDBGI3GKYJTMM4GEN3CGI/"
-        },
-        {
-          "title": "아이브, 배틀그라운드 음악 프로젝트 첫 주자...신곡 '레니게이드' 발매",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3770009"
-        }
-      ]
-    },
-    {
-      "title": "구속영장",
-      "approx_traffic": "500+",
-      "published": "Wed, 2 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/court_law/2026/12/02/6CQKW66O4JDEBADWOQGHRTYEPI/"
-        },
-        {
-          "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8728390"
-        },
-        {
-          "title": "투표지 심사계수기 특혜 의혹, 특검 수사로 밝혀질까",
-          "source": "OhmyNews",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290316"
-        }
-      ]
-    },
-    {
-      "title": "대구 대 화성",
-      "approx_traffic": "2000+",
-      "published": "Wed, 2 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "내일 K리그2 준플레이오프...1부 리그 승격 전쟁 시작",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0107_202612012346302844"
-        },
-        {
-          "title": "'비겨도 PO 생존' 최성용 대구 감독 \"무승부 생각 없다... 공·수 밸런스 유지할 것\" [대구 현장]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/02/2026120217075566269"
-        },
-        {
-          "title": "비겨도 되는 김도균 감독은 선제 득점을, 무조건 이겨야 하는 조성환 감독은 선제 실점을 강조했다[현장 인터뷰]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/02/HAZGGM3DHEYWKMRXMJSTSYRSMY/"
-        }
-      ]
-    },
-    {
-      "title": "티오더",
-      "approx_traffic": "200+",
-      "published": "Wed, 2 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261202_0003893233"
-        },
-        {
-          "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+          "title": "[단독] 130만명 100조 빚 신용사면 추진…李, 포용금융 확대 주문",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12224361"
+          "url": "https://www.mk.co.kr/news/politics/12225446"
         },
         {
-          "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202001833302"
+          "title": "[기자의 눈] 법정최고금리 상한 20%, 취약차주 보호 방편 맞나",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261202023207711"
+        },
+        {
+          "title": "[기획] '불사예대 연체율 44.3%'… 취약계층 안전판 마련 서둘러야",
+          "source": "매일일보",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025078"
         }
       ]
     },
     {
-      "title": "fc 서울 대 멜버른 빅토리",
-      "approx_traffic": "5000+",
-      "published": "Wed, 2 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "ACL TWO TALK: Victory’s Savarese and Ziereis speak on eve of group decider",
-          "source": "Melbourne Victory Football Club",
-          "url": "https://melbournevictory.com.au/news/acl-two-talk-victorys-savarese-and-ziereis-speak-on-eve-of-group-decider/"
-        },
-        {
-          "title": "Victory star ready to seize ‘high-pressure’ week",
-          "source": "A-Leagues",
-          "url": "https://aleagues.com.au/news/victory-star-ready-to-seize-high-pressure-week/"
-        },
-        {
-          "title": "FC Seoul vs Melbourne Victory AFC Champions League 2 Tips, Prediction & Live Stream - Seoul to knock out Victory at home",
-          "source": "Bets.com.au",
-          "url": "https://www.bets.com.au/soccer/asian-champions-league/fc-seoul-vs-melbourne-victory-afc-champions-league-2-tips-prediction-live-stream-20261201-0004/"
-        }
-      ]
-    },
-    {
-      "title": "전북 대 감바 오사카",
-      "approx_traffic": "5000+",
-      "published": "Wed, 2 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "‘너무 아쉽다!’ 이동준 선제골 취소…전북, 감바와 전반전 0-0 무승부 [오!쎈 전주]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/02/202612021942776516O"
-        },
-        {
-          "title": "'이승우 선발출격' 전북현대, 전주성에서 감바 오사카 상대로 공격 올인한다…베스트 11 출격 [오!쎈 전주]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/02/HA3DONZZGUYDIOBTGZRDSZRUGU/"
-        },
-        {
-          "title": "‘와 1위부터 4위까지 모두 J1리그다!’ 일본이 아챔 접수한 이유? 일본 감독에게 직접 들었다 [현장 인터뷰]",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261130232102703"
-        }
-      ]
-    },
-    {
-      "title": "australia vs england",
+      "title": "금오산",
       "approx_traffic": "500+",
-      "published": "Wed, 2 Dec 2026 00:50:00 -0800",
+      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "Australia vs England, fifth T20, Manuka Oval, Canberra",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/live-blog/13618863/australia-vs-england-fifth-t20-live-latest-cricket-score-and-updates-from-canberra-as-thomas-rew-makes-debut-and-tom-banton-captains"
+          "title": "구미 금오산에 ‘하늘다리’ 열렸다",
+          "source": "월간산",
+          "url": "https://san.chosun.com/news/articleView.html?idxno=26367"
         },
         {
-          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686"
+          "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
+          "source": "여행레저신문",
+          "url": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/"
         },
         {
-          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
+          "title": "구미 금오산 하늘다리 개통…18억 원 들여 끊어진 등산로 잇다",
+          "source": "여행레저신문",
+          "url": "https://thetravelnews.co.kr/2026/11/gumi-geumosan-skybridge-walking-trail/"
         }
       ]
     },
     {
-      "title": "cgv",
+      "title": "병역",
       "approx_traffic": "200+",
-      "published": "Wed, 2 Dec 2026 00:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "지귀연",
-      "approx_traffic": "500+",
-      "published": "Wed, 2 Dec 2026 00:40:00 -0800",
+      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "'술접대 의혹' 지귀연 판사 측, 첫 재판서 \"공수처 기소권 없어\" 주장",
+          "title": "[단독] \"병역특례 아시안게임 제외, 올림픽 3위 이상 유지\"‥개편 권고",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6870364_36918.html"
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html"
         },
         {
-          "title": "‘술 접대 의혹’ 지귀연 부장판사, 오늘 재판 시작",
-          "source": "법률신문",
-          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230456"
+          "title": "\"군대 안 갑니다\" 과연? 아시안게임 병역특례 제외 권고",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331213"
         },
         {
-          "title": "공수처 \"지귀연, 같은 업소 또 방문\"... 대법원 발표와 충돌",
-          "source": "OhmyNews",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290550"
+          "title": "병무청 연구용역서 “아시안게임 병역혜택 전면 폐지해야”…정부 논의·결정 주목",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12225423"
         }
       ]
     },
     {
-      "title": "009150",
-      "approx_traffic": "1000+",
-      "published": "Tue, 1 Dec 2026 23:50:00 -0800",
+      "title": "상무지구",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "[무잇슈] \"올해 뚫릴 예정이였지만\"···상무지구-첨단산단 도로 2년 연장",
+          "source": "무등일보",
+          "url": "https://m.mdilbo.com/detail/761123"
+        },
+        {
+          "title": "오늘의 포토〉 상무~첨단 도로 개설사업 2년 연장",
+          "source": "진일보 | 전남일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089771"
+        },
+        {
+          "title": "쓰레기에 발목 잡힌 상무~첨단 도로… 1공구 준공 22개월 지연",
+          "source": "한국신용신문",
+          "url": "https://www.creditnews.kr/news/articleView.html?idxno=33262"
+        }
+      ]
+    },
+    {
+      "title": "한준호",
+      "approx_traffic": "5000+",
+      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "news": [
+        {
+          "title": "‘연대 졸업’ 기재 한준호 “편입전 원광보건대 졸업”…학력자료 누락 사과",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261203/135139775/1"
+        },
+        {
+          "title": "한준호 “연세대 편입 전, 원광보건대 졸업 학력 누락”···청문회 앞두고 사과",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612031811001"
+        },
+        {
+          "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/03/OI5BYSLHHBHKZGXCUA3PTG3GVU/"
+        }
+      ]
+    },
+    {
+      "title": "인수 합병",
+      "approx_traffic": "500+",
+      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "news": [
+        {
+          "title": "두 가지 인수합병 통제 메커니즘은 상호 작용이 부족하여 기업들이 거래 과정에서 어려움을 겪는다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/hai-co-che-kiem-soat-m-a-con-thieu-lien-thong-doanh-nghiep-gap-kho-khi-giao-dich"
+        },
+        {
+          "title": "실질적인 현금 흐름의 시대.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/thoi-cua-dong-tien-thuc"
+        },
+        {
+          "title": "[이미지] 2026 베트남 M&A 포럼 개요",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/anh-toan-canh-dien-dan-m-a-viet-nam-2026"
+        }
+      ]
+    },
+    {
+      "title": "정성숙",
+      "approx_traffic": "100+",
+      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "news": [
+        {
+          "title": "“감사한 마음만큼은 남기고파”…정성숙 감독 사퇴에 입장문 낸 女유도팀[강홍구의 휘슬]",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Sports/article/all/20261203/135135110/1"
+        },
+        {
+          "title": "유도대표팀 지도자 재정비…정성숙 감독 물러나고 박다솔 합류",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202165100007"
+        },
+        {
+          "title": "‘관리 소홀’ 논란에도... 정성숙 감독에게 감사 전한 여자 유도 선수들",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/03/KUXFAB73TFGEZN6KHZFGLKZ3YU/"
+        }
+      ]
+    },
+    {
+      "title": "프놈펜 크라운 fc 대 강원",
+      "approx_traffic": "2000+",
+      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
       "news": []
+    },
+    {
+      "title": "3기 신도시",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "3기 신도시 분양 성적 극과 극…철도교통망에 희비 갈려",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261202_0003893182"
+        },
+        {
+          "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/economy/property/1290198.html"
+        }
+      ]
+    },
+    {
+      "title": "음악",
+      "approx_traffic": "100+",
+      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "대전꿈의오케스트라, 바이올리니스트 대니 구와 영화음악 무대",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771056"
+        },
+        {
+          "title": "대전꿈의오케스트라, 바이올리니스트 대니 구와 협연…정기연주회 개최 - 보도자료 | 기사",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/releasecopy/2396434.htm"
+        },
+        {
+          "title": "대전꿈의오케스트라 제16회 정기연주회 ‘CINEMA SYMPHONY’ 개최",
+          "source": "금강일보",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197434"
+        }
+      ]
     }
   ]
 }
