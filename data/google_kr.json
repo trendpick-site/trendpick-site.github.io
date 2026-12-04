@@ -1,204 +1,199 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-03T13:50:13+00:00",
+  "fetched_at": "2026-12-04T08:34:36+00:00",
   "items": [
     {
-      "title": "금융 포용",
-      "approx_traffic": "200+",
-      "published": "Thu, 3 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "[단독] 130만명 100조 빚 신용사면 추진…李, 포용금융 확대 주문",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12225446"
-        },
-        {
-          "title": "[기자의 눈] 법정최고금리 상한 20%, 취약차주 보호 방편 맞나",
-          "source": "에너지경제신문",
-          "url": "https://m.ekn.kr/view.php?key=20261202023207711"
-        },
-        {
-          "title": "[기획] '불사예대 연체율 44.3%'… 취약계층 안전판 마련 서둘러야",
-          "source": "매일일보",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025078"
-        }
-      ]
-    },
-    {
-      "title": "금오산",
+      "title": "욕망의 덫",
       "approx_traffic": "500+",
-      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "published": "Thu, 3 Dec 2026 23:20:00 -0800",
       "news": [
         {
-          "title": "구미 금오산에 ‘하늘다리’ 열렸다",
-          "source": "월간산",
-          "url": "https://san.chosun.com/news/articleView.html?idxno=26367"
+          "title": "“ 사실은 나도... ” 전혜원에게 입양 사실을 고백하는 윤해영 [욕망의 덫] | KBS 261203 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026197380-01-000_MFSC1&program_code=T2026-0209&program_id=PS-2026197380-01-000&section_code=03&broadcast_complete_yn=N&section_id=27853"
         },
         {
-          "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
-          "source": "여행레저신문",
-          "url": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/"
+          "title": "KBS2 일일드라마 '욕망의 덫' 70회 줄거리·71회 예고",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771710"
         },
         {
-          "title": "구미 금오산 하늘다리 개통…18억 원 들여 끊어진 등산로 잇다",
-          "source": "여행레저신문",
-          "url": "https://thetravelnews.co.kr/2026/11/gumi-geumosan-skybridge-walking-trail/"
+          "title": "‘욕망의 덫’ 70회 은설 증거 수집…71회 정선 고백",
+          "source": "제주교통복지신문",
+          "url": "https://www.jejutwn.com/news/article.html?no=465181"
         }
       ]
     },
     {
-      "title": "병역",
+      "title": "lg그룹",
       "approx_traffic": "200+",
-      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "[단독] \"병역특례 아시안게임 제외, 올림픽 3위 이상 유지\"‥개편 권고",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html"
-        },
-        {
-          "title": "\"군대 안 갑니다\" 과연? 아시안게임 병역특례 제외 권고",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331213"
-        },
-        {
-          "title": "병무청 연구용역서 “아시안게임 병역혜택 전면 폐지해야”…정부 논의·결정 주목",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12225423"
-        }
-      ]
-    },
-    {
-      "title": "상무지구",
-      "approx_traffic": "200+",
-      "published": "Thu, 3 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "[무잇슈] \"올해 뚫릴 예정이였지만\"···상무지구-첨단산단 도로 2년 연장",
-          "source": "무등일보",
-          "url": "https://m.mdilbo.com/detail/761123"
-        },
-        {
-          "title": "오늘의 포토〉 상무~첨단 도로 개설사업 2년 연장",
-          "source": "진일보 | 전남일보",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089771"
-        },
-        {
-          "title": "쓰레기에 발목 잡힌 상무~첨단 도로… 1공구 준공 22개월 지연",
-          "source": "한국신용신문",
-          "url": "https://www.creditnews.kr/news/articleView.html?idxno=33262"
-        }
-      ]
-    },
-    {
-      "title": "한준호",
-      "approx_traffic": "5000+",
-      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "‘연대 졸업’ 기재 한준호 “편입전 원광보건대 졸업”…학력자료 누락 사과",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261203/135139775/1"
-        },
-        {
-          "title": "한준호 “연세대 편입 전, 원광보건대 졸업 학력 누락”···청문회 앞두고 사과",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612031811001"
-        },
-        {
-          "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/03/OI5BYSLHHBHKZGXCUA3PTG3GVU/"
-        }
-      ]
-    },
-    {
-      "title": "인수 합병",
-      "approx_traffic": "500+",
-      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "두 가지 인수합병 통제 메커니즘은 상호 작용이 부족하여 기업들이 거래 과정에서 어려움을 겪는다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/hai-co-che-kiem-soat-m-a-con-thieu-lien-thong-doanh-nghiep-gap-kho-khi-giao-dich"
-        },
-        {
-          "title": "실질적인 현금 흐름의 시대.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/thoi-cua-dong-tien-thuc"
-        },
-        {
-          "title": "[이미지] 2026 베트남 M&A 포럼 개요",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/anh-toan-canh-dien-dan-m-a-viet-nam-2026"
-        }
-      ]
-    },
-    {
-      "title": "정성숙",
-      "approx_traffic": "100+",
-      "published": "Thu, 3 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "“감사한 마음만큼은 남기고파”…정성숙 감독 사퇴에 입장문 낸 女유도팀[강홍구의 휘슬]",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261203/135135110/1"
-        },
-        {
-          "title": "유도대표팀 지도자 재정비…정성숙 감독 물러나고 박다솔 합류",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261202165100007"
-        },
-        {
-          "title": "‘관리 소홀’ 논란에도... 정성숙 감독에게 감사 전한 여자 유도 선수들",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/03/KUXFAB73TFGEZN6KHZFGLKZ3YU/"
-        }
-      ]
-    },
-    {
-      "title": "프놈펜 크라운 fc 대 강원",
-      "approx_traffic": "2000+",
-      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "published": "Thu, 3 Dec 2026 23:10:00 -0800",
       "news": []
     },
     {
-      "title": "3기 신도시",
-      "approx_traffic": "200+",
-      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "title": "홍준표 구자욱",
+      "approx_traffic": "500+",
+      "published": "Thu, 3 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "3기 신도시 분양 성적 극과 극…철도교통망에 희비 갈려",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261202_0003893182"
+          "title": "\"더블A 수준 선수에 300억 넘게?\"…홍준표, 구자욱에 쓴소리",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/04/2026120410343591682"
         },
         {
-          "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/economy/property/1290198.html"
+          "title": "‘붉은 유니폼’ 구자욱, ‘역대 최고액’ 308억 원에 전격 SSG행",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8729946"
+        },
+        {
+          "title": "'우승 주장' 구자욱 떠나보낸 삼성…\"전력 구상에 없던 일\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204081100007"
         }
       ]
     },
     {
-      "title": "음악",
-      "approx_traffic": "100+",
-      "published": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "title": "강진광주고속도로",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "대전꿈의오케스트라, 바이올리니스트 대니 구와 영화음악 무대",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771056"
+          "title": "강진군, 강진~광주 고속도로 개통 앞두고 '첫 관문' 꽃단장",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089315"
         },
         {
-          "title": "대전꿈의오케스트라, 바이올리니스트 대니 구와 협연…정기연주회 개최 - 보도자료 | 기사",
+          "title": "광주-강진 고속도로 23일 개통…강진 등 지자체, 관광객 유치전",
           "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/releasecopy/2396434.htm"
+          "url": "https://news.tf.co.kr/read/national/2396394.htm"
+        }
+      ]
+    },
+    {
+      "title": "한학자",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "대통령까지 나섰다가 역풍…이래서 ‘특검’ 거부했나",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331235"
         },
         {
-          "title": "대전꿈의오케스트라 제16회 정기연주회 ‘CINEMA SYMPHONY’ 개최",
-          "source": "금강일보",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197434"
+          "title": "'통일교 국힘 입당' 김건희 내년 1월 22일 1심 선고",
+          "source": "YTN",
+          "url": "https://m.ytn.co.kr/news_view.php?key=202612041616268944&s_mcd=0103"
+        },
+        {
+          "title": "[속보]특검, ‘통일교 집단 입당 혐의’ 김건희에 징역 2년 구형",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041102001"
+        }
+      ]
+    },
+    {
+      "title": "인공위성",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "결로-펼치는 폰… 우주 기술에 호기심 더하니 ‘새 발명’ 보였다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/It/article/all/20261203/135140300/2"
+        },
+        {
+          "title": "中 우주무기 시험…미·중·러 우주 군비 경쟁 가열 [우주로 간다]",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261203145506"
+        }
+      ]
+    },
+    {
+      "title": "이수현",
+      "approx_traffic": "200+",
+      "published": "Thu, 3 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "일본 여대생 선로로 민 중국인...'한국인 의인' 재조명 [앵커리포트]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612021825069250"
+        },
+        {
+          "title": "日 여대생 피살에 중국대사관 앞 항의 시위…경찰과 몸싸움까지",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896100"
+        },
+        {
+          "title": "일본 여대생 살해한 중국인 유학생…中 SNS서 사건 영상 줄줄이 삭제",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60391"
+        }
+      ]
+    },
+    {
+      "title": "반품",
+      "approx_traffic": "500+",
+      "published": "Thu, 3 Dec 2026 22:40:00 -0800",
+      "news": [
+        {
+          "title": "반품 택배 속 ’가출 냥이’…965km 여정의 결말은",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203114051jF2"
+        },
+        {
+          "title": "반품 택배상자에 숨은 반려묘…900여㎞ 떠돌다가 무사 귀가",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261204/135143240/2"
+        },
+        {
+          "title": "주인도 모르게 반품 택배 상자타고 960km 이동한 고양이 [잇슈 SNS]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729917"
+        }
+      ]
+    },
+    {
+      "title": "유수호",
+      "approx_traffic": "500+",
+      "published": "Thu, 3 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041346001"
+        },
+        {
+          "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크를’",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730430"
+        },
+        {
+          "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204023800505"
+        }
+      ]
+    },
+    {
+      "title": "단타",
+      "approx_traffic": "2000+",
+      "published": "Thu, 3 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "SK하이닉스로 '14억' 날린 뒤 깨달았다…올해 63억 번 고수의 단타 비결",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612040612074267"
+        },
+        {
+          "title": "올해만 60억 번 단타 고수의 타이밍…“주식 매매, 오전 '이 시간' 치고 빠져라”",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261203000510"
+        },
+        {
+          "title": "\"수익 나면 '이것'부터 뺀다\"…올해만 63억 번 베테랑의 생존법",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04716646645674912"
         }
       ]
     }
