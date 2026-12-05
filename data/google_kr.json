@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-05T16:36:33+00:00",
+  "fetched_at": "2026-12-05T22:49:43+00:00",
   "items": [
     {
-      "title": "ngoại hạng anh",
-      "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 07:30:00 -0800",
-      "news": [
-        {
-          "title": "Kết quả bóng đá Chelsea - Liverpool: Phục hận bằng chiến thắng \"3 sao\" (Ngoại hạng Anh)",
-          "source": "Tin tức 24h",
-          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-chelsea-liverpool-phuc-han-3-sao-ngoai-hang-anh-c48a1816738.html"
-        },
-        {
-          "title": "HLV Iraola dùng trợ lý giải thích lỗi cản người với trọng tài",
-          "source": "bongda.com.vn",
-          "url": "https://bongda.com.vn/hlv-iraola-dung-tro-ly-giai-thich-loi-can-nguoi-voi-trong-tai-d857689.html"
-        },
-        {
-          "title": "Xabi Alonso chật vật dập tắt sự chỉ trích trước thềm đại chiến Liverpool",
-          "source": "Laodong.vn",
-          "url": "https://laodong.vn/bong-da-quoc-te/xabi-alonso-chat-vat-dap-tat-su-chi-trich-truoc-them-dai-chien-liverpool-1811713.ldo"
-        }
-      ]
-    },
-    {
-      "title": "스포츠중계",
-      "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 07:30:00 -0800",
-      "news": [
-        {
-          "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612041346001"
-        },
-        {
-          "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크를’",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730430"
-        },
-        {
-          "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204023800505"
-        }
-      ]
-    },
-    {
-      "title": "코모",
-      "approx_traffic": "100+",
-      "published": "Sat, 5 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "\"대충격\" '19위' 강등 위기 맨유 진짜 안 풀린다…레알 마드리드, 2004년생 니코 파스 '8000만 유로' 바이백 옵션 보유",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/05/GY3GCNZUGU2WCMDCHA3TEMJVMU/"
-        },
-        {
-          "title": "아스널, MU와 Nico Paz 영입 경쟁 합류…Arteta 요청으로 뛰어들었다",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/news/315159"
-        },
-        {
-          "title": "초대박! '강등 위기' 맨체스터 유나이티드 구할 구세주 등장? 포체티노 체제 '1호 영입' 후보로 파스 급부상→\"1372억 지불할 여력 충분해\"",
-          "source": "MHN스포츠",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1722484"
-        }
-      ]
-    },
-    {
-      "title": "이호재",
-      "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "원로 연극배우 이호재 별세…'햄릿'·'에쿠우스' 출연",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205054400005"
-        },
-        {
-          "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261206_0003897218"
-        },
-        {
-          "title": "원로배우 이호재 별세…60년 연기 외길 걸은 ‘연극계 큰 별’ 지다",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612060053003"
-        }
-      ]
-    },
-    {
-      "title": "chelsea f.c. vs liverpool f.c. standings",
-      "approx_traffic": "2000+",
-      "published": "Sat, 5 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
-        },
-        {
-          "title": "Chelsea vs Liverpool LIVE! Premier League match updates, news and score",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13619528/chelsea-vs-liverpool-live-premier-league-match-updates-news-and-score"
-        },
-        {
-          "title": "Chelsea 3-0 Liverpool: Premier League – as it happened",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates"
-        }
-      ]
-    },
-    {
-      "title": "사업",
-      "approx_traffic": "5000+",
-      "published": "Sat, 5 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224"
-        },
-        {
-          "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
-        },
-        {
-          "title": "[기획·분석] 수도권 서남부 철도 지도를 다시 그리다…‘신분당선 연장선’ 국가철도망 추가검토 반영의 의미와 과제",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338645"
-        }
-      ]
-    },
-    {
-      "title": "레드불 t1",
-      "approx_traffic": "100+",
-      "published": "Sat, 5 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "SOOP, '레드불 리그 오브 잇츠 오운 2026' 한국어 생중계",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261203181835"
-        },
-        {
-          "title": "레클레스와 T1 재회, SOOP LoL 레드불 이벤트전 생중계",
-          "source": "게임메카",
-          "url": "https://www.gamemeca.com/view.php?gid=1784767"
-        },
-        {
-          "title": "[LCK] 페이커 옆에 다시 선 레클레스…T1, 유럽 3대 강호와 격돌",
-          "source": "https://www.asportstv.kr/",
-          "url": "https://www.asportstv.kr/news/articleView.html?idxno=2375"
-        }
-      ]
-    },
-    {
-      "title": "man utd vs coventry city",
+      "title": "옥주현",
       "approx_traffic": "200+",
-      "published": "Sat, 5 Dec 2026 06:40:00 -0800",
+      "published": "Sat, 5 Dec 2026 13:40:00 -0800",
       "news": [
         {
-          "title": "Manchester United vs Coventry City: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt"
-        },
-        {
-          "title": "Bournemouth vs Hull City LIVE! Premier League match updates, news and score",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13619579/bournemouth-vs-hull-city-live-premier-league-match-updates-news-and-score"
-        },
-        {
-          "title": "Audition time at Hull City as Sergej Jakirovic looks for Oli McBurnie's stand-in",
-          "source": "Yorkshire Post",
-          "url": "https://www.yorkshirepost.co.uk/sport/football/audition-time-at-hull-city-as-sergej-jakirovic-looks-for-oli-mcburnies-stand-in-9435045"
-        }
-      ]
-    },
-    {
-      "title": "맨유",
-      "approx_traffic": "5000+",
-      "published": "Sat, 5 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이탈했던 발레바, 경기장 입성",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612060020003"
-        },
-        {
-          "title": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 '충격 버막'...\"어디에도 가지 못하게 해라\" 시위→포체티노 직접 내렸다",
+          "title": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/05/202612052237778691O"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417151332484"
         },
         {
-          "title": "'맨유 감독' 포체티노, '주장' B.페르난데스 향해 따끔한 한 마디...\"예의 갖추고 침착해야\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/05/ME2TKMZUMUYGEZTFMEZDENJWG4/"
+          "title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의 온도차 [박지현의 아트월드]",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612050214269159"
+        },
+        {
+          "title": "“옥주현 비난 성명 배우들 남경주엔 가만 있나”…뮤지컬계에 ‘남경주 인맥’ 불똥 튀었다",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10959684"
         }
       ]
     },
     {
-      "title": "울브스 대 사우샘프턴",
-      "approx_traffic": "1000+",
-      "published": "Sat, 5 Dec 2026 06:30:00 -0800",
+      "title": "날씨 서울",
+      "approx_traffic": "2000+",
+      "published": "Sat, 5 Dec 2026 13:40:00 -0800",
       "news": [
         {
-          "title": "Championship: Wolves 4-0 up against Southampton and heading top; Stoke and West Brom also winning",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ckvg29n25p30t"
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/"
         },
         {
-          "title": "How to watch Wolves vs Saints",
-          "source": "Southampton FC",
-          "url": "https://www.southamptonfc.com/en/news/article/how-to-watch-wolves-vs-saints-2627"
+          "title": "[오늘 날씨] 일요일 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/06/2026120515412636923"
         },
         {
-          "title": "Peixoto | 'We’re going to be ready to play a good game' | Men's First-Team | Latest News",
-          "source": "Wolverhampton Wanderers FC",
-          "url": "https://www.wolves.co.uk/news/mens-first-team/20261204-peixoto-we-re-going-to-be-ready-to-play-a-good-game/"
+          "title": "천둥번개까지 동반한 '겨울 장마'‥내일까지 남부지방 최대 100mm",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871216_37004.html"
+        }
+      ]
+    },
+    {
+      "title": "적금",
+      "approx_traffic": "200+",
+      "published": "Sat, 5 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "청년미래적금 2차 모집 41만 명 가입‥내년 1분기 3차 모집",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/6870744_36932.html"
+        },
+        {
+          "title": "청년미래적금 2차, 41.4만명 계좌 개설…\"내년 1분기에 3차 실시\"",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03949126645674912"
+        },
+        {
+          "title": "청년미래적금 신청자 40% 미가입…내년 소득 문턱 없앤다",
+          "source": "뉴스웍스",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905541"
+        }
+      ]
+    },
+    {
+      "title": "대구날씨",
+      "approx_traffic": "100+",
+      "published": "Sat, 5 Dec 2026 13:00:00 -0800",
+      "news": [
+        {
+          "title": "캠핑카 3대 고립돼 시민 3명 구조…대구·경북 곳곳에 폭우",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206003400053"
+        },
+        {
+          "title": "기상청 \"울릉읍 인근 시간당 100mm 폭우‥안전 확보해야\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6871239_36918.html"
+        },
+        {
+          "title": "경북 울릉도·독도에 호우경보",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731065"
+        }
+      ]
+    },
+    {
+      "title": "예방 접종",
+      "approx_traffic": "500+",
+      "published": "Sat, 5 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731027"
+        },
+        {
+          "title": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203147500530"
+        },
+        {
+          "title": "내년 가을에는 75세 이상 독감 백신 바뀐다…'고면역원성' 주목",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/bio/welfare-medical/6376739"
+        }
+      ]
+    },
+    {
+      "title": "조진웅",
+      "approx_traffic": "100+",
+      "published": "Sat, 5 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "'두번째 시그널', 캐릭터 티저·포스터 공개…조진웅 흔적 싹 지웠다",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612030948172773"
+        },
+        {
+          "title": "김혜수, '소년범 은퇴' 조진웅 탓 6개월 꾹 참았다..이틀간 쏟아낸 '시그널2'·19장 [Oh!쎈 이슈]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G43DOY3BGI3WIYZVG4ZGKMJQMM/"
+        },
+        {
+          "title": "한국선 조진웅 흔적 지웠는데...'시그널' 일본 보도자료엔 이름 등장",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120520260615119"
+        }
+      ]
+    },
+    {
+      "title": "맨시티",
+      "approx_traffic": "200+",
+      "published": "Sat, 5 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "홀란드, 프리미어리그 통산 득점 단독 20위 등극",
+          "source": "Manchester City FC",
+          "url": "https://kr.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63932106"
+        },
+        {
+          "title": "\"마음 따뜻한 바이킹\"…골보다 빛난 엘링 홀란의 인성, 팬들 감동",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-05/202612050100032250002288"
+        },
+        {
+          "title": "'이제 위에는 아구에로 단 한 명' 괴물 홀란, 216경기 만에 178골 폭발→맨시티 역대 최다 득점 2위 등극...리즈에 2-0 완승 '리그 6경기 만의 승리'",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/03/MFTDGZJWGJQTCODGGNQWGMDGHA/"
+        }
+      ]
+    },
+    {
+      "title": "이적",
+      "approx_traffic": "2000+",
+      "published": "Sat, 5 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "'308억' 구자욱의 유탄? '셀프 방출→고향 컴백' 김재환에게 향하나…20인 보호명단 풀릴까",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/06/202612051738772777O"
+        },
+        {
+          "title": "[한마당] 팬에게는 FA가 없다",
+          "source": "국민일보",
+          "url": "https://www.kmib.co.kr/article/20261204500652"
+        },
+        {
+          "title": "삼성 옛 코치 이마에 \"구자욱 이적 충격…프랜차이즈 스타 중 스타였는데\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261205_0003897035"
+        }
+      ]
+    },
+    {
+      "title": "지도",
+      "approx_traffic": "100+",
+      "published": "Sat, 5 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "정병용 하남시의장 \"신도시 교통 불편 반복 안 돼…교통 대책 먼저\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/gyeonggi/6376335"
+        },
+        {
+          "title": "하남시, K-컬처 사업 판 키운다…AI 전문가 영입해 투자유치 강화",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011085"
+        }
+      ]
+    },
+    {
+      "title": "barcelona vs celta",
+      "approx_traffic": "1000+",
+      "published": "Sat, 5 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Flick hace cinco cambios y da descanso a Pedri y Raphinha; el Celta modifica el ataque",
+          "source": "HolaNews",
+          "url": "https://holanews.com/flick-hace-cinco-cambios-y-da-descanso-a-pedri-y-raphinha-el-celta-modifica-el-ataque/"
+        },
+        {
+          "title": "Barcelona 4-1 Celta: Diferencia con el Real Madrid en La Liga tras la goleada azulgrana",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/8928311/"
+        },
+        {
+          "title": "El Barça, a lomos de Adeyemi y Gordon, también vuela sin Lamine",
+          "source": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261205/11701887/resumen-barcelona-celta.html"
         }
       ]
     }
