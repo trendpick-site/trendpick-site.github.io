@@ -1,225 +1,193 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-06T03:54:06+00:00",
+  "fetched_at": "2026-12-06T13:21:50+00:00",
   "items": [
     {
-      "title": "휴직",
-      "approx_traffic": "5000+",
-      "published": "Sat, 5 Dec 2026 18:50:00 -0800",
-      "news": [
-        {
-          "title": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612025217i"
-        },
-        {
-          "title": "20·30대 10명 중 6명 \"육아휴직·근로시간 단축 쓰기 어렵다\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205025400530"
-        },
-        {
-          "title": "'2030 젠더갈등' 없애려 청년들 목소리 들었는데…정책화 쉽지 않네",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/policy/2026/12/06/2026120415500889684"
-        }
-      ]
-    },
-    {
-      "title": "이석희",
+      "title": "번리 대 프레스턴 노스 엔드",
       "approx_traffic": "100+",
-      "published": "Sat, 5 Dec 2026 18:50:00 -0800",
+      "published": "Sun, 6 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261204143035"
+          "title": "Burnley v Preston LIVE: Text commentary & radio analysis from the Championship",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmy0xpwwn9klt"
         },
         {
-          "title": "이석희 인텔 부사장 \"메모리 3사 HBM 탑재 검증 완료\"…TSMC에 도전장",
+          "title": "Burnley vs Preston North End LIVE! Championship match updates, score, stream and free highlights",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13620697/burnley-vs-preston-north-end-live-championship-match-updates-score-stream-and-free-highlights"
+        },
+        {
+          "title": "‘BRING DERBY MENTALITY TO EVERY GAME!’",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/articles/bring-derby-mentality-every-game-000000502.html"
+        }
+      ]
+    },
+    {
+      "title": "내일 날씨",
+      "approx_traffic": "500000+",
+      "published": "Sun, 6 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "[내일 날씨] 전국 겨울비…남부·제주 시간당 10~20㎜ 강한 비",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/tech/2026/12/04/2026120413044230357"
+          "url": "https://www.mt.co.kr/society/2026/12/06/2026120617273193859"
         },
         {
-          "title": "HBM 3사 검증 마친 인텔…AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261204000307"
-        }
-      ]
-    },
-    {
-      "title": "기말고사",
-      "approx_traffic": "200+",
-      "published": "Sat, 5 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "부정행위 인증 글 올린 ‘내신냥이’ 결국···경찰 수사 나섰다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612061025001"
+          "title": "내일 남부, 강풍 동반 강한 비",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0108_202612062150591272"
         },
         {
-          "title": "\"나는 내신냥이, AI로 수학 빼고 1등급\"…부정행위 인증글에 학교 '발칵'",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60474"
-        },
-        {
-          "title": "\"수학 빼고 1등급…머리카락에 카메라 숨겨\" 경찰 조사",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331495"
-        }
-      ]
-    },
-    {
-      "title": "세종역",
-      "approx_traffic": "1000+",
-      "published": "Sat, 5 Dec 2026 18:10:00 -0800",
-      "news": [
-        {
-          "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
-        },
-        {
-          "title": "여주시, 30분대 수도권 생활권 연다…GTX-D 제5차 국가철도망 반영",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338654"
-        },
-        {
-          "title": "[설명] '제5차 국가철도망 구축계획('26~'35)(안)'에는 주요 병목구간 개선, 5극3특 국토균형발전을 위해 필요한 사업을 반영했습니다.",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977304"
-        }
-      ]
-    },
-    {
-      "title": "방탄소년단",
-      "approx_traffic": "200+",
-      "published": "Sat, 5 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "BTS 진, 34번째 생일 맞아 병원 3곳에 1억원씩 기부",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/"
-        },
-        {
-          "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932"
-        },
-        {
-          "title": "잔 속에 담긴 BTS 진…멤버들과 훈훈한 생일 파티 [N샷]",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6377266"
-        }
-      ]
-    },
-    {
-      "title": "the hunger games: sunrise on the reaping",
-      "approx_traffic": "100+",
-      "published": "Sat, 5 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "Box Office: 'Hunger Games' $22M Leads, 'Violent Night 2' Quiet $8M",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
-        },
-        {
-          "title": "‘Sunrise on the Reaping’ Officially Sets 4K Steelbook Release",
-          "source": "Collider",
-          "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-4k-steelbook-release/"
-        },
-        {
-          "title": "'Hunger Games' Leads Slow Box Office Weekend as 'Hexed,' 'Focker-in-Law' Take Steep Drops",
-          "source": "TheWrap",
-          "url": "https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/"
-        }
-      ]
-    },
-    {
-      "title": "남대문시장",
-      "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 17:50:00 -0800",
-      "news": [
-        {
-          "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205044700004"
-        },
-        {
-          "title": "[백세시대 금요칼럼] 남대문 시장 스카프 아저씨 / 신은경",
-          "source": "백세시대",
-          "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215083"
-        },
-        {
-          "title": "남대문 스카프리오, 이번엔 ’라방’ 출격…“카메라 울렁증, 잘 할라나“",
+          "title": "[날씨] 내일 절기 ’대설’ 전국 비…동해안 최대 80㎜",
           "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205133049JLr"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261206184831zCj"
         }
       ]
     },
     {
-      "title": "은마아파트",
-      "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 17:20:00 -0800",
+      "title": "owcs",
+      "approx_traffic": "100+",
+      "published": "Sun, 6 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-          "source": "땅집고",
-          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
+          "title": "ZETA Reach OWCS Lower Final After Sweeping Liquid, Fuel",
+          "source": "RG.org",
+          "url": "https://rg.org/news/esports/zeta-sweep-liquid-dallas-fuel-owcs-world-finals-lower-final"
         },
         {
-          "title": "은마아파트 재건축, 상가 현금청산 갈등에 사업성 악화 우려",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261202001152"
+          "title": "T1 Sweeps Team Liquid to Reach Upper Semifinals",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/03/t1-weibo-gaming-sweep-overwatch-champions-series-semifinals"
         },
         {
-          "title": "재초환 부담금 현실화에 삼성물산 GS건설 등 건설사들 셈법 복잡해진다 : 수주·착공 지연 우려에 사업전략도 고심",
-          "source": "허프포스트코리아",
-          "url": "https://www.huffingtonpost.kr/article/262689"
+          "title": "Overwatch Champions Series kicks off World Finals in China",
+          "source": "The Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/sports/overwatch-champions-series-kicks-off-world-finals-in-china/article_eaf01bde-4249-55d6-a3b4-adf6c70036e2.html"
         }
       ]
     },
     {
-      "title": "디트로이트 대 보스턴",
+      "title": "국가유공자",
       "approx_traffic": "500+",
-      "published": "Sat, 5 Dec 2026 16:50:00 -0800",
+      "published": "Sun, 6 Dec 2026 03:40:00 -0800",
       "news": [
         {
-          "title": "보스턴, 디트로이트 꺾고 NBA컵 4강 진출 : NBA",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1147399"
+          "title": "“국가유공자 요건은 인정, 등급은 미달”… 325호정 중 혼자 탈락한 제1연평해전 통신병",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60423"
         },
         {
-          "title": "보스턴 대 디트로이트…테이텀 26점과 로빈슨 16.2점 격돌 : NBA",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1146866"
+          "title": "[단독]제1연평해전 참전 장병 1명, 국가유공자 최종 탈락…심사 4명 중 3명만 인정",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261127_0003886529"
         },
         {
-          "title": "보스턴, 디트로이트 117-103 격파…테이텀 27점 폭발 : NBA",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1147386"
+          "title": "개금종합사회복지관, 국가유공자에 ‘겨울愛 온기’ 전해",
+          "source": "현대불교",
+          "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=506769"
         }
       ]
     },
     {
-      "title": "lg그룹",
+      "title": "cuaca besok",
+      "approx_traffic": "500+",
+      "published": "Sun, 6 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "BMKG Ungkap Sebaran Hujan dan Ancaman Cuaca Ekstrem di Indonesia",
+          "source": "Demokratis.co.id",
+          "url": "https://demokratis.co.id/bmkg-sebaran-hujan-cuaca-ekstrem"
+        },
+        {
+          "title": "BMKG Minta Warga Waspada Hujan Sedang dan Petir di Sejumlah Daerah pada Hari Minggu",
+          "source": "Aktual.com",
+          "url": "https://aktual.com/bmkg-minta-warga-waspada-hujan-sedang-dan-petir-di-sejumlah-daerah-pada-hari-minggu/"
+        },
+        {
+          "title": "Prakiraan Cuaca Indonesia Minggu Ini Periode 4 – 10 Desember 2026 Musim Hujan Semakin Meluas, Hujan Signifikan Mulai Mendominasi Sebagian Besar Wilayah Indonesia - Potensi Hujan Minggu Depan",
+          "source": "https://www.rakyatpos.id/",
+          "url": "https://www.rakyatpos.id/2026/12/prakiraan-cuaca-indonesia-minggu-ini-periode-4-10-desember-2026-musim-hujan-semakin-meluas-hujan-signifikan-mulai-mendominasi-sebagian-besar-wilayah-indonesia-potensi-hujan-minggu-depan.html"
+        }
+      ]
+    },
+    {
+      "title": "엄지원",
       "approx_traffic": "200+",
-      "published": "Sat, 5 Dec 2026 16:50:00 -0800",
+      "published": "Sun, 6 Dec 2026 03:40:00 -0800",
       "news": [
         {
-          "title": "LG전자, 하위 고과 C등급 20% 강제 할당 논란",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316898"
+          "title": "'보검 매직컬2' 박보검, 만만찮은 손님들에 진땀",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120611007216964"
         },
         {
-          "title": "류재철 LG전자 CEO, 사무직 'C등급 20% 강제할당' 의혹…회사 \"사실 없다\"",
-          "source": "CEO저널",
-          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11232"
+          "title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 활약 ('보검 매직컬2')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/ME2GKYRQG44TSZLEGIZTCMDFHA/"
         },
         {
-          "title": "[LG, 3년의 증명] ①구광모의 ABC 승부수…엑사원 산업 현장 적용, 바이오 후기 임상 진입",
-          "source": "대한경제",
-          "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612021003110350595"
+          "title": "고경표 빠진 '보검 매직컬2', 박보검 촬영지 분위기 살릴 수 있을까?",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773681"
+        }
+      ]
+    },
+    {
+      "title": "sxmb",
+      "approx_traffic": "200+",
+      "published": "Sun, 6 Dec 2026 03:40:00 -0800",
+      "news": []
+    },
+    {
+      "title": "천하장사 씨름대회",
+      "approx_traffic": "200+",
+      "published": "Sun, 6 Dec 2026 03:30:00 -0800",
+      "news": [
+        {
+          "title": "울주군청 김무호, 이만기 이후 42년 만에 한라급 출신 천하장사",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206049300007"
+        },
+        {
+          "title": "최정만, 영암천하장사씨름대회서 통산 27번째 금강장사",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261205_0003897172"
+        },
+        {
+          "title": "'살아 있는 금강불괴' 4관왕 목표 이룬 36살 베테랑, 최정만의 27번째 장사 타이틀",
+          "source": "노컷뉴스",
+          "url": "https://www.nocutnews.co.kr/news/6617676"
+        }
+      ]
+    },
+    {
+      "title": "sk하이닉스 자회사 솔리다임의 미국 반도체 공장 건설 철회 이유와 최신 소식 알려줘",
+      "approx_traffic": "500+",
+      "published": "Sun, 6 Dec 2026 03:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "다랑어",
+      "approx_traffic": "100+",
+      "published": "Sun, 6 Dec 2026 03:10:00 -0800",
+      "news": [
+        {
+          "title": "\"참치회 맘껏 먹을 수 있나\"…애호가들 좋아할 '희소식'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120623391"
+        },
+        {
+          "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204169900051"
+        },
+        {
+          "title": "참다랑어 더 잡을 수 있게 되었다. 대형 참다랑어 어획 쿼터 75.8% 추가 확보",
+          "source": "서울Pn",
+          "url": "https://go.seoul.co.kr/news/prnewsView.php?id=460786"
         }
       ]
     }
