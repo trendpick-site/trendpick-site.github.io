@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-06T21:28:51+00:00",
+  "fetched_at": "2026-12-07T02:52:31+00:00",
   "items": [
     {
-      "title": "전투기",
+      "title": "박홍근",
       "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 12:20:00 -0800",
+      "published": "Sun, 6 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612052124001"
+          "title": "박홍근, 국회 예산심사 비판…\"스스로 만든 법 버젓이 어겨\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207082205sF2"
         },
         {
-          "title": "\"\"미 F16기 조종사, 아군기의 오인 사격 받은 뒤 자동탈출 \"-- CENTCOM",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261207_0003897788"
+          "title": "예산처 장관, 여야 작심 비판 \"오래된 관행이라고 해서 정당한 것은 아냐\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/07/OOVNNKX3MZHRZICQ2YNDJCH2U4/"
         },
         {
-          "title": "미국, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/6871267_36925.html"
+          "title": "박홍근, 여야 예산심사 비판 “국회법 버젓이 어겨”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261207/135152288/2"
         }
       ]
     },
     {
-      "title": "겨울",
-      "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 12:20:00 -0800",
-      "news": [
-        {
-          "title": "12월 물폭탄에 '잠기고, 고립되고'‥눈 녹은 스키장은 휴장",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871330_37004.html"
-        },
-        {
-          "title": "“결국 동남아 안 간다?”…겨울에도 한국 여행객들 ‘주춤’한 이유 [잇슈#태그]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731354"
-        },
-        {
-          "title": "눈 대신 비·얇은 패딩…포근한 겨울이 바꾼 풍경",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/IPT20261206000005365?section=gallery/index"
-        }
-      ]
-    },
-    {
-      "title": "댈러스 대 세인트루이스 시티 sc",
-      "approx_traffic": "1000+",
-      "published": "Sun, 6 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "St. Louis City SC at FC Dallas - MLS Game Summary - Dec 06, 2026",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/sports/mls/event/2026/3039064/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=MLS&tile=1"
-        },
-        {
-          "title": "UCLA Bruins at Indiana Hoosiers - NCAAF Game Summary - Dec 05, 2026",
-          "source": "USA Today",
-          "url": "https://sportsdata.usatoday.com/football/ncaaf/summary/3038071"
-        },
-        {
-          "title": "Florida State Seminoles at Notre Dame Fighting Irish - WNCAAB Game Summary - Dec 06, 2026",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/sports/wncaab/event/2026/3028602/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=WNCAAB&tile=4"
-        }
-      ]
-    },
-    {
-      "title": "아틀레티코 대 레알 베티스",
-      "approx_traffic": "10000+",
-      "published": "Sun, 6 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "'아쉽다!' 이강인의 미친 '오버헤드킥', 골망 갈랐지만 오프사이드...리그 2호 도움으로 ATM 2-1 리드 전반 종료",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/sports/football/2026/12/07/MIZDMODDGNTDENBXGA4GCYJZHA/"
-        },
-        {
-          "title": "이강인, 이번엔 5분 만에 어시스트 폭발! 코너킥 처리→푸빌 선제골...베티스전 1-0 리드",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/07/202612070447777026O"
-        },
-        {
-          "title": "'와!' 이강인 시즌 2호 도움 나왔다! 환상 오버헤드킥 득점은 오프사이드 취소…아틀레티코, 베티스에 2-1 리드 (전반 종료)",
-          "source": "마이데일리",
-          "url": "https://www.mydaily.co.kr/page/view/2026120705034714741"
-        }
-      ]
-    },
-    {
-      "title": "황희찬",
-      "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "‘국가대표 공격수’ 황희찬, 결국 프리미어리그로 돌아가나…울버햄튼, 10경기 연속 무패→선두 등극 “PL로 빠르게 복귀할 충분한 가능성 있다”",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700066"
-        },
-        {
-          "title": "[bundes.review] 또 졌다! ‘황희찬 45분’ 샬케, BVB에 0-1 패...리그 ‘9G 무승’ 최악 부진",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101891"
-        },
-        {
-          "title": "‘9경기 연속 침묵’ 韓 국가대표 공격수 어쩌나…1대 8 굴욕적인 대패 속 혹평 나왔다 “황희찬은 완전히 실패한 영입”",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/9%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E1%84%8E%E1%85%B5%E1%86%B7%E1%84%86%E1%85%AE%E1%86%A8-%E9%9F%93-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%80%E1%85%A7%E1%86%A8%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%A5%E1%84%8D%E1%85%A5%E1%84%82%E1%85%A1--1%E1%84%83%E1%85%A2-8-%E1%84%80%E1%85%AE%E1%86%AF%E1%84%8B%E1%85%AD%E1%86%A8%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%83%E1%85%A2%E1%84%91%E1%85%A2-%E1%84%89%E1%85%A9%E1%86%A8-%E1%84%92%E1%85%A9%E1%86%A8%E1%84%91%E1%85%A7%E1%86%BC-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%86%BB%E1%84%83%E1%85%A1-%E1%84%92%E1%85%AA%E1%86%BC%E1%84%92%E1%85%B4%E1%84%8E%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%AA%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%92%E1%85%B5-%E1%84%89%E1%85%B5%E1%86%AF%E1%84%91%E1%85%A2%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/blt8ecb6e59f638f602"
-        }
-      ]
-    },
-    {
-      "title": "athletic bilbao vs real madrid standings",
-      "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
-        },
-        {
-          "title": "The \"hidden cats\" are not dead: Lamine Yamal clip brings the ghost of Negreira back to Real Madrid!",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-za/news/the-hidden-cats-are-not-dead-lamine-yamal-clip-brings-the-ghost-of-negreira-back-to-real-madrid/blta7213ec7d4108650"
-        },
-        {
-          "title": "Mourinho sparks debate: LaLiga may have been decided before it even began!",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-za/news/mourinho-sparks-debate-laliga-may-have-been-decided-before-it-even-began/blt02315b2f7660dbcf"
-        }
-      ]
-    },
-    {
-      "title": "유벤투스 대 우디네세",
-      "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 10:10:00 -0800",
-      "news": [
-        {
-          "title": "유벤투스 vs 우디네세 중계 – 세리에A 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4549240"
-        },
-        {
-          "title": "딱 5분 뛰고 사고는 제대로 쳤다… 상대 뺨 때리고 퇴장당한 유벤투스 콜로 무아니, 스팔레티 감독 대노",
-          "source": "베스트일레븐",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=314526"
-        },
-        {
-          "title": "[오늘의 영상] 축구인가? 복싱인가?",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8726565"
-        }
-      ]
-    },
-    {
-      "title": "arsenal",
-      "approx_traffic": "200+",
-      "published": "Sun, 6 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
-        },
-        {
-          "title": "Tottenham let derby win slip as Arsenal salvage 1-1 draw",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/07/BW7PILS65BHGFFHGWCEXGIWB7M/"
-        },
-        {
-          "title": "Team news: Rice, Havertz and Eze start the derby",
-          "source": "Arsenal.com",
-          "url": "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ"
-        }
-      ]
-    },
-    {
-      "title": "축구중계",
-      "approx_traffic": "500+",
-      "published": "Sun, 6 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/where-to-watch"
-        },
-        {
-          "title": "축구 예측 적중률: 최근 30일 결과",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/predictions/results"
-        },
-        {
-          "title": "주말 해외축구 일정 – FA컵·유럽 5대 리그 빅매치 및 실시간 중계 가이드 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/weekend-football"
-        }
-      ]
-    },
-    {
-      "title": "무료중계",
+      "title": "캐시워크 정답",
       "approx_traffic": "100+",
-      "published": "Sun, 6 Dec 2026 08:30:00 -0800",
+      "published": "Sun, 6 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "스포르팅 히혼 vs 그라나다 중계 – 라리가2 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4567398"
+          "title": "기후시민 선언 캐시워크 돈 버는 퀴즈, 정답은?",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261207085646372"
         },
         {
-          "title": "CAF 챔피언스리그 2026/27 경기 결과·일정: 라운드별 전체 경기 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/season/27949"
+          "title": "[N잡 앱테크] 캐시워크, 12월7일 오전 10시 돈버는퀴즈 정답",
+          "source": "잡포스트",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243294"
         },
         {
-          "title": "Nouadhibou vs Espérance de Tunis 중계 – CAF 챔피언스리그 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4669525"
+          "title": "12월 6일 캐시워크 돈버는퀴즈 정답…르까프 패딩 부츠 굽 높이는?",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=417317"
+        }
+      ]
+    },
+    {
+      "title": "류필립",
+      "approx_traffic": "500+",
+      "published": "Sun, 6 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "시댁 빚 갚은 미나 두고…류필립, 혼자 미국행 \"잔소리에 멘붕\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120708212930149"
+        },
+        {
+          "title": "\"기생충이랑 뭐가 다르냐\"…류필립, 미나 두고 美 떠난 이유",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120624687"
+        },
+        {
+          "title": "'17살 연상♥' 류필립, 미나 떠나 미국 간 이유..\"기생충과 뭐가 달라\"",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261205074154208"
+        }
+      ]
+    },
+    {
+      "title": "강유정",
+      "approx_traffic": "2000+",
+      "published": "Sun, 6 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "[단독] 스쿨존 강화하자던 강유정, 스쿨존 8차례 위반",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/07/EEPQCJC3RZCM3JRQLXNWIF3VYQ/"
+        },
+        {
+          "title": "‘스쿨존 난폭운전’ 지적한 강유정...본인은 ‘8번’ 속도·신호 위반",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331648"
+        },
+        {
+          "title": "“스쿨존 4번 위반” 박장범 임명 막겠다던 강유정…본인은 ‘스쿨존 8차례 위반’",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10960705"
+        }
+      ]
+    },
+    {
+      "title": "해장와퍼",
+      "approx_traffic": "200+",
+      "published": "Sun, 6 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "연말 해장은 버거지...버거킹, 최자와 협업해 해장 와퍼 출시",
+          "source": "부산파이낸셜뉴스",
+          "url": "https://busan.fnnews.com/news/202612041132216466?pg=mny"
+        },
+        {
+          "title": "[똑똑한한끼] 버거킹, BBQ, 풀무원, 원앤원, 국순당, 부드바르, 로운 샤브샤브, 동서식품, 롯데웰푸드, 하이트진로, 셀렉스, 오뚜기",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261204025428741"
+        },
+        {
+          "title": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시",
+          "source": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026120514423546328"
+        }
+      ]
+    },
+    {
+      "title": "일본 엔",
+      "approx_traffic": "1000+",
+      "published": "Sun, 6 Dec 2026 16:50:00 -0800",
+      "news": [
+        {
+          "title": "100엔당 820원 환율, 19년 만에 최저 \"돈 쓰는 맛 나요\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/"
+        },
+        {
+          "title": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120728457"
+        },
+        {
+          "title": "원화에도 밀린 엔화‥\"한국 여행도 그림의 떡\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871395_37012.html"
+        }
+      ]
+    },
+    {
+      "title": "한재승",
+      "approx_traffic": "2000+",
+      "published": "Sun, 6 Dec 2026 16:40:00 -0800",
+      "news": [
+        {
+          "title": "'초대형 트레이드로 KIA행' 불펜 기대주는 2028년에 돌아온다…\"이의리한테 꼭 1억 받겠다\"",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023876"
+        },
+        {
+          "title": "\"다시 증명하겠다\" 정해영·윤도현·한재승 나란히 상무로...2028년 6월 전역",
+          "source": "KBC광주방송",
+          "url": "https://www.ikbc.co.kr/article/view/kbc202612070030"
+        },
+        {
+          "title": "KIA 어쩌나, '타이거즈 1위' 이 선수 없이 1년 넘게 버텨야 한다…\"제가 없어도 뒤처지지 않을 거예요\"",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2226671"
+        }
+      ]
+    },
+    {
+      "title": "학교",
+      "approx_traffic": "500+",
+      "published": "Sun, 6 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "국화 두 송이 사이로 들려온 “반가워요” “안녕”···세종 흉기난동 중학교 첫 등굣길",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612070951001"
+        },
+        {
+          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207059500011"
+        },
+        {
+          "title": "김건학, 경찰 ‘관계성 범죄 총력 대응’ 기간에 범행",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731317"
+        }
+      ]
+    },
+    {
+      "title": "피클",
+      "approx_traffic": "1000+",
+      "published": "Sun, 6 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612070914437002"
+        },
+        {
+          "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207049900030"
+        },
+        {
+          "title": "[단독]“AI 비서 상담전화 받으면 현타 온다”…노동부 고객센터, 앞으로 상담 제한",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612070600081"
+        }
+      ]
+    },
+    {
+      "title": "샘 올트먼",
+      "approx_traffic": "5000+",
+      "published": "Sun, 6 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
+        },
+        {
+          "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38436"
         }
       ]
     }
