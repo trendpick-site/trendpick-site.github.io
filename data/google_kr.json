@@ -1,225 +1,215 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-07T13:08:41+00:00",
+  "fetched_at": "2026-12-08T02:56:25+00:00",
   "items": [
     {
-      "title": "bangladesh vs south africa",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 03:50:00 -0800",
+      "title": "이혜영",
+      "approx_traffic": "10000+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "South Africa vs Bangladesh, 3rd ODI LIVE score: Latest updates, ball-by-ball commentary",
-          "source": "Sportstar",
-          "url": "https://sportstar.thehindu.com/cricket/south-africa-vs-bangladesh-3rd-odi-live-score-updates/article71786815.ece"
-        },
-        {
-          "title": "South Africa vs Bangladesh 3rd ODI Live Score: Stubbs On A Roll, Hriday Holes Out | BAN 74/3 (19)",
-          "source": "Outlook India",
-          "url": "https://www.outlookindia.com/sports/cricket/south-africa-vs-bangladesh-3rd-odi-live-score-cricket-proteas-scorecard-wickets-updates-commentary"
-        },
-        {
-          "title": "South Africa vs Bangladesh, 3rd ODI Live score and updates from Cape Town",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-bangladesh-3rd-odi-live-score-updates-cape-town-3055991-2026-12-07"
-        }
-      ]
-    },
-    {
-      "title": "눈",
-      "approx_traffic": "200000+",
-      "published": "Mon, 7 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "여름 장마전선이 왜 지금…‘이런 거구나’ 슈퍼 엘니뇨 실감",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331750"
-        },
-        {
-          "title": "때아닌 12월 길고 요란한 비 원인은…이례적 봄철 기압계",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732289"
-        },
-        {
-          "title": "'이례적 겨울비' 이번 주도 계속...수요일 강원 산간 폭설",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0108_202612072145071440"
-        }
-      ]
-    },
-    {
-      "title": "두번째 시그널",
-      "approx_traffic": "100+",
-      "published": "Mon, 7 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "조진웅, 오늘 TV 복귀… 정의로운 형사로 ‘두번째 시그널’ 시청자 만난다",
-          "source": "TWIG",
-          "url": "https://www.twig24.com/news/entertainments/2026/12/07/20261207500102"
-        },
-        {
-          "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207019300005"
-        },
-        {
-          "title": "AI로 못 지운 조진웅···‘두 번째 시그널’ 오늘 공개",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612071440001"
-        }
-      ]
-    },
-    {
-      "title": "백상아리",
-      "approx_traffic": "100+",
-      "published": "Mon, 7 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "호주서 또 상어 공격에 20대 서퍼 숨져…올해 6명째 사망",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261206037400084"
-        },
-        {
-          "title": "파손된 보드만 남긴 몸길이 3m 백상아리의 습격…호주 휴양지 덮친 ‘죽음의 그림자’",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261206580279"
-        },
-        {
-          "title": "'3m 백상아리'가 덮쳤다...호주 22세 서퍼, 사망 비보 \"다리와 서핑보드 일부만 발견, 해변 폐쇄\"",
+          "title": "이혜영, 전남편 이상민에 눈물의 영상편지…\"미안하다 한마디면 돼\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/07/202612070236777504O"
-        }
-      ]
-    },
-    {
-      "title": "최동석",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 03:30:00 -0800",
-      "news": [
-        {
-          "title": "박지윤, 최동석과 법적 분쟁 속 근황…\"밥 한 끼 차리기도 버거웠지만\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261206_0003897748"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120808063214735"
         },
         {
-          "title": "박지윤, 최동석과 상간자 갈등 속 근황…\"한동안 밥 한 끼 차리기도 버거워\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6377749"
-        },
-        {
-          "title": "박지윤·최동석, 이혼소송 속 각자의 행복 찾았다..되찾은 일상 [Oh!쎈 이슈]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/MFRDSOBRMIZTSNLCMQYDAOJSHE/"
-        }
-      ]
-    },
-    {
-      "title": "이건재",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 03:20:00 -0800",
-      "news": [
-        {
-          "title": "KAIST, 반도체에 '기억' 새기는 기술 구현...초저전력 AI 반도체 활용 기대",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261207000145"
-        },
-        {
-          "title": "레이저로 반도체에 '기억' 새긴다…뇌 모방 AI 기술 새 길",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/daejeon-chungnam/6377961"
-        },
-        {
-          "title": "반도체 박막에 신호 처리·기억 동시 구현…초저전력 AI 반도체 개발 기여",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026120708293099143"
-        }
-      ]
-    },
-    {
-      "title": "비행",
-      "approx_traffic": "500+",
-      "published": "Mon, 7 Dec 2026 03:10:00 -0800",
-      "news": [
-        {
-          "title": "中, 방탄복 입고 포복하는 로봇 병사 공개… ‘드론 항모’도 곧 취역",
+          "title": "이혜영, '누드화보 고소' 이상민에 의미심장..\"미안하다' 한마디면 친구되는데\" 눈물 [Oh!쎈 이슈]",
           "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/12/07/T26YOJ3BCRGBXBPHRMGBSRUFDE/"
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GA4TEYLDGE3TEZLEGY4GCZRRMM/"
         },
         {
-          "title": "[포토뉴스]중 주하이 에어쇼 개막…스텔스 무인기 CH-7 전시",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/20261207202600A/?cp"
-        },
-        {
-          "title": "'태평양 진출' 노리나…중국 박람회 첨단 무기 대거 공개",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881690"
+          "title": "이혜영, 전남편 이상민에 눈물의 영상편지 \"미안하단 한마디면 좋은 친구 될 것\"",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612080740011212"
         }
       ]
     },
     {
-      "title": "김용하",
-      "approx_traffic": "100+",
-      "published": "Mon, 7 Dec 2026 03:10:00 -0800",
+      "title": "복권",
+      "approx_traffic": "5000+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "넥슨게임즈 김용하 \"디나미스원 때문에 블루아카이브 개발 차질\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207120900017"
+          "title": "\"로또 1등 되면…\" 승객에게 복권 건넨 택시 기사 한마디",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/08/2026120808401595320"
         },
         {
-          "title": "김용하 본부장, 디나미스원 정면 반박 'MX BLADE'는 회사 자산\"",
-          "source": "디스이즈게임",
-          "url": "https://www.thisisgame.com/articles/433999"
-        },
-        {
-          "title": "\"개발진 믿고 일정 조정했는데\"…김용하, 블아 사보타주 의혹에 참담",
+          "title": "승객에게 로또 건넨 택시 기사, 1등 당첨 시 부탁한 '한마디' 뭉클",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/it-science/game-review/6378890"
+          "url": "https://www.news1.kr/society/general-society/6378961"
+        },
+        {
+          "title": "\"1등 되면 20%는 보육원에\"…택시 기사가 승객에게 '로또' 건네며 한 말 [따뜻했슈]",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612080827113869"
         }
       ]
     },
     {
-      "title": "장인화",
+      "title": "사관학교",
       "approx_traffic": "500+",
-      "published": "Mon, 7 Dec 2026 03:00:00 -0800",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "포스코그룹 차기 회장 인선 시동…‘동일선상 출발’ 장인화, 연임 청신호 켜지나",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002646"
+          "title": "\"강신철은 진짜 나쁜 사람\"... 분노하는 軍 원로들",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/2026/12/06/YWPCXL4CS5BXLDN6OGNEZCBZUE/"
         },
         {
-          "title": "‘덕장’ 장인화 포스코 회장 연임에 쏠리는 눈",
-          "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12099132"
+          "title": "[기고]지도자의 무책임한 말, 젊은이들은 무엇을 배우는가?",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11636907"
         },
         {
-          "title": "재해율 오르고 실적 꺾였는데 상여금↑…장인화 포스코 회장 연임론 '물음표'",
-          "source": "https://www.ppss.kr/",
-          "url": "https://www.ppss.kr/news/articleView.html?idxno=325198"
+          "title": "느닷없는 국군사관학교 창설 숨은 목적은? … 선거용? 거대 토건 판 이권용?",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750194.html"
         }
       ]
     },
     {
-      "title": "달러",
-      "approx_traffic": "500+",
-      "published": "Mon, 7 Dec 2026 02:50:00 -0800",
+      "title": "초과 근무",
+      "approx_traffic": "1000+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6871559_36932.html"
+          "title": "초과근무 허위 작성해 수당 최대 600만원 ‘꿀꺽’…중·고교 교직원 10명 송치",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261208/135159546/2"
         },
         {
-          "title": "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448273"
-        },
-        {
-          "title": "바클레이즈 \"기업 달러 매도에 원화 강세 지속…내년말 1,230원\"",
+          "title": "초과근무수당 부정 수령한 중학교 교직원 10명 송치",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207114100008"
+          "url": "https://www.yna.co.kr/view/AKR20261207150600054"
+        },
+        {
+          "title": "수기 대장 꾸며 초과근무수당 부정 수령…목포 사립학교 교직원 10명 송치",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500022"
+        }
+      ]
+    },
+    {
+      "title": "전병우",
+      "approx_traffic": "500+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/6871750_36946.html"
+        },
+        {
+          "title": "‘FA 전병우’, 삼성과 4년 최대 14억원에 재계약",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/sports/baseball/1290994.html"
+        }
+      ]
+    },
+    {
+      "title": "대한민국 국세청",
+      "approx_traffic": "200+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "국세청 직원 절반이 여성인데, 고위직 40명 중엔 1명 뿐",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612070742001"
+        },
+        {
+          "title": "OECD \"국세청 고위직 40명 중 여성 단 1명\"…전세계 최하위권",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.99099001888"
+        },
+        {
+          "title": "국세청, 여성과장 3년새 5배 늘었지만…고위직은 1명뿐",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026120709375480400"
+        }
+      ]
+    },
+    {
+      "title": "수학",
+      "approx_traffic": "500+",
+      "published": "Mon, 7 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "김재원 \"가정에 씻을 수 없는 상처 줄 텐데\"…한준호에 추가 의혹 암시",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331860"
+        },
+        {
+          "title": "주진우 “한준호, 육아휴직 신청 뒤 홀로 싱가포르 유학…부정수급 의혹”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8732817"
+        },
+        {
+          "title": "한준호 \"투포환 전북체전 1위\"…진종오 \"수상·출전 이력 없어\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/08/BRBGRWSFRVAENOP6OXXNBYI3E4/"
+        }
+      ]
+    },
+    {
+      "title": "용리단길",
+      "approx_traffic": "200+",
+      "published": "Mon, 7 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261207000204"
+        },
+        {
+          "title": "주류업계, 브랜드 체험·사회공헌·수출 확대…연말 행보 다각화",
+          "source": "세계일보",
+          "url": "https://m.segye.com/view/20261207504394"
+        },
+        {
+          "title": "의자 없는 맥줏집이 뜬다…테라 맥주도 가세한 '타치노미' 바람",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/industry/distribution/6378668"
+        }
+      ]
+    },
+    {
+      "title": "대장-홍대선",
+      "approx_traffic": "500+",
+      "published": "Mon, 7 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "서울2호선 신정지선 김포 연장 계획 반영··· 대장홍대선 청라 연장 밀렸나",
+          "source": "인천투데이",
+          "url": "https://www.incheontoday.com/news/articleView.html?idxno=327427"
+        },
+        {
+          "title": "인천 계양구, 대장홍대선 계양·청라 연장 국가철도망 반영 재촉구",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724761"
+        },
+        {
+          "title": "[패트롤] 인천시 영종구-제물포구-강화군-검단구-계양구",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261208020140025"
+        }
+      ]
+    },
+    {
+      "title": "흑백요리사3",
+      "approx_traffic": "200+",
+      "published": "Mon, 7 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208070900005"
+        },
+        {
+          "title": "[공식] '와인 바꿔치기 논란' 안성재 품는다..'흑백요리사3' 내년 1월 공개",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GBSTEZJVMQ3DKMJTHEZGEZRQMU/"
         }
       ]
     }
