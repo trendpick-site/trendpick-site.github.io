@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-10T03:41:38+00:00",
+  "fetched_at": "2026-12-10T18:57:01+00:00",
   "items": [
     {
-      "title": "경찰 계급",
-      "approx_traffic": "5000+",
-      "published": "Wed, 9 Dec 2026 18:20:00 -0800",
-      "news": [
-        {
-          "title": "‘투포환 1위·태권도 3단' 거짓 논란... 한준호 “과장 있었다, 송구”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/10/UYAMBGQLTBFZRAEULQUKDKQ2VM/"
-        },
-        {
-          "title": "[뉴스특보] 한준호 인사청문회…의혹‧논란 해소될까?",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210122304gMt"
-        },
-        {
-          "title": "청와대 \"한준호, 입장 길게 설명 기회 없었다…장관 되면 리더십 발휘할 것\"",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12332277"
-        }
-      ]
-    },
-    {
-      "title": "보증금",
-      "approx_traffic": "500+",
-      "published": "Wed, 9 Dec 2026 18:20:00 -0800",
-      "news": [
-        {
-          "title": "주택도시보증공사, 전월세 안심신탁 사업 토론회 개최",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/RW7LAHESRBA7LEBCRF4HVTKHJE/"
-        },
-        {
-          "title": "\"전세 위험성 분산할 기구 필요…유동성 흡수 효과도\"",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448815"
-        },
-        {
-          "title": "전월세 안심신탁으로 보증금 관리 나선 HUG…\"임대인별 유인책 필요\"",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261209001236"
-        }
-      ]
-    },
-    {
-      "title": "강백호",
+      "title": "oath",
       "approx_traffic": "200+",
-      "published": "Wed, 9 Dec 2026 18:20:00 -0800",
+      "published": "Thu, 10 Dec 2026 09:40:00 -0800",
       "news": [
         {
-          "title": "20년 만에 '한화 역사'→가을야구 위해 꼭 필요했던 '절친' 잔류…\"ML 불발, 아쉽지만 든든하네요\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/09/GA2GEZLFMEYDOY3GMNSGEN3DMU/"
+          "title": "10 new officers accept oath",
+          "source": "The Elkhart Truth",
+          "url": "https://www.elkharttruth.com/hometown/10-new-officers-accept-oath/article_370b4dfe-145b-5a7a-acb0-753c531ca4a5.html"
         },
         {
-          "title": "'36년 만의 신인왕+골글' 허인서가 캐릭터로 나왔다! 한화, '또다른 GG' 강백호와 브랜디드 상품 출시",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/09/2026120913443290030"
+          "title": "Mansouri’s tears reignite France’s debate over secularism",
+          "source": "The Arab Weekly",
+          "url": "https://thearabweekly.com/mansouris-tears-reignite-frances-debate-over-secularism"
         },
         {
-          "title": "꽃다발 받는 한화 강백호",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261208_0021560864"
+          "title": "French Muslim Council Condemns Humiliation of Hager Mansouri During Oath Ceremony",
+          "source": "Morocco World News",
+          "url": "https://www.moroccoworldnews.com/2026/12/350510/french-muslim-council-condemns-humiliation-of-hager-mansouri-during-oath-ceremony/"
         }
       ]
     },
     {
-      "title": "서명옥",
+      "title": "야기엘로니아 비아위스토크 대 크리스털 팰리스",
+      "approx_traffic": "500+",
+      "published": "Thu, 10 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
+          "source": "National Catholic Reporter",
+          "url": "https://www.ncronline.org/vatican/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-rome"
+        },
+        {
+          "title": "Pope at Angelus: God frees us from what dehumanizes us",
+          "source": "Vatican News",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html"
+        },
+        {
+          "title": "Pope: Mary’s beauty is that of a ‘magnifica humanitas’",
+          "source": "Aleteia EN",
+          "url": "https://aleteia.org/2026/12/08/pope-marys-beauty-is-that-of-a-magnifica-humanitas/"
+        }
+      ]
+    },
+    {
+      "title": "bangladesh vs south africa",
       "approx_traffic": "200+",
-      "published": "Wed, 9 Dec 2026 18:10:00 -0800",
+      "published": "Thu, 10 Dec 2026 09:00:00 -0800",
       "news": [
         {
-          "title": "국힘 \"조희대 탄핵은 헌정 파괴‥민주당에 내란죄 물어야\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6872324_36911.html"
+          "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/match-preview"
         },
         {
-          "title": "장동혁 \"이재명 정권, 국민에게서 빛을 빼앗고 암흑의 나라 만들어\"",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886584"
+          "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/"
         },
         {
-          "title": "장동혁 \"曺탄핵, 李재판 막기 위한 탄핵 내란…헌정사에 흑역사\"",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448910"
+          "title": "New-look Proteas take on Bangladesh with teenage sensation JJ Basson in the spotlight",
+          "source": "IOL",
+          "url": "https://iol.co.za/sport/cricket/proteas-women/2026-12-09-new-look-proteas-take-on-bangladesh-with-teenage-sensation-jj-basson-in-the-spotlight/"
         }
       ]
     },
     {
-      "title": "핫픽스",
-      "approx_traffic": "500+",
-      "published": "Wed, 9 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "World of Warcraft Forever buffs Hunter and Warlock pets while also refining its crafting system",
-          "source": "Massively Overpowered",
-          "url": "https://massivelyop.com/2026/12/09/world-of-warcraft-forever-buffs-hunter-and-warlock-pets-while-also-refining-its-crafting-system/"
-        },
-        {
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
-        },
-        {
-          "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-          "source": "IGN",
-          "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot"
-        }
-      ]
-    },
-    {
-      "title": "홍창기 기아",
-      "approx_traffic": "10000+",
-      "published": "Wed, 9 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "FA 외야수 홍창기, LG 떠나 KIA행…4년 총액 100억원 계약",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003903401"
-        },
-        {
-          "title": "프로야구 김도영이 원했던 ‘출루왕’ 홍창기, 4년 100억원에 KIA행",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/"
-        },
-        {
-          "title": "LG 떠난 홍창기, KIA 유니폼 입는다…4년 최대 100억 '잭폿'",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/baseball/6382419"
-        }
-      ]
-    },
-    {
-      "title": "젠틀몬스터",
-      "approx_traffic": "100+",
-      "published": "Wed, 9 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8734579"
-        },
-        {
-          "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/10/JWL64ZQ63BECFJTMRJCMG5HJQE/"
-        },
-        {
-          "title": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-          "source": "YTN 사이언스",
-          "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612091110123422"
-        }
-      ]
-    },
-    {
-      "title": "제네시스 g90",
-      "approx_traffic": "1000+",
-      "published": "Wed, 9 Dec 2026 17:50:00 -0800",
-      "news": [
-        {
-          "title": "그릴 없애고 긴 헤드램프 달았더니 “GV90 닮았네”···제네시스 ‘더 뉴 G90’ 디자인 공개",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612100932001"
-        },
-        {
-          "title": "제네시스, ‘더 뉴 G90’ 디자인 공개 | 뉴스 | 현대자동차그룹",
-          "source": "Hyundai Motor Group",
-          "url": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal"
-        },
-        {
-          "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003902386"
-        }
-      ]
-    },
-    {
-      "title": "박중훈",
-      "approx_traffic": "500+",
-      "published": "Wed, 9 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "박중훈, 자연산 흑발 비결 \"아버지 닮아 염색 안 해\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261207_0003899370"
-        },
-        {
-          "title": "박중훈, 세 자녀 근황 공개…\"첫째 화가, 둘째 IT 디자이너\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120808563284249"
-        },
-        {
-          "title": "박중훈 “아침마다 40년째 체중 확인”…60세에도 유지하는 관리 습관 [건강팩트체크]",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261208/135160558/2"
-        }
-      ]
-    },
-    {
-      "title": "tvn",
+      "title": "실버팰리스",
       "approx_traffic": "2000+",
-      "published": "Wed, 9 Dec 2026 17:30:00 -0800",
+      "published": "Thu, 10 Dec 2026 08:10:00 -0800",
       "news": [
         {
-          "title": "TVN24 Biznes i Świat z koncesją na kolejne 10 lat",
-          "source": "Media Marketing Polska",
-          "url": "https://mmponline.pl/medium/tvn24-biznes-i-swiat-z-koncesja-na-kolejne-10-lat"
+          "title": "中 서브컬처 신작 공세… K-게임 ‘복잡한 속내’",
+          "source": "www.dt.co.kr",
+          "url": "https://www.dt.co.kr/article/12100042"
         },
         {
-          "title": "Nagły zwrot ws. koncesji kanału TVN. KRRiT nie czekała z decyzją",
-          "source": "RMF FM",
-          "url": "https://www.rmf.fm/rozrywka/show-biznes/news,n1029661,nagly-zwrot-ws-koncesji-kanalu-tvn-krrit-nie-czekala-z-decyzja.html"
+          "title": "엘리멘타, ‘실버 팰리스’ 14일 정식 출시 앞두고 출시·협업 계획 공개",
+          "source": "메트로신문",
+          "url": "https://www.metroseoul.co.kr/article/20261209500716"
         },
         {
-          "title": "Koncesja TVN24 BiS przedłużona z kilkumiesięcznym wyprzedzeniem",
-          "source": "satkurier.pl",
-          "url": "https://satkurier.pl/news/254557/koncesja-tvn24-bis-przedluzona-z-kilkumiesiecznym-wyprzedzeniem.html"
+          "title": "화려한 도시의 추리극, 서브컬처 기대작 '실버 팰리스'",
+          "source": "게임메카",
+          "url": "https://www.gamemeca.com/view.php?gid=1785184"
+        }
+      ]
+    },
+    {
+      "title": "avgo",
+      "approx_traffic": "100+",
+      "published": "Thu, 10 Dec 2026 06:50:00 -0800",
+      "news": [
+        {
+          "title": "Broadcom's AI chip growth fuels competition between Samsung and SK hynix",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/10/3D7ELJ3KNZBPDIT42HVXCGIPHM/"
+        },
+        {
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        },
+        {
+          "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
+        }
+      ]
+    },
+    {
+      "title": "남영호",
+      "approx_traffic": "100+",
+      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end"
+        },
+        {
+          "title": "‘꼬꼬무’ 생존율 단 4%…남영호 침몰 사건의 진실",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527766"
+        }
+      ]
+    },
+    {
+      "title": "대한광통신",
+      "approx_traffic": "200+",
+      "published": "Thu, 10 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261210000206"
+        },
+        {
+          "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
+          "source": "마켓잉크",
+          "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731"
+        },
+        {
+          "title": "[특징주]대한광통신, 코스닥150 편입 앞두고 기관 순매수 1위에 9.82% 상승",
+          "source": "남도일보",
+          "url": "https://www.namdonews.com/news/articleView.html?idxno=931974"
+        }
+      ]
+    },
+    {
+      "title": "보그",
+      "approx_traffic": "500+",
+      "published": "Thu, 10 Dec 2026 05:30:00 -0800",
+      "news": [
+        {
+          "title": "An Exclusive First Look at Lisa Kudrow and Mira Sorvino in ‘Romy and Michele 2’",
+          "source": "Vogue",
+          "url": "https://www.vogue.com/article/exclusive-first-look-romy-and-michele-2"
+        },
+        {
+          "title": "Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383/"
+        },
+        {
+          "title": "Mira Sorvino Shares Why LGBTQIA+ Fans Embraced ‘Romy and Michele’",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mira-sorvino-shares-why-lgbtqia-163032211.html"
+        }
+      ]
+    },
+    {
+      "title": "우마무스메",
+      "approx_traffic": "200+",
+      "published": "Thu, 10 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+          "source": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147913"
+        },
+        {
+          "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612091106361422"
+        },
+        {
+          "title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209169700054"
+        }
+      ]
+    },
+    {
+      "title": "이재명 임기",
+      "approx_traffic": "200+",
+      "published": "Thu, 10 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "이 대통령 ‘대통령의 Y’ 증시 질문에 \"가슴이 콱 막힌다···산 높으면 골이 깊어, 이제 조정국면인 것",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612102259001"
+        },
+        {
+          "title": "'대통령의 Y' 유튜브 촬영 - 사진 | 멀티미디어",
+          "source": "정책브리핑",
+          "url": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74757"
+        },
+        {
+          "title": "李대통령, 주식 얘기에 \"저도 가슴이 콱\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/10/SLXI4G3UTZBAHAJLXJDC5CY5YA/"
         }
       ]
     }
