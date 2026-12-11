@@ -1,220 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-10T18:57:01+00:00",
+  "fetched_at": "2026-12-11T09:42:09+00:00",
   "items": [
     {
-      "title": "oath",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 09:40:00 -0800",
+      "title": "제임스 네일",
+      "approx_traffic": "1000+",
+      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "10 new officers accept oath",
-          "source": "The Elkhart Truth",
-          "url": "https://www.elkharttruth.com/hometown/10-new-officers-accept-oath/article_370b4dfe-145b-5a7a-acb0-753c531ca4a5.html"
+          "title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736549"
         },
         {
-          "title": "Mansouri’s tears reignite France’s debate over secularism",
-          "source": "The Arab Weekly",
-          "url": "https://thearabweekly.com/mansouris-tears-reignite-frances-debate-over-secularism"
+          "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851292"
         },
         {
-          "title": "French Muslim Council Condemns Humiliation of Hager Mansouri During Oath Ceremony",
-          "source": "Morocco World News",
-          "url": "https://www.moroccoworldnews.com/2026/12/350510/french-muslim-council-condemns-humiliation-of-hager-mansouri-during-oath-ceremony/"
-        }
-      ]
-    },
-    {
-      "title": "야기엘로니아 비아위스토크 대 크리스털 팰리스",
-      "approx_traffic": "500+",
-      "published": "Thu, 10 Dec 2026 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
-          "source": "National Catholic Reporter",
-          "url": "https://www.ncronline.org/vatican/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-rome"
-        },
-        {
-          "title": "Pope at Angelus: God frees us from what dehumanizes us",
-          "source": "Vatican News",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html"
-        },
-        {
-          "title": "Pope: Mary’s beauty is that of a ‘magnifica humanitas’",
-          "source": "Aleteia EN",
-          "url": "https://aleteia.org/2026/12/08/pope-marys-beauty-is-that-of-a-magnifica-humanitas/"
-        }
-      ]
-    },
-    {
-      "title": "bangladesh vs south africa",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/match-preview"
-        },
-        {
-          "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/"
-        },
-        {
-          "title": "New-look Proteas take on Bangladesh with teenage sensation JJ Basson in the spotlight",
-          "source": "IOL",
-          "url": "https://iol.co.za/sport/cricket/proteas-women/2026-12-09-new-look-proteas-take-on-bangladesh-with-teenage-sensation-jj-basson-in-the-spotlight/"
-        }
-      ]
-    },
-    {
-      "title": "실버팰리스",
-      "approx_traffic": "2000+",
-      "published": "Thu, 10 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "中 서브컬처 신작 공세… K-게임 ‘복잡한 속내’",
-          "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12100042"
-        },
-        {
-          "title": "엘리멘타, ‘실버 팰리스’ 14일 정식 출시 앞두고 출시·협업 계획 공개",
-          "source": "메트로신문",
-          "url": "https://www.metroseoul.co.kr/article/20261209500716"
-        },
-        {
-          "title": "화려한 도시의 추리극, 서브컬처 기대작 '실버 팰리스'",
-          "source": "게임메카",
-          "url": "https://www.gamemeca.com/view.php?gid=1785184"
-        }
-      ]
-    },
-    {
-      "title": "avgo",
-      "approx_traffic": "100+",
-      "published": "Thu, 10 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "Broadcom's AI chip growth fuels competition between Samsung and SK hynix",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-it/2026/12/10/3D7ELJ3KNZBPDIT42HVXCGIPHM/"
-        },
-        {
-          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-        },
-        {
-          "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
-        }
-      ]
-    },
-    {
-      "title": "남영호",
-      "approx_traffic": "100+",
-      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end"
-        },
-        {
-          "title": "‘꼬꼬무’ 생존율 단 4%…남영호 침몰 사건의 진실",
-          "source": "iMBC 연예",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527766"
-        }
-      ]
-    },
-    {
-      "title": "대한광통신",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261210000206"
-        },
-        {
-          "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
-          "source": "마켓잉크",
-          "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731"
-        },
-        {
-          "title": "[특징주]대한광통신, 코스닥150 편입 앞두고 기관 순매수 1위에 9.82% 상승",
-          "source": "남도일보",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=931974"
-        }
-      ]
-    },
-    {
-      "title": "보그",
-      "approx_traffic": "500+",
-      "published": "Thu, 10 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "An Exclusive First Look at Lisa Kudrow and Mira Sorvino in ‘Romy and Michele 2’",
-          "source": "Vogue",
-          "url": "https://www.vogue.com/article/exclusive-first-look-romy-and-michele-2"
-        },
-        {
-          "title": "Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383/"
-        },
-        {
-          "title": "Mira Sorvino Shares Why LGBTQIA+ Fans Embraced ‘Romy and Michele’",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mira-sorvino-shares-why-lgbtqia-163032211.html"
-        }
-      ]
-    },
-    {
-      "title": "우마무스메",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147913"
-        },
-        {
-          "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612091106361422"
-        },
-        {
-          "title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261209169700054"
-        }
-      ]
-    },
-    {
-      "title": "이재명 임기",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "이 대통령 ‘대통령의 Y’ 증시 질문에 \"가슴이 콱 막힌다···산 높으면 골이 깊어, 이제 조정국면인 것",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612102259001"
-        },
-        {
-          "title": "'대통령의 Y' 유튜브 촬영 - 사진 | 멀티미디어",
-          "source": "정책브리핑",
-          "url": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74757"
-        },
-        {
-          "title": "李대통령, 주식 얘기에 \"저도 가슴이 콱\"",
+          "title": "[공식발표] 홍창기에 100억 투자! KIA 외인 3인방도 다 붙잡았다…네일 24억-올러 20억-카스트로 17억 재계약 완료",
           "source": "조선일보",
-          "url": "https://www.chosun.com/politics/politics_general/2026/12/10/SLXI4G3UTZBAHAJLXJDC5CY5YA/"
+          "url": "https://www.chosun.com/sports/baseball/2026/12/11/G5STOMJRGA3GGMZVGE3TIYZVMU/"
+        }
+      ]
+    },
+    {
+      "title": "약수역 사고",
+      "approx_traffic": "200+",
+      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "서울 약수역 사거리서 승용차 돌진‥2명 사망·1명 부상",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872760_36918.html"
+        },
+        {
+          "title": "서울 약수역 사거리서 승용차 돌진…2명 숨지고 1명 다쳐",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211182144tCj"
+        },
+        {
+          "title": "서울 약수사거리에서 교통사고...2명 사망, 1명 부상",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/"
+        }
+      ]
+    },
+    {
+      "title": "경기남부경찰청",
+      "approx_traffic": "100+",
+      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "경기남부청, 연말연시 유흥업소 불법영업 특별단속",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736260"
+        },
+        {
+          "title": "경기남부경찰청, 연말연시 유흥업소 밀집지역 불법행위 집중 단속···불법 수익 차단",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612111057001"
+        },
+        {
+          "title": "경기남부경찰, 연말연시 유흥업소 밀집지역 고강도 단속",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261211_0003904653"
+        }
+      ]
+    },
+    {
+      "title": "왕즈이",
+      "approx_traffic": "2000+",
+      "published": "Fri, 11 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "눈물 흘린 안세영 “잘 쌓아왔던 기록이 무너진 느낌에…더 강해져서 돌아올 것”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736563"
+        },
+        {
+          "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/"
+        },
+        {
+          "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905603"
+        }
+      ]
+    },
+    {
+      "title": "제레미 비슬리",
+      "approx_traffic": "500+",
+      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "롯데, 로드리게스·비슬리 재계약…내년 시즌 외국인 구성 완료",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211104500007"
+        },
+        {
+          "title": "프로야구 롯데, 로드리게스·비슬리와 동행…2027시즌 외국인 구성 완료",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612111413268TH"
+        },
+        {
+          "title": "영입까지 가지 못했지만, 아시아쿼터 후보 타케다 마캠 합류로 번진 롯데 외야의 ‘자극’",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612101414003"
+        }
+      ]
+    },
+    {
+      "title": "000660",
+      "approx_traffic": "2000+",
+      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "news": []
+    },
+    {
+      "title": "서울경찰청",
+      "approx_traffic": "100+",
+      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "경찰, 서울시여성가족재단과 관계성범죄 피해자 지원 업무협약",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211165500004"
+        },
+        {
+          "title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905884"
+        },
+        {
+          "title": "서혜진 경기도의원, 도교육청에 ‘학교 디지털 성범죄 전담팀 신설’ 촉구",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261210580694"
+        }
+      ]
+    },
+    {
+      "title": "김형연",
+      "approx_traffic": "200+",
+      "published": "Thu, 10 Dec 2026 23:50:00 -0800",
+      "news": [
+        {
+          "title": "한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736603"
+        },
+        {
+          "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211161600001"
+        },
+        {
+          "title": "한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120903507"
+        }
+      ]
+    },
+    {
+      "title": "강금실 국정원장 후보자",
+      "approx_traffic": "100+",
+      "published": "Thu, 10 Dec 2026 23:50:00 -0800",
+      "news": [
+        {
+          "title": "‘中 핵잠 있나 없나’ 묻자, 강금실 “경제 쪽을 해서...”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/11/VHW2IQKZWNHRZCOMBZ4PK2C24I/"
+        },
+        {
+          "title": "강금실·강유정 청문회‥\"미국과도 교류\"·\"스쿨존 위반 송구\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6872690_36967.html"
+        },
+        {
+          "title": "강금실, ‘친중’ 논란에 “중국만 다니지 않아…미국과도 많은 교류”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1291591.html"
+        }
+      ]
+    },
+    {
+      "title": "대한민국",
+      "approx_traffic": "500+",
+      "published": "Thu, 10 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "[대통령 이재명의 말모이] 지방의 경쟁력이 곧 대한민국의 경쟁력 - 전체 | 카드/한컷",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977780&pWise=sub&pWiseSub=C1"
+        },
+        {
+          "title": "중앙과 지방이 원팀이 되어 지방이 성장을 주도하는 시대를 열어갑시다.",
+          "source": "대한민국 청와대",
+          "url": "https://www.president.go.kr/social-media/0J08qCKn"
+        },
+        {
+          "title": "지방시대를 위한 '빛의 연결' 퍼포먼스",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/PYH20261210164000013"
         }
       ]
     }
