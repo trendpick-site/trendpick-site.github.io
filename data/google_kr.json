@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-11T09:42:09+00:00",
+  "fetched_at": "2026-12-12T02:52:44+00:00",
   "items": [
     {
-      "title": "제임스 네일",
-      "approx_traffic": "1000+",
-      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736549"
-        },
-        {
-          "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=851292"
-        },
-        {
-          "title": "[공식발표] 홍창기에 100억 투자! KIA 외인 3인방도 다 붙잡았다…네일 24억-올러 20억-카스트로 17억 재계약 완료",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/11/G5STOMJRGA3GGMZVGE3TIYZVMU/"
-        }
-      ]
-    },
-    {
-      "title": "약수역 사고",
-      "approx_traffic": "200+",
-      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "서울 약수역 사거리서 승용차 돌진‥2명 사망·1명 부상",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6872760_36918.html"
-        },
-        {
-          "title": "서울 약수역 사거리서 승용차 돌진…2명 숨지고 1명 다쳐",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211182144tCj"
-        },
-        {
-          "title": "서울 약수사거리에서 교통사고...2명 사망, 1명 부상",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/"
-        }
-      ]
-    },
-    {
-      "title": "경기남부경찰청",
-      "approx_traffic": "100+",
-      "published": "Fri, 11 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "경기남부청, 연말연시 유흥업소 불법영업 특별단속",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736260"
-        },
-        {
-          "title": "경기남부경찰청, 연말연시 유흥업소 밀집지역 불법행위 집중 단속···불법 수익 차단",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612111057001"
-        },
-        {
-          "title": "경기남부경찰, 연말연시 유흥업소 밀집지역 고강도 단속",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003904653"
-        }
-      ]
-    },
-    {
-      "title": "왕즈이",
-      "approx_traffic": "2000+",
-      "published": "Fri, 11 Dec 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "눈물 흘린 안세영 “잘 쌓아왔던 기록이 무너진 느낌에…더 강해져서 돌아올 것”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736563"
-        },
-        {
-          "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/"
-        },
-        {
-          "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905603"
-        }
-      ]
-    },
-    {
-      "title": "제레미 비슬리",
+      "title": "집",
       "approx_traffic": "500+",
-      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "published": "Fri, 11 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "롯데, 로드리게스·비슬리 재계약…내년 시즌 외국인 구성 완료",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211104500007"
+          "title": "“집값 6600만 원 내릴게요” 해도 집 보러 안 온다…16년 만에 얼어붙은 美 부동산, 무슨 일",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20125851"
         },
         {
-          "title": "프로야구 롯데, 로드리게스·비슬리와 동행…2027시즌 외국인 구성 완료",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612111413268TH"
+          "title": "모기지 금리 내년에도 7% 웃돈다...주택시장 회복 더뎌질 듯",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261211142306004"
         },
         {
-          "title": "영입까지 가지 못했지만, 아시아쿼터 후보 타케다 마캠 합류로 번진 롯데 외야의 ‘자극’",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612101414003"
+          "title": "고금리에 매수·매도 모두 위축…11월 美 기존주택 판매, 16년 만 최저",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/10/2026121010174326633"
         }
       ]
     },
     {
-      "title": "000660",
-      "approx_traffic": "2000+",
-      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
-      "news": []
-    },
-    {
-      "title": "서울경찰청",
+      "title": "김상식",
       "approx_traffic": "100+",
-      "published": "Fri, 11 Dec 2026 00:00:00 -0800",
+      "published": "Fri, 11 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "경찰, 서울시여성가족재단과 관계성범죄 피해자 지원 업무협약",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211165500004"
+          "title": "김상식 감독, 베트남 축구대표팀과 동행 이어간다…재계약 합의",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/sports/overseas-soccer/6384547"
         },
         {
-          "title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905884"
+          "title": "김상식 감독, 베트남 대표팀과 동행 이어간다…“베트남 축구협회와 기본적 합의 도달”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/sports/article/all/20261211/135187134/1"
         },
         {
-          "title": "서혜진 경기도의원, 도교육청에 ‘학교 디지털 성범죄 전담팀 신설’ 촉구",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261210580694"
+          "title": "VFF, 김상식 감독과 계약 연장 합의",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/bong-da/vff-dat-thoa-thuan-gia-han-hop-dong-voi-hlv-kim-sang-sik-1815414.ldo"
         }
       ]
     },
     {
-      "title": "김형연",
-      "approx_traffic": "200+",
-      "published": "Thu, 10 Dec 2026 23:50:00 -0800",
+      "title": "창고",
+      "approx_traffic": "100+",
+      "published": "Fri, 11 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736603"
+          "title": "창고형 약국 화제성 주춤?…온라인 언급량 43% 감소",
+          "source": "약사공론",
+          "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551113"
         },
         {
-          "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211161600001"
+          "title": "[기획] 마트 주차장이 개인 창고로 변신…대형마트의 새로운 공간 활용법",
+          "source": "서울경제TV",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612100233"
         },
         {
-          "title": "한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론",
+          "title": "[유통의 창고화/②끝]허름할수록 좋다…소비자 지갑 여는 창고형 마케팅",
+          "source": "비즈니스플러스",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121301"
+        }
+      ]
+    },
+    {
+      "title": "남자친구",
+      "approx_traffic": "200+",
+      "published": "Fri, 11 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026120903507"
+          "url": "https://www.hankyung.com/article/2026121153927"
+        },
+        {
+          "title": "13세 연하남과 쇼핑 간 30대女…\"아드님이신가요?\" 얘기 듣고는",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/world/northeast-asia/6384211"
+        },
+        {
+          "title": "\"하루 20시간을 침대 위에서\"...'남친 폭행 후 은퇴' 日 미녀 파이터, 충격 고백 \"링 위에서 이기고 역프러포즈할 생각이었다\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/12/202612111620774896O"
         }
       ]
     },
     {
-      "title": "강금실 국정원장 후보자",
-      "approx_traffic": "100+",
-      "published": "Thu, 10 Dec 2026 23:50:00 -0800",
+      "title": "이원주",
+      "approx_traffic": "2000+",
+      "published": "Fri, 11 Dec 2026 17:00:00 -0800",
       "news": [
         {
-          "title": "‘中 핵잠 있나 없나’ 묻자, 강금실 “경제 쪽을 해서...”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/11/VHW2IQKZWNHRZCOMBZ4PK2C24I/"
+          "title": "[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12232521"
         },
         {
-          "title": "강금실·강유정 청문회‥\"미국과도 교류\"·\"스쿨존 위반 송구\"",
+          "title": "이재용 딸 이원주, 삼성 아닌 구글에 입사했다···실리콘밸리서 근무 시작",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612121133001"
+        },
+        {
+          "title": "이재용 딸의 첫 직장은 ‘구글’…이원주 씨, 데이터 사이언티스트로 입사",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638196"
+        }
+      ]
+    },
+    {
+      "title": "한준호",
+      "approx_traffic": "5000+",
+      "published": "Fri, 11 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12332600"
+        },
+        {
+          "title": "국힘 \"한준호, '형님 문자'로 자리 구걸‥지명 즉각 철회해야\"",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6872690_36967.html"
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10000047_36911.html"
         },
         {
-          "title": "강금실, ‘친중’ 논란에 “중국만 다니지 않아…미국과도 많은 교류”",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1291591.html"
+          "title": "“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/blue_house/2026/12/12/2UVED6KCYRCDNKMHYVSRCKCIMU/"
         }
       ]
     },
     {
-      "title": "대한민국",
-      "approx_traffic": "500+",
-      "published": "Thu, 10 Dec 2026 23:30:00 -0800",
+      "title": "백하나",
+      "approx_traffic": "2000+",
+      "published": "Fri, 11 Dec 2026 17:00:00 -0800",
       "news": [
         {
-          "title": "[대통령 이재명의 말모이] 지방의 경쟁력이 곧 대한민국의 경쟁력 - 전체 | 카드/한컷",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977780&pWise=sub&pWiseSub=C1"
+          "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현장?",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8737044"
         },
         {
-          "title": "중앙과 지방이 원팀이 되어 지방이 성장을 주도하는 시대를 열어갑시다.",
-          "source": "대한민국 청와대",
-          "url": "https://www.president.go.kr/social-media/0J08qCKn"
-        },
-        {
-          "title": "지방시대를 위한 '빛의 연결' 퍼포먼스",
+          "title": "셔틀콕 세계 1위 서승재·김원호, 왕중왕전 결승행…부활 날갯짓",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/PYH20261210164000013"
+          "url": "https://www.yna.co.kr/view/AKR20261212028100007"
+        },
+        {
+          "title": "배드민턴 백하나-이소희, 왕중왕전 준결승 진출…3연패 도전 계속",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261212_0003906234"
+        }
+      ]
+    },
+    {
+      "title": "김경수",
+      "approx_traffic": "500+",
+      "published": "Fri, 11 Dec 2026 17:00:00 -0800",
+      "news": [
+        {
+          "title": "김경수 청와대 정무특보, 창원서 진주로 이사…“서부경남 발전에 힘 보탤 것”",
+          "source": "경남도민일보",
+          "url": "https://www.idomin.com/news/articleView.html?idxno=2022024"
+        },
+        {
+          "title": "김경수 전 지사, 진주갑 출마 시사…4선 박대출 의원과 빅매치 주목",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6383708"
+        },
+        {
+          "title": "김경수, 41년만 진주로 \"盧대통령이 진주 출마 권유\"…고향서 정치 도전 시사",
+          "source": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026121110114068595"
+        }
+      ]
+    },
+    {
+      "title": "폐기물",
+      "approx_traffic": "1000+",
+      "published": "Fri, 11 Dec 2026 16:50:00 -0800",
+      "news": [
+        {
+          "title": "시흥시, 종량제봉투 전처리시설 구축으로 자원순환 체계 전환",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/RPR20261211006700353"
+        },
+        {
+          "title": "종량제봉투 속 폐기물 절반 재활용…시흥시, 연간 5억5천만원 절감 기대",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261211580266"
+        },
+        {
+          "title": "쓰레기 줄이고 덜 태우는 ‘전처리시설’ 확대 지지부진…도입 추진 수도권 지자체는 한 곳뿐",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612101441001"
+        }
+      ]
+    },
+    {
+      "title": "아스트라 6.3",
+      "approx_traffic": "200+",
+      "published": "Fri, 11 Dec 2026 16:50:00 -0800",
+      "news": [
+        {
+          "title": "오픈AI, 새 AI 'GPT-6.3 아스트라' 공개…\"하루 이상 자율 작업\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212007400091"
+        },
+        {
+          "title": "GPT-6.3 Astra 출시 - 오디오와 동영상을 직접 이해하고 장시간 작업 모드 추가",
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38823"
+        },
+        {
+          "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
         }
       ]
     }
