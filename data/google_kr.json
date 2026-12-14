@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-13T23:07:12+00:00",
+  "fetched_at": "2026-12-14T10:41:05+00:00",
   "items": [
     {
-      "title": "약",
-      "approx_traffic": "500+",
-      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
+      "title": "전기",
+      "approx_traffic": "200+",
+      "published": "Mon, 14 Dec 2026 01:30:00 -0800",
       "news": [
         {
-          "title": "먹는 임신중지약 비급여 땐 최대 100만원…영국·프랑스는 무료",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261212042900530"
+          "title": "전기차 충전기·영농형 태양광·풍력 안전기준 손본다",
+          "source": "전기신문",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375997"
         },
         {
-          "title": "“먹는 임신중지약, 건보 없으면 최대 100만원”…수술비 수준",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/13/VOKWA57QBVDWPJCHHIAHFRCIBY/"
+          "title": "전기설비 안전성 강화 및 에너지산업 변화 대응을 위해 기술기준 제·개정 추진",
+          "source": "서울Pn",
+          "url": "https://go.seoul.co.kr/news/prnewsView.php?id=462070"
         },
         {
-          "title": "낙태죄 불합치 7년만의 결정…\"내년부터 처방\"[임신중지약 허가①]",
+          "title": "기후부, 전기기술기준 제·개정 추진…안전성 강화",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905792"
+          "url": "https://www.newsis.com/view/NISX20261212_0003906274"
         }
       ]
     },
     {
-      "title": "미국 대 자메이카",
-      "approx_traffic": "200+",
-      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
+      "title": "방학역",
+      "approx_traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "미국 vs 자메이카 생중계: 선발 라인업",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-my-vs-jamaica-doi-hinh-xuat-phat"
+          "title": "[속보] 서울지하철 1호선 방학역 선로 위로 사다리차 레일 쓰러져‥1호선 운행 차질",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000447_36918.html"
         },
         {
-          "title": "미국과 자메이카의 맞대결…3골 기록한 줄리안 홀 출격",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1163026"
+          "title": "[속보] 1호선 퇴근길 비상, 의정부역-창동역 양방향 운행 통제…강풍에 크레인 전도",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261214580497"
         },
         {
-          "title": "미국, 자메이카 4-0 완파…캐번 설리번 2골·줄리언 홀 1골 1도움",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1163506"
+          "title": "속보 방학역 부근 사다리차 전도...서울지하철 1호선 운행 차질",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612141725411422"
         }
       ]
     },
     {
-      "title": "포르투 대 이스트렐라 아마도라",
-      "approx_traffic": "200+",
-      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "Preview: Porto vs Estrela Amadora - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-estrela-amadora-prediction-team-news-lineups_611038.html"
-        },
-        {
-          "title": "Live FC Porto vs Estrela: FC Porto takes the lead.",
-          "source": "Báo Nghệ An",
-          "url": "https://baonghean.vn/en/truc-tiep-fc-porto-vs-estrela-fc-porto-vuot-len-dan-truoc-10357919.html"
-        },
-        {
-          "title": "Licensable picture: Primeira Liga - FC Porto v Estrela",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/primeira-liga-fc-porto-v-estrela/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxUUwzNVE"
-        }
-      ]
-    },
-    {
-      "title": "real madrid đấu với osasuna",
-      "approx_traffic": "100+",
-      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "Video bóng đá Real Madrid - Osasuna: Mbappe & dàn sao phô diễn đẳng cấp (La Liga)",
-          "source": "Tin tức 24h",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-osasuna-mbappe-dan-sao-pho-dien-dang-cap-la-liga-c48a1818931.html"
-        },
-        {
-          "title": "Mourinho đi vào lịch sử sau trận thắng 5-0",
-          "source": "Znews",
-          "url": "https://znews.vn/mourinho-di-vao-lich-su-sau-tran-thang-5-0-post1702930.html"
-        },
-        {
-          "title": "La Liga: Vinicius và Mbappe ghi bàn, Real Madrid thắng 5-0",
-          "source": "thethaovanhoa.vn",
-          "url": "https://thethaovanhoa.vn/la-liga-vinicius-va-mbappe-ghi-ban-real-madrid-thang-5-0-20261214055252304.htm"
-        }
-      ]
-    },
-    {
-      "title": "arsenal f.c. vs afc bournemouth standings",
-      "approx_traffic": "1000+",
-      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "Arsenal 4-1 Bournemouth: Martin Odegaard double as champions end winless Premier League run",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt"
-        },
-        {
-          "title": "Analysis - Bournemouth dip in form continues",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/analysis-bournemouth-dip-form-continues-165235484.html"
-        },
-        {
-          "title": "Premier League: Arsenal return to winning ways, Brighton up to third",
-          "source": "Sport Nation",
-          "url": "https://sportnation.nz/article/arsenal-return-to-winning-ways-brighton-up-to-third"
-        }
-      ]
-    },
-    {
-      "title": "crystal palace f.c. vs manchester united f.c. standings",
-      "approx_traffic": "1000+",
-      "published": "Sun, 13 Dec 2026 13:40:00 -0800",
-      "news": [
-        {
-          "title": "Crystal Palace 2-1 Man Utd: Eagles win battle between bottom two clubs",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"
-        },
-        {
-          "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report"
-        },
-        {
-          "title": "Matheus Cunha and Matthijs de Ligt injury updates ahead of Arsenal vs Man Utd",
-          "source": "Metro.co.uk",
-          "url": "https://metro.co.uk/2026/12/13/matheus-cunha-matthijs-de-ligt-injury-updates-ahead-arsenal-vs-man-utd-29848007/"
-        }
-      ]
-    },
-    {
-      "title": "신탁",
+      "title": "icc cwc qualifiers playoff",
       "approx_traffic": "500+",
-      "published": "Sun, 13 Dec 2026 13:40:00 -0800",
+      "published": "Mon, 14 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "신영부동산신탁, 책준사업장 준공에도 1500억 묶여 '발동동'",
-          "source": "딜사이트",
-          "url": "https://dealsite.co.kr/articles/174472"
+          "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap"
         },
         {
-          "title": "[하나자산신탁 민관식號 6년] 취임 후 첫 적자에도 재신임…전문성에 힘 실었다 : 네이버 블로그",
-          "source": "Naver Blog",
-          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224514598685&redirect=Dlog"
+          "title": "Eagles bowl Jersey out for 163 in Kathmandu Sports Reporter THE FNB Eagles bowled Jersey out for 163 runs in 41.5 overs in their fifth match of the ICC Men's Cricket World Cup Qualifier Play-Off in Kathmandu today, leaving Namibia needing 164 runs to se",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/p/Dg63cJ7Id6z/"
         },
         {
-          "title": "[하나자산신탁 민관식號 6년] 책준 소송 충당부채 현실화…차입형 전략에도 '발목' 잡혀",
-          "source": "딜사이트",
-          "url": "https://dealsite.co.kr/articles/174383"
+          "title": "ITA 112 vs NAM 271/4 (Jonty Webb 6(21) ) | Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/178260/ita-vs-nam-6th-match-icc-cricket-world-cup-qualifier-play-off-2026"
         }
       ]
     },
     {
-      "title": "la liga",
-      "approx_traffic": "100+",
-      "published": "Sun, 13 Dec 2026 13:40:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: Real Madrid v Osasuna - La Liga",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/real-madrid-v-osasuna-la-liga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFJMTIy"
-        },
-        {
-          "title": "Licensable picture: Demonstration supporting Israeli PM Gadi Eisenkot in Tel Aviv",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/demonstration-supporting-israeli-pm-gadi-eisenkot-in-tel-aviv/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFIREJa"
-        },
-        {
-          "title": "Licensable picture: Demonstration supporting Israeli PM Gadi Eisenkot in Tel Aviv",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/demonstration-supporting-israeli-pm-gadi-eisenkot-in-tel-aviv/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFIRENV"
-        }
-      ]
-    },
-    {
-      "title": "앨리스 황",
-      "approx_traffic": "1000+",
-      "published": "Sun, 13 Dec 2026 13:30:00 -0800",
-      "news": [
-        {
-          "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121369117"
-        },
-        {
-          "title": "이제 시작인 ‘젠슨 황 게이트’, 트럼프 행정부 정조준",
-          "source": "한겨레21",
-          "url": "https://h21.hani.co.kr/arti/world/world_general/60310.html"
-        }
-      ]
-    },
-    {
-      "title": "реал мадрид – осасуна",
+      "title": "bias",
       "approx_traffic": "200+",
-      "published": "Sun, 13 Dec 2026 13:30:00 -0800",
+      "published": "Mon, 14 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "Реал Мадрид - Осасуна: прямая трансляция матча Ла Лиги",
-          "source": "Спорт Шредингера",
-          "url": "https://sportilinet.kz/football/real-madrid-osasuna-pryamaya-translyatsiya-matcha-ligi-17533/"
+          "title": "Geode Spectrometer Tunes Bias To Identify Light Wavelengths",
+          "source": "Quantum Zeitgeist",
+          "url": "https://quantumzeitgeist.com/ariel-university-geode-spectrometer-tunes-bias/"
         },
         {
-          "title": "«Реал» опубликовал заявку на матч с «Осасуной»",
-          "source": "Sport24.ru",
-          "url": "https://sport24.ru/football/news-904655-real-opublikoval-zayavku-na-match-s-osasunoy"
+          "title": "Essays Link Reflective AI Course With Students’ Bias Awareness",
+          "source": "Bioengineer.org",
+          "url": "https://bioengineer.org/essays-link-reflective-ai-course-with-students-bias-awareness/"
         },
         {
-          "title": "Винисиус Жуниор ярко вернулся на поле роскошным голом в матче против Осасуны",
-          "source": "StavkiPrognozy.ru",
-          "url": "https://stavkiprognozy.ru/novosti/football/vinisius_zhunior_yarko_vernulsya_na_pole_roskoshnym_golom_v_matche_protiv_osasuny"
+          "title": "Evil Boston Marathon bomber will stay on death row after bid is denied",
+          "source": "Daily Mail",
+          "url": "https://www.dailymail.com/news/article-16366175/boston-marathon-bomber-death-row-reversal-denied-judge.html"
+        }
+      ]
+    },
+    {
+      "title": "주제 무리뉴",
+      "approx_traffic": "100+",
+      "published": "Mon, 14 Dec 2026 01:00:00 -0800",
+      "news": [
+        {
+          "title": "잉글렌드 케인, 발롱도르 이어 BBC 선정 올해의 스포츠인·남자축구선수 2관왕",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261214001213"
+        },
+        {
+          "title": "'발롱도르' 케인, BBC 선정 올해의 스포츠인…男 축구선수 6번째",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/sports/overseas-soccer/6386377"
+        },
+        {
+          "title": "발롱도르 타더니… 해리 케인, 생애 첫 ‘BBC 스포츠인상’",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638470"
+        }
+      ]
+    },
+    {
+      "title": "세븐",
+      "approx_traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "이다해, 출산 12일 만에 신생아 두 명 엄마 됐다?... \"생후 42년\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/G4ZWGZRUGQZGKYJSGBSDAMBTGY/"
+        },
+        {
+          "title": "이다해♥세븐, 13일된 딸 최초 공개 “본명도 ‘해븐’이로”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612141345013"
+        },
+        {
+          "title": "이다해, 생후 14일 딸 공개…\"태명도 본명도 해븐, 아빠 세븐의 뜻\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121416013411449"
+        }
+      ]
+    },
+    {
+      "title": "조명우",
+      "approx_traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "3쿠션 조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214162700007"
+        },
+        {
+          "title": "조명우, 亞 최초 3쿠션 월드컵 2연속 ‘시즌 우승’ 위업… 올해 18년 만에 3개 대회 우승",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/people/2026/12/14/E2TMERHOYVEY7DNLQCEKWZNSXA/"
+        },
+        {
+          "title": "'부활' 블롬달, 3년 7개월 만에 후르가다 당구월드컵 결승…쩐뀌엣찌엔도 1년 7개월 만에 복귀",
+          "source": "빌리어즈",
+          "url": "https://www.thebilliards.kr/news/articleView.html?idxno=32762"
+        }
+      ]
+    },
+    {
+      "title": "래미안원베일리",
+      "approx_traffic": "500+",
+      "published": "Mon, 14 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "‘세금폭탄’에 강남 대장주 약세… 원베일리 20억 하락",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638505"
+        },
+        {
+          "title": "원베일리 재건축 신의 조언 “이런 빌라, 주식·코인보다 낫다”",
+          "source": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25486024"
+        },
+        {
+          "title": "58억 찍었던 '반래퍼' 48억…강남3구 대장 단지들 10억씩 후퇴",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905500"
+        }
+      ]
+    },
+    {
+      "title": "문형배",
+      "approx_traffic": "100+",
+      "published": "Mon, 14 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "문형배 \"내가 尹 파면 8대0 설득... 임명해놓고 나 못 믿었나\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/court_law/2026/12/14/PUADTPWALVF3PDBIC2QC6VRSVU/"
+        },
+        {
+          "title": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612149114H"
+        },
+        {
+          "title": "문형배, '尹 파면' 8대0 위해 재판관 설득 … 文에 \"임명해 놓고 저를 못 믿나\"",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450332.html"
+        }
+      ]
+    },
+    {
+      "title": "mbc 가요대제전",
+      "approx_traffic": "200+",
+      "published": "Sun, 13 Dec 2026 23:50:00 -0800",
+      "news": [
+        {
+          "title": "MBC 가요대제전, 37팀 출연…민호·카리나·도훈 MC",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907896"
+        },
+        {
+          "title": "[NOTICE] LNGSHOT 261218 KBS 가요대축제 글로벌 페스",
+          "source": "Weverse",
+          "url": "https://weverse.io/lngshot/notice/41812?hl=ko"
+        },
+        {
+          "title": "카리나, 첫 연말 가요제 MC…에스파·아이브→스키즈 `MBC 가요대제전` 출격",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026121408062245340"
         }
       ]
     }
