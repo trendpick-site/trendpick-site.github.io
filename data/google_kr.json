@@ -1,211 +1,190 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-17T02:48:19+00:00",
+  "fetched_at": "2026-12-17T09:41:00+00:00",
   "items": [
     {
-      "title": "mbk 파트너스",
-      "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261217580156"
-        },
-        {
-          "title": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216106200008"
-        },
-        {
-          "title": "'홈플러스 사태' 공소청 사건심의위…김병주 회장 기소 적정성 따진다",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/society/court-prosecution/6389360"
-        }
-      ]
-    },
-    {
-      "title": "지방이전",
-      "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html"
-        },
-        {
-          "title": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217067500002"
-        },
-        {
-          "title": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/"
-        }
-      ]
-    },
-    {
-      "title": "손새은",
+      "title": "ตรวจหวย",
       "approx_traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
+      "published": "Thu, 17 Dec 2026 00:30:00 -0800",
+      "news": [
+        {
+          "title": "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
+          "source": "Sanook",
+          "url": "https://www.sanook.com/news/9915742/"
+        },
+        {
+          "title": "ถ่ายทอดสดการออกรางวัลสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
+          "source": "banmuang.co.th",
+          "url": "https://www.banmuang.co.th/news/economy/501708"
+        },
+        {
+          "title": "ตรวจหวย N3 หวย 3 ตัว รางวัลพิเศษ รางวัล 2 ตัว งวด 17 ธ.ค.69 | Khaosod",
+          "source": "LINE TODAY",
+          "url": "https://today.line.me/th/v3/article/rmYkJej"
+        }
+      ]
+    },
+    {
+      "title": "005930",
+      "approx_traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 00:30:00 -0800",
       "news": []
     },
     {
-      "title": "택시",
-      "approx_traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215159200004"
-        },
-        {
-          "title": "美웨이모는 4억㎞ 데이터 쌓았는데… 상암동에 갇힌 K자율주행",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12235914"
-        },
-        {
-          "title": "운전석 텅 빈 자율주행 택시 첫선...세계 3번째",
-          "source": "YTN 사이언스",
-          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161100376137"
-        }
-      ]
-    },
-    {
-      "title": "최저임금",
-      "approx_traffic": "500+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "[도로 비정규직] 도로공사 현장직 빈자리 채우는 ‘민간도급’",
-          "source": "매일노동뉴스",
-          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238266"
-        },
-        {
-          "title": "7년 만에 다시 도로공사 로비…저임금에 임금피크제까지",
-          "source": "OBC 뉴스",
-          "url": "https://www.theonetv.kr/news/articleView.html?idxno=257641"
-        },
-        {
-          "title": "최저임금 ‘턱걸이’ 임금피크제, 도로공사 현장직 단식",
-          "source": "매일노동뉴스",
-          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238294"
-        }
-      ]
-    },
-    {
-      "title": "영일만",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "18년 표류 포항 영일만대교 마침표…2조7000억 절충안 합의",
-          "source": "경북매일",
-          "url": "https://www.kbmaeil.com/article/20261216500811"
-        },
-        {
-          "title": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216175800053"
-        },
-        {
-          "title": "경북도, 포항시 영일만대교 국토부 제시안 합의…국토부에 통보",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389431"
-        }
-      ]
-    },
-    {
-      "title": "hậu hoàng",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "Lời tâm sự của Hậu Hoàng và mẹ giữa lúc điều trị ung thư khiến nhiều người chạnh lòng",
-          "source": "Techz.vn",
-          "url": "https://www.techz.vn/187-1226-5-loi-tam-su-cua-hau-hoang-va-me-giua-luc-dieu-tri-ung-thu-khien-nhieu-nguoi-chanh-long-ylt721171.html"
-        },
-        {
-          "title": "Bài đăng gần nhất của Hậu Hoàng trên Facebook tích xanh: Cười tươi với ngàn hạc giấy",
-          "source": "Người Đưa Tin",
-          "url": "https://www.nguoiduatin.vn/bai-dang-gan-nhat-cua-hau-hoang-tren-facebook-tich-xanh-cuoi-tuoi-voi-ngan-hac-giay-204261712081902346.htm"
-        },
-        {
-          "title": "Tin đồn Hậu Hoàng qua đời",
-          "source": "Home.vn",
-          "url": "https://home.vn/threads/tin-don-hau-hoang-qua-doi.65785/"
-        }
-      ]
-    },
-    {
-      "title": "제프 베이조스",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "“금고 텅 빌 때까지 계속”…베이조스 전처, 또 1조원대 기부",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261216085103320"
-        },
-        {
-          "title": "“금고 텅 빌 때까지 기부”…베이조스 전처 스콧, 또 1조4500억 쾌척",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261216000403"
-        },
-        {
-          "title": "\"금고 텅 빌 때까지\"…아마존 창업자 전 부인, 1조원대 또 기부",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216114404Iso"
-        }
-      ]
-    },
-    {
-      "title": "포항시",
+      "title": "앤트로픽",
       "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "[화성소식] 한국지방자치경쟁력지수 평가서 10년 연속 '전국 1위'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217055800061"
-        },
-        {
-          "title": "화성시, 10년 연속 '전국 1강'…226개 시·군 자치경쟁력",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912343"
-        },
-        {
-          "title": "인천 서해구, 지방자치경쟁력 전국 1위…인구·도시기반 높은 평가",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261216580362"
-        }
-      ]
-    },
-    {
-      "title": "제네시스 g80",
-      "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:10:00 -0800",
-      "news": [
-        {
-          "title": "“주유 한 번에 1029㎞” 제네시스, ‘G80 하이브리드’ 출시…연비 34% 개선, 가격은 6880만원",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612170916011"
-        },
-        {
-          "title": "제네시스 G80 하이브리드 출시…한번 주유로 1천29㎞ 주행",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217046300003"
-        },
-        {
-          "title": "G80 하이브리드, 한 번 주유로 1029km 달린다…가격 6880만원",
+          "title": "단순 업무엔 '하이쿠', 전략 수립엔 '오퍼스'…클로드가 알아서 고른다",
           "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261217084549"
+          "url": "https://zdnet.co.kr/view/?no=20261216160220"
+        },
+        {
+          "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
+          "source": "동아비즈니스리뷰",
+          "url": "https://dbr.donga.com/kfocus/view/article_no/4159"
+        },
+        {
+          "title": "클로드, 韓 협력사 확보전…삼성SDS·LG CNS·링크드 등 파트너로",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612176452i"
         }
       ]
+    },
+    {
+      "title": "주식시장",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10001330_36932.html"
+        },
+        {
+          "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1219478"
+        },
+        {
+          "title": "상승 마감한 국내 증시",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261217_0021572053"
+        }
+      ]
+    },
+    {
+      "title": "2030 년 fifa 월드컵",
+      "approx_traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "news": [
+        {
+          "title": "2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/10001375_36946.html"
+        },
+        {
+          "title": "2030년 월드컵 본선, 64개국 아닌 48개국으로 치른다…유럽이 확대 반대",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Sports/article/all/20261217/135218264/1"
+        },
+        {
+          "title": "2030 월드컵 48개국 그대로…아시아 티켓 ’8+1장’ 유지",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217173105p03"
+        }
+      ]
+    },
+    {
+      "title": "김지민",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912778"
+        },
+        {
+          "title": "'새신랑' 하정우, 유부초밥 사진으로 '유부남' 인증…턱시도 입고 윙크",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6390598"
+        },
+        {
+          "title": "'하정우와 결혼' 차정원, 비공개 예식 비하인드 공개",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528476"
+        }
+      ]
+    },
+    {
+      "title": "노원구",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "은평구시설관리공단, 내년 1월부터 자원순환체험센터·홍보관 운영",
+          "source": "은평시민신문",
+          "url": "https://www.epnews.net/news/articleView.html?idxno=42092"
+        },
+        {
+          "title": "노원구, 자원순환 복합문화공간 '노원새활용센터' 개관",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261210144500004"
+        }
+      ]
+    },
+    {
+      "title": "종정",
+      "approx_traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
+      "news": [
+        {
+          "title": "[속보]조계종 제16대 종정 예하 학산 대원대종사...만장일치로 추대",
+          "source": "BBS불교방송",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125480"
+        },
+        {
+          "title": "조계종 제16대 종정에 대원스님 추대",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217172947t5p"
+        },
+        {
+          "title": "14세 출가해 70년 수행…참선의 큰 스승",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/culture/12236916"
+        }
+      ]
+    },
+    {
+      "title": "우리 은행 해킹",
+      "approx_traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "우리은행도 해킹 공격...개인정보 1만4천 건 유출",
+          "source": "YTN 사이언스",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171601238337"
+        },
+        {
+          "title": "우리은행·SC제일은행도 뚫렸다…은행권 잇단 개인정보 유출(종합)",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04293526645679504"
+        },
+        {
+          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217165300011"
+        }
+      ]
+    },
+    {
+      "title": "ngân hàng",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "news": []
     }
   ]
 }
