@@ -1,220 +1,204 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-17T23:52:31+00:00",
+  "fetched_at": "2026-12-18T05:11:24+00:00",
   "items": [
     {
-      "title": "임금",
-      "approx_traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 14:40:00 -0800",
-      "news": [
-        {
-          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217114800530"
-        },
-        {
-          "title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486"
-        },
-        {
-          "title": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912503"
-        }
-      ]
-    },
-    {
-      "title": "운세",
-      "approx_traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 14:40:00 -0800",
-      "news": [
-        {
-          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
-          "source": "경인일보",
-          "url": "https://www.kyeongin.com/article/1776988"
-        },
-        {
-          "title": "[오늘의 운세] 2026년 12월 18일 별자리 운세",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645679832&mediaCodeNo=257"
-        },
-        {
-          "title": "김원상의 오늘의 운세 12월 18일(음력 11월 10일)",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852523"
-        }
-      ]
-    },
-    {
-      "title": "s&p 500",
+      "title": "kbo",
       "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:40:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
       "news": [
         {
-          "title": "Wall Street Rallies for Second Day Led by AI Semiconductor Surge; Nasdaq Up 4.1%",
-          "source": "news.sbs.co.kr",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898820"
+          "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
         },
         {
-          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
-        },
-        {
-          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "title": "고소영",
-      "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
-        },
-        {
-          "title": "고소영, 20대 때 뺑소니 사고 당해…“‘꽝’ 하더니 이후 기억 안 나”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20127296"
-        },
-        {
-          "title": "'억대 광고퀸' 고소영, 알고보니 '뺑소니' 피해자였다..아찔한 사고 고백 [핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GFSTOZDFHA3DMMLDMU3DGMLEMM/"
-        }
-      ]
-    },
-    {
-      "title": "벼",
-      "approx_traffic": "100+",
-      "published": "Thu, 17 Dec 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "산물벼 건조설비 확충…명품쌀 생산 박차",
-          "source": "농민신문",
-          "url": "https://www.nongmin.com/article/20261216500543"
-        },
-        {
-          "title": "김강헌 통합특별시의원, “찰벼 가격 하락·재고 급증",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=811224"
-        }
-      ]
-    },
-    {
-      "title": "vix",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "VIX: Below the spike, above the old low for TVC:VIX by Investrade",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/chart/VIX/2cC3gZb2-VIX-Below-the-spike-above-the-old-low/"
-        },
-        {
-          "title": "Thursday’s Charts – Semis Surge to Their 50-DMA as the VIX Posts Its Biggest Drop in Nearly Three Weeks",
-          "source": "RealMoney Pro",
-          "url": "https://realmoney.thestreet.com/market-commentary/thursdays-charts-semis-surge-to-their-50-dma-as-the-vix-posts-its-biggest-drop-in-nearly-three-weeks"
-        },
-        {
-          "title": "Semis Are Holding Strong While Wall Street Argues Over One Big Gap in the S&P 500",
-          "source": "RealMoney Pro",
-          "url": "https://pro.thestreet.com/trade-ideas/semis-are-holding-strong-while-wall-street-argues-over-one-big-gap-in-the-sp-500"
-        }
-      ]
-    },
-    {
-      "title": "real ávila พบ เรอัลมาดริด",
-      "approx_traffic": "100+",
-      "published": "Thu, 17 Dec 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401938083"
-        },
-        {
-          "title": "Immediate Reaction: Real Avilés 1-3 Real Madrid",
-          "source": "Managing Madrid",
-          "url": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116836/immediate-reaction-real-aviles-1-3-real-madrid"
-        },
-        {
-          "title": "Ávila-Real Madrid: Copa del Rey begins",
-          "source": "Real Madrid CF | Web Oficial",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026"
-        }
-      ]
-    },
-    {
-      "title": "비서",
-      "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "\"얼른 돈 주고 원 없이 쓰고 싶다\"…50대도 반한 비서의 정체 [현장+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612176668H"
-        },
-        {
-          "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218503"
-        },
-        {
-          "title": "새해 계획은 챗GPT 비서 닷츠와 함께… 성수동 팝업 ‘닷생본부’ 가보니",
-          "source": "주간동아",
-          "url": "https://weekly.donga.com/science/article/all/11/6503977/1"
-        }
-      ]
-    },
-    {
-      "title": "유재석",
-      "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "[문화연예 플러스] 2026년 연예계 빛낸 스타‥유재석·박보검 나란히 1위",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001182_37012.html"
-        },
-        {
-          "title": "유재석, 올해의 예능방송인 1위…15년 연속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261215019900038"
-        },
-        {
-          "title": "유재석, 갤럽 선정 ‘15년 연속’ 올해를 빛낸 예능인…기염",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612161815003"
-        }
-      ]
-    },
-    {
-      "title": "mu",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "Micron beats on earnings as revenue more than quadruples",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-        },
-        {
-          "title": "Micron Posts Record 70 Trillion Won Quarterly Operating Profit on AI Demand",
+          "title": "MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel",
           "source": "조선일보",
-          "url": "https://www.chosun.com/english/industry-en/2026/12/18/VPNZCGVAX5BQ5ORNKLU7QGJSGA/"
+          "url": "https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/"
         },
         {
-          "title": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/stock/12236692"
+          "title": "Hilliard and Daniel re-sign with KT after career turnarounds in Korea",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/LGG5AFM62VENNDEOIK6FDYXRHQ/"
+        }
+      ]
+    },
+    {
+      "title": "차정원",
+      "approx_traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "news": [
+        {
+          "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261218/135223653/1"
+        },
+        {
+          "title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1"
+        },
+        {
+          "title": "[엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914768"
+        }
+      ]
+    },
+    {
+      "title": "인천광역시",
+      "approx_traffic": "100+",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "news": [
+        {
+          "title": "인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726106"
+        },
+        {
+          "title": "인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/region/article/all/20261218/135224003/1"
+        }
+      ]
+    },
+    {
+      "title": "해든이",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/society/court-prosecution/6391323"
+        },
+        {
+          "title": "생후 4개월 아들 학대살해…‘해든이 사건’ 친모 징역 35년 확정",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006140"
+        },
+        {
+          "title": "‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261218/135224562/1"
+        }
+      ]
+    },
+    {
+      "title": "이삭토스트",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218091035dCU"
+        },
+        {
+          "title": "\"토스트 굽는 성실한 청춘에 박수를\"…'이순채 신드롬' 열광의 이유",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914517"
+        },
+        {
+          "title": "‘토스트 알바’ 깎아내린 김어준에 박지원 “민주당 스피커? 그건 오해”",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60823"
+        }
+      ]
+    },
+    {
+      "title": "정은채",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "정은채·김충재 열애 3년 만에 결별…\"서로 응원하기로\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914826"
+        },
+        {
+          "title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218134039SqA"
+        },
+        {
+          "title": "'연말 결별 충격' ..정은채 김충재→김우석 강나언 이별 \"몇 달 전에도♥︎\" [핫피플]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GYYTOODEHBRTCMBTMQ4DMNRUGE/"
+        }
+      ]
+    },
+    {
+      "title": "nepal vs namibia",
+      "approx_traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "CWC Qualifier Play-off: Fascinating run home in Nepal",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/news/cwc-qualifier-play-off-fascinating-run-home-for-four-qualifier-spots"
+        },
+        {
+          "title": "Eagles bowl Jersey out for 163 in Kathmandu Sports Reporter THE FNB Eagles bowled Jersey out for 163 runs in 41.5 overs in their fifth match of the ICC Men's Cricket World Cup Qualifier Play-Off in Kathmandu today, leaving Namibia needing 164 runs to se",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/p/Dg63cJ7Id6z/"
+        },
+        {
+          "title": "Namibia leads as eight teams fight for four World Cup qualifying spots",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/editions/english/post/1165490"
+        }
+      ]
+    },
+    {
+      "title": "제주특별자치도",
+      "approx_traffic": "100+",
+      "published": "Thu, 17 Dec 2026 19:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "이준호",
+      "approx_traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "'고 강수연 소유' 175억 압구정 빌딩, 이준호가 허물고 신축…옆엔 비 건물",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/realestate/general/6390990"
+        },
+        {
+          "title": "월세 2000만원 나왔는데…이준호, 175억 강남 빌딩 허문다 [집코노미-핫!부동산]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121878167"
+        },
+        {
+          "title": "이준호, 175억 신사동 빌딩 철거하고 신축 준비",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1176090"
+        }
+      ]
+    },
+    {
+      "title": "홍창기 보상 선수",
+      "approx_traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "'LG 보상의 날' 1군 활용 가능 자원이 풀렸다…KIA 100억타자 영입 지략 대결, 결과 나온다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/18/ME4WKYTBG5RWMMRTGA4WMOLFHA/"
+        },
+        {
+          "title": "홍창기 떠나보낸 LG, 보상선수로 함덕주 빈자리 메울까",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02607606645678848&mediaCodeNo=257"
+        },
+        {
+          "title": "김유영·윤호솔·최지명 '3연속 투수 잔혹사' 깰까… KIA 20인 명단 받아 든 LG, 18일 운명의 선택",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612161631020645"
         }
       ]
     }
