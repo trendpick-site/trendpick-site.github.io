@@ -1,225 +1,215 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T18:49:10+00:00",
+  "fetched_at": "2026-12-20T22:19:05+00:00",
   "items": [
     {
-      "title": "pl",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 09:20:00 -0800",
-      "news": [
-        {
-          "title": "15°C w Polsce tuż przed Bożym Narodzeniem. Temperatury jak na Saharze",
-          "source": "Polskie Radio 24",
-          "url": "https://polskieradio24.pl/pogoda/15-w-polsce-tuz-przed-bozym-narodzeniem-temperatury-jak-na-saharze"
-        },
-        {
-          "title": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
-          "source": "RMF24",
-          "url": "https://www.rmf24.pl/fakty/swiat/news-historyczny-moment-polska-po-14-latach-przerwy-otworzyla-amb,nIdn,1031145"
-        },
-        {
-          "title": "Radosław Sikorski na Bliskim Wschodzie. \"Historyczny moment\" po 14 latach",
-          "source": "Wiadomości Onet",
-          "url": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-na-bliskim-wschodzie-historyczny-moment-po-14-latach/3fnwqge"
-        }
-      ]
-    },
-    {
-      "title": "숲",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
-          "source": "비건뉴스",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=426630"
-        },
-        {
-          "title": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
-          "source": "비건뉴스",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=420211"
-        },
-        {
-          "title": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787773"
-        }
-      ]
-    },
-    {
-      "title": "อาร์เซนอล พบ แมนยู",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
-          "source": "Thairath.co.th",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999"
-        },
-        {
-          "title": "\"ผีแดง\" บุกแพ้ \"ปืนใหญ่\" จมบ๊วยรับคริสต์มาส",
-          "source": "เดลินิวส์",
-          "url": "https://www.dailynews.co.th/news/6452478/"
-        },
-        {
-          "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-          "source": "สยามรัฐ",
-          "url": "https://siamrath.co.th/sports/342828"
-        }
-      ]
-    },
-    {
-      "title": "arsenal đấu với man utd",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
-          "source": "yeuthethao.net.vn",
-          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
-        },
-        {
-          "title": "Arsenal giữ ngôi đầu, Manchester United mắc kẹt cuối bảng",
-          "source": "Báo Lâm Đồng",
-          "url": "https://baolamdong.vn/arsenal-giu-ngoi-dau-manchester-united-mac-ket-cuoi-bang-480577.html"
-        },
-        {
-          "title": "Pha ngã 'vào lòng đất' của Maguire khiến trận Arsenal vs MU bùng nổ tranh cãi",
-          "source": "Tạp chí Bóng đá",
-          "url": "https://bongdaplus.vn/ngoai-hang-anh/pha-nga-vao-long-dat-cua-maguire-khien-tran-arsenal-vs-mu-bung-no-tranh-cai-5323652612.html"
-        }
-      ]
-    },
-    {
-      "title": "al-nassr vs al kholood",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
-          "source": "VAVEL.com",
-          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html"
-        },
-        {
-          "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767"
-        },
-        {
-          "title": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVE01"
-        }
-      ]
-    },
-    {
-      "title": "우니온 베를린 대 호펜하임",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "Union Berlin - TSG Hoffenheim LIVE. Bundesliga latest updates",
-          "source": "MARCA",
-          "url": "https://www.marca.com/en/soccer/bundesliga/union-berlin-tsg-hoffenheim/2026/12/20/01_0108_20261220_816_1902-live.html"
-        },
-        {
-          "title": "Preview: Union Berlin vs Hoffenheim - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html"
-        },
-        {
-          "title": "Licensable picture: 1. FC Union Berlin vs TSG Hoffenheim, 1. Bundesliga, 14. Spieltag, Saison 2026 2027",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/1-fc-union-berlin-vs-tsg-hoffenheim-1-bundesliga-14-spieltag-saison-2026-2027/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRUhYUjQ"
-        }
-      ]
-    },
-    {
-      "title": "celta vs atlético",
+      "title": "자산",
       "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 08:00:00 -0800",
+      "published": "Sun, 20 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
-          "source": "Clarin.com",
-          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html"
+          "title": "프랑스 하원, 2027년 예산안서 가상자산 과세안 제외…스테이블코인 전환·10만유로 자기보관 신고 빠졌다",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853487"
         },
         {
-          "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff"
-        },
-        {
-          "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
-          "source": "ESPN Deportes",
-          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo"
-        }
-      ]
-    },
-    {
-      "title": "대진연",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+          "title": "프랑스, 진통 끝 내년 예산안 확정…정부불신임안 4건 부결",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219038900004"
+          "url": "https://www.yna.co.kr/view/AKR20261219018600009"
         },
         {
-          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700"
-        },
-        {
-          "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612189286H"
+          "title": "佛의회, 진통끝에 내년 예산안 통과…정부불신임안 4건 부결",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915897"
         }
       ]
     },
     {
-      "title": "arsenal vs man utd",
+      "title": "로베르트 레반도프스키",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612191141003"
+        },
+        {
+          "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485"
+        },
+        {
+          "title": "'민재야 내가 갈게'…'폴란드 레전드 ST' 뮌헨 복귀 가능성 시사! 'SON 절친' 부상 공백 메울까, \"나를 필요로 하면 기꺼이 도울 것\"",
+          "source": "네이트",
+          "url": "https://m.news.nate.com/view/20261218n23624"
+        }
+      ]
+    },
+    {
+      "title": "레알마드리드",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "두바이 최초 자선 갈라 디너 개최… 레알 마드리드 재단 후원 위해 스타·레전드 한자리에",
+          "source": "뉴스와이어",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=1049965"
+        },
+        {
+          "title": "“모리뉴는 훌륭하지만 난 떠나고 싶다”···브라질 신성 엔드릭의 공개 이적 요구 ‘레알과 갈등 고조’",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612190855003"
+        },
+        {
+          "title": "“엔드리키? 절대 안 팔지!” 무리뉴의 이적설 원천차단, 헛물만 켠 밀란",
+          "source": "풋볼리스트",
+          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218098"
+        }
+      ]
+    },
+    {
+      "title": "알라베스 대 엘체",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "알라베스, 엘체 2-0 제압…9경기 연속 무패",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181694"
+        }
+      ]
+    },
+    {
+      "title": "deportivo vs real madrid",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo",
+          "source": "madridistahoy.com",
+          "url": "https://madridistahoy.com/2026/12/20/mourinho-vuelve-a-la-delantera-de-gala-vinicius-es-suplente-el-once-del-real-madrid-ante-el-rc-deportivo/"
+        },
+        {
+          "title": "EN VIVO: Real Madrid le gana a Deportivo 1 a 0",
+          "source": "DSports",
+          "url": "https://www.directvsports.com/futbol/en-vivo-real-madrid-le-gana-a-deportivo-1-a-0-20261217-0019.html"
+        },
+        {
+          "title": "Regalo de Soriano, asistencia de Güler, gol de Mbappé",
+          "source": "BeSoccer ES",
+          "url": "https://es.besoccer.com/noticia/cuantos-goles-marca-mbappe-madrid-deportivo-riazor-1448881"
+        }
+      ]
+    },
+    {
+      "title": "아탈란타 대 나폴리",
       "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "published": "Sun, 20 Dec 2026 12:00:00 -0800",
       "news": [
         {
-          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+          "title": "호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181787"
         },
         {
-          "title": "Team news: Konsa and Hincapie come into defence",
-          "source": "Arsenal.com",
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+          "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181674"
         },
         {
-          "title": "Arsenal v Manchester United: Premier League – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+          "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181671"
         }
       ]
     },
     {
-      "title": "아스널 대 맨유",
-      "approx_traffic": "20000+",
-      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "title": "데포르티보 대 레알 마드리드",
+      "approx_traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 11:10:00 -0800",
       "news": [
         {
-          "title": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/"
+          "title": "데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom"
         },
         {
-          "title": "아스날-맨유 직관하는 이정효 감독 실존...생중계 화면 순간포착[스한 스틸컷]",
-          "source": "한국아이닷컴",
-          "url": "https://www.hankooki.com/news/articleView.html?idxno=351219"
+          "title": "경기 프리뷰: 데포르티보 vs 레알 마드리드, 12월 21일 새벽 3시: 실수는 용납되지 않는다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-deportivo-vs-real-madrid-3h00-ngay-21-12-khong-duoc-phep-buoc-hut"
         },
         {
-          "title": "'맨유 선수들 크리스마스에 놀 생각 마세요' 성탄절 당일 훈련 강행…강등 위기 속 선수단 기강 잡는 포체티노",
+          "title": "데포르티보 vs 레알 마드리드 경기 예측, 12월 21일 오전 3시: 반드시 이겨야 하는 경기.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-vs-real-madrid-3h00-ngay-21-12-menh-lenh-phai-thang"
+        }
+      ]
+    },
+    {
+      "title": "프리미어리그 순위",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 10:40:00 -0800",
+      "news": [
+        {
+          "title": "탐색전 할 시간이 어딨어? ‘초전박살’ EPL···“킥오프 후 15분이 무섭다” 확 바뀐 득점공식, 왜?",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612161548011"
+        },
+        {
+          "title": "2026/27 잉글랜드 프리미어 리그 순위 - 16라운드 (최신)",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/bxh-ngoai-hang-anh-2026-27-vong-16-moi-nhat"
+        },
+        {
+          "title": "프리미어리그 경기 결과 (12월 15일): 최신 스코어·일정·기록 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/competition/4"
+        }
+      ]
+    },
+    {
+      "title": "손태영",
+      "approx_traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "와, 진짜 붕어빵이네…손태영·권상우 11살 딸 최초 공개",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916479"
+        },
+        {
+          "title": "권상우·손태영 딸 리호 얼굴 공개…뉴욕 전시회서 '붕어빵 닮은꼴'",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853763"
+        },
+        {
+          "title": "인형이야? '뉴욕대 합격' 아들은 권상우, 딸은 손태영 '똑닮'..붕어빵 가족 [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/MM3DSODBHBRWCN3GGI2DCYTDMY/"
+        }
+      ]
+    },
+    {
+      "title": "샬케 대 묀헨글라트바흐",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "‘황희찬 선제골·아이한 90+4분 극장골’ 샬케, 묀헨글라트바흐 2-1 제압…홈 첫 승",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853796"
+        },
+        {
+          "title": "16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 '코리안 분데스리거' 나란히 강등권",
           "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-20/202612210100118540009076"
+          "url": "https://www.sportschosun.com/football/2026-12-20/202612200100117510009013"
+        },
+        {
+          "title": "韓 국대 카스트로프, 황희찬과 정면 충돌! \"두럽지 않다\" 당찬 각오 내놨다…분데스리가 잔류 경쟁 속 '코리안 더비' 앞두고 자신감",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2230330"
         }
       ]
     }
