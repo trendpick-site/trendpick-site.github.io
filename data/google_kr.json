@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T14:26:56+00:00",
+  "fetched_at": "2026-12-20T18:49:10+00:00",
   "items": [
     {
-      "title": "브라이턴 대 입스위치",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c6m2ld1481k7t"
-        },
-        {
-          "title": "Brighton vs Ipswich LIVE! Premier League match updates, news, score and how to watch and stream",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
-        },
-        {
-          "title": "Preview: Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html"
-        }
-      ]
-    },
-    {
-      "title": "레이더",
+      "title": "pl",
       "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "published": "Sun, 20 Dec 2026 09:20:00 -0800",
       "news": [
         {
-          "title": "中 견제하는 日, 1250km 밖 외딴섬에 레이더 기지 짓는다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1"
+          "title": "15°C w Polsce tuż przed Bożym Narodzeniem. Temperatury jak na Saharze",
+          "source": "Polskie Radio 24",
+          "url": "https://polskieradio24.pl/pogoda/15-w-polsce-tuz-przed-bozym-narodzeniem-temperatury-jak-na-saharze"
         },
         {
-          "title": "日, 오가사와라 지치지마 레이더 배치 타당성 조사",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1181217"
+          "title": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
+          "source": "RMF24",
+          "url": "https://www.rmf24.pl/fakty/swiat/news-historyczny-moment-polska-po-14-latach-przerwy-otworzyla-amb,nIdn,1031145"
         },
         {
-          "title": "11층 높이 레이더 타워, 러 저고도 드론 잡는 '홀름' 공개",
-          "source": "데일리방산",
-          "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3580"
+          "title": "Radosław Sikorski na Bliskim Wschodzie. \"Historyczny moment\" po 14 latach",
+          "source": "Wiadomości Onet",
+          "url": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-na-bliskim-wschodzie-historyczny-moment-po-14-latach/3fnwqge"
         }
       ]
     },
     {
-      "title": "파리바게뜨",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "파리바게뜨, 19일 전 품목 10% 할인…20일엔 무료 선물 증정",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261219080031449"
-        },
-        {
-          "title": "파리바게뜨 ‘베리밤’, 홀리데이 케이크 사전예약 판매량 30% 차지",
-          "source": "메트로신문",
-          "url": "https://www.metroseoul.co.kr/article/20261220500263"
-        },
-        {
-          "title": "\"딸기 듬뿍 케이크 통했다\" 파리바게뜨 '베리밤', 예약 비중 30% 차지",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915098"
-        }
-      ]
-    },
-    {
-      "title": "선덜랜드 대 크리스털 팰리스",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "토트넘 출신 작심 발언, 프리미어리그 향해 정면 항의…\"이건 재앙, 작은 구단들만 피해\" 프랭크 감독, 자료 6장 꺼냈다",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881"
-        },
-        {
-          "title": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add"
-        },
-        {
-          "title": "‘팀버 결승골’ 크리스털 팰리스, 선덜랜드 꺾고 리그컵 4강",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2662117"
-        }
-      ]
-    },
-    {
-      "title": "노팅엄 포레스트 대 에버턴",
+      "title": "숲",
       "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "published": "Sun, 20 Dec 2026 08:50:00 -0800",
       "news": [
         {
-          "title": "노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 리드를 유지할 수 있을까?",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the"
+          "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=426630"
         },
         {
-          "title": "경기 프리뷰: 노팅엄 대 에버턴, 12월 20일 21시: 원정 경기의 부담감.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-nottingham-vs-everton-21h00-ngay-20-12-noi-lo-xa-nha"
-        }
-      ]
-    },
-    {
-      "title": "배달",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "배달 오토바이 막아선 ‘천룡인 아파트’···5년째 반복된 출입 갈등, 인권위 판단 달라질까",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612201519001"
+          "title": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=420211"
         },
         {
-          "title": "“걸어서 15분 걸리는데”…라이더 배려없는 ‘갑질’ 청담르엘에 플랫폼 반응은",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/economy/12238394"
-        },
-        {
-          "title": "'배달 오토바이 금지' 아파트 갈등…로봇·픽업존 해법 찾는다",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219054900030"
-        }
-      ]
-    },
-    {
-      "title": "브래디 앤더슨",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
-      "news": [
-        {
-          "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506"
-        },
-        {
-          "title": "미운 우리 새끼 : 천무 스테파니, 23살 연상 남자친구 ‘브래디 앤더슨’의 한국 첫 방문",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135809"
-        },
-        {
-          "title": "스테파니, 23세 연상 브래디 앤더슨과 러브스토리 공개…\"첫눈에 호감\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6392982"
-        }
-      ]
-    },
-    {
-      "title": "레드 데드 리뎀션 2",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 04:50:00 -0800",
-      "news": [
-        {
-          "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/"
-        },
-        {
-          "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi"
-        },
-        {
-          "title": "The Witcher IV Director Names Red Dead Redemption 2 As Inspiration, As The Team Aims For More Organic Exploration And Side Content Built By Dedicated Team",
-          "source": "Wccftech",
-          "url": "https://wccftech.com/the-witcher-iv-red-dead-redemption-2-inspiration-exploration-side-content/"
-        }
-      ]
-    },
-    {
-      "title": "대한민국 청와대",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 04:40:00 -0800",
-      "news": [
-        {
-          "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74861"
-        },
-        {
-          "title": "강경화 대사와 인사 나누는 김혜경 여사",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/photos/8272185"
-        },
-        {
-          "title": "강경화 주미국대사와 인사하는 이재명 대통령 부부",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261220_0021574151"
-        }
-      ]
-    },
-    {
-      "title": "사고",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 04:40:00 -0800",
-      "news": [
-        {
-          "title": "충북도내 보행자 사망자 60% '무단횡단 사고'",
-          "source": "충청매일",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118844"
-        },
-        {
-          "title": "충북경찰청, 교통사망사고 급증...긴급 대응 나서",
+          "title": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
           "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787576"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787773"
+        }
+      ]
+    },
+    {
+      "title": "อาร์เซนอล พบ แมนยู",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+          "source": "Thairath.co.th",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999"
         },
         {
-          "title": "청주상당경찰서, 교통법규 위반 합동단속 실시",
-          "source": "충북일보",
-          "url": "https://www.inews365.com/news/article.html?no=948568"
+          "title": "\"ผีแดง\" บุกแพ้ \"ปืนใหญ่\" จมบ๊วยรับคริสต์มาส",
+          "source": "เดลินิวส์",
+          "url": "https://www.dailynews.co.th/news/6452478/"
+        },
+        {
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "source": "สยามรัฐ",
+          "url": "https://siamrath.co.th/sports/342828"
+        }
+      ]
+    },
+    {
+      "title": "arsenal đấu với man utd",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+          "source": "yeuthethao.net.vn",
+          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
+        },
+        {
+          "title": "Arsenal giữ ngôi đầu, Manchester United mắc kẹt cuối bảng",
+          "source": "Báo Lâm Đồng",
+          "url": "https://baolamdong.vn/arsenal-giu-ngoi-dau-manchester-united-mac-ket-cuoi-bang-480577.html"
+        },
+        {
+          "title": "Pha ngã 'vào lòng đất' của Maguire khiến trận Arsenal vs MU bùng nổ tranh cãi",
+          "source": "Tạp chí Bóng đá",
+          "url": "https://bongdaplus.vn/ngoai-hang-anh/pha-nga-vao-long-dat-cua-maguire-khien-tran-arsenal-vs-mu-bung-no-tranh-cai-5323652612.html"
+        }
+      ]
+    },
+    {
+      "title": "al-nassr vs al kholood",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
+          "source": "VAVEL.com",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html"
+        },
+        {
+          "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767"
+        },
+        {
+          "title": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVE01"
+        }
+      ]
+    },
+    {
+      "title": "우니온 베를린 대 호펜하임",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 08:30:00 -0800",
+      "news": [
+        {
+          "title": "Union Berlin - TSG Hoffenheim LIVE. Bundesliga latest updates",
+          "source": "MARCA",
+          "url": "https://www.marca.com/en/soccer/bundesliga/union-berlin-tsg-hoffenheim/2026/12/20/01_0108_20261220_816_1902-live.html"
+        },
+        {
+          "title": "Preview: Union Berlin vs Hoffenheim - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html"
+        },
+        {
+          "title": "Licensable picture: 1. FC Union Berlin vs TSG Hoffenheim, 1. Bundesliga, 14. Spieltag, Saison 2026 2027",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/1-fc-union-berlin-vs-tsg-hoffenheim-1-bundesliga-14-spieltag-saison-2026-2027/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRUhYUjQ"
+        }
+      ]
+    },
+    {
+      "title": "celta vs atlético",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 08:00:00 -0800",
+      "news": [
+        {
+          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
+          "source": "Clarin.com",
+          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html"
+        },
+        {
+          "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff"
+        },
+        {
+          "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
+          "source": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo"
+        }
+      ]
+    },
+    {
+      "title": "대진연",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:50:00 -0800",
+      "news": [
+        {
+          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219038900004"
+        },
+        {
+          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700"
+        },
+        {
+          "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612189286H"
+        }
+      ]
+    },
+    {
+      "title": "arsenal vs man utd",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+        },
+        {
+          "title": "Team news: Konsa and Hincapie come into defence",
+          "source": "Arsenal.com",
+          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+        },
+        {
+          "title": "Arsenal v Manchester United: Premier League – live",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+        }
+      ]
+    },
+    {
+      "title": "아스널 대 맨유",
+      "approx_traffic": "20000+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/"
+        },
+        {
+          "title": "아스날-맨유 직관하는 이정효 감독 실존...생중계 화면 순간포착[스한 스틸컷]",
+          "source": "한국아이닷컴",
+          "url": "https://www.hankooki.com/news/articleView.html?idxno=351219"
+        },
+        {
+          "title": "'맨유 선수들 크리스마스에 놀 생각 마세요' 성탄절 당일 훈련 강행…강등 위기 속 선수단 기강 잡는 포체티노",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-20/202612210100118540009076"
         }
       ]
     }
