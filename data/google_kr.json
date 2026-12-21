@@ -1,193 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-21T01:32:56+00:00",
+  "fetched_at": "2026-12-21T07:52:47+00:00",
   "items": [
     {
-      "title": "총학생회",
-      "approx_traffic": "2000+",
-      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743676"
-        },
-        {
-          "title": "오늘은 중앙대 학생총회…모레 대학생 총궐기 행진",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261221094621UWn"
-        },
-        {
-          "title": "“23일 신촌서 총궐기 국회로”…30개 대학 총학, 조희대 탄핵 반대 행진 나선다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612202258001"
-        }
-      ]
-    },
-    {
-      "title": "한국산업인력공단",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
-        },
-        {
-          "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html"
-        },
-        {
-          "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
-        }
-      ]
-    },
-    {
-      "title": "인벤",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "인터엑스",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
-        },
-        {
-          "title": "\"AI보다 샐러드가 낫다고?\"…공모주에 5.8조 몰린 뜻밖의 회사",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01328406645680816"
-        },
-        {
-          "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/"
-        }
-      ]
-    },
-    {
-      "title": "안랩",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1220864"
-        },
-        {
-          "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20129033"
-        },
-        {
-          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122119586"
-        }
-      ]
-    },
-    {
-      "title": "민생지원금",
+      "title": "권력 남용",
       "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
-      "news": []
+      "published": "Sun, 20 Dec 2026 22:40:00 -0800",
+      "news": [
+        {
+          "title": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/"
+        },
+        {
+          "title": "민주당 “조희대 자료 제출하라” 법원 “탄핵 심판 당사자의 권력 남용”…법사위 정면충돌",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612211627001"
+        },
+        {
+          "title": "\"내란 당일 회의록 내라\"·\"직권 남용하나\"‥여당 법사위-대법원 충돌",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002034_36911.html"
+        }
+      ]
     },
     {
-      "title": "중국",
+      "title": "이더 리움",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "[코인뉴스] 이더리움, 지갑 이사 없이 양자 위협 막을까",
+          "source": "데일리안",
+          "url": "https://www.dailian.co.kr/news/view/1729669/%EC%BD%94%EC%9D%B8%EB%89%B4%EC%8A%A4-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EC%A7%80%EA%B0%91-%EC%9D%B4%EC%82%AC-%EC%97%86%EC%9D%B4-%EC%96%91-2026"
+        },
+        {
+          "title": "글래스노드 “이더리움 4200만개 공개키 노출”…양자 보안 ‘경고등’",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1180963"
+        },
+        {
+          "title": "이더리움(ETH), 양자컴퓨터 위협에 대응 나선다…헤고타 업그레이드 핵심은?",
+          "source": "CBC뉴스",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637786"
+        }
+      ]
+    },
+    {
+      "title": "퇴직금",
       "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
+      "published": "Sun, 20 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "경산시, 중국 장쑤성 경제대표단 맞아 경제 협력 논의",
-          "source": "메트로신문",
-          "url": "https://www.metroseoul.co.kr/article/20261218500307"
+          "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612212737i"
         },
         {
-          "title": "조현일 경산시장, 중국 장쑤성 경제대표단과 협력방안 모색",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318103"
-        },
-        {
-          "title": "화장품·렌즈 생산시설 둘러본 장쑤성 대표단, 경산시와 기업 교류 논의",
-          "source": "오늘경제",
-          "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822508"
-        }
-      ]
-    },
-    {
-      "title": "저축",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+          "title": "공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+          "url": "https://www.yna.co.kr/view/AKR20261221064500530"
         },
         {
-          "title": "한국투자증권, '개인연금 MP랩' 출시…포트폴리오·매매 ·리밸런싱까지",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261221000036"
-        },
-        {
-          "title": "한국투자증권, 연금저축 투자일임 서비스 '한국투자 개인연금 MP랩' 출시",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261221000270"
+          "title": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/labor/1292917.html"
         }
       ]
     },
     {
-      "title": "우회전",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 15:40:00 -0800",
+      "title": "태양광 발전",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261221580002"
+          "title": "주목받는 ’충남공유지 태양광발전’… 李대통령, 충남지사에 응원문자",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221163635rXv"
         },
         {
-          "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220058100004"
+          "title": "박수현 충남지사 “이 대통령, 충남 공유지 태양광 발전에 응원 메시지”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/area/chungcheong/1292966.html"
         },
         {
-          "title": "초록불 횡단보도 초1 어린이 허망한 죽음…‘일단멈춤’ 무시 우회전 차량 집중 단속 [세상&]",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10975441"
+          "title": "충남도, 도유지 활용 재생에너지 사업 본격화…주민·기업과 수익 공유",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007951"
         }
       ]
     },
     {
-      "title": "광주시",
+      "title": "일론 머스크",
       "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 15:30:00 -0800",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
+          "title": "스페이스X, 세계 첫 '더블 캐치' 도전 연기‥\"21일 발사\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html"
+        },
+        {
+          "title": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816"
+        },
+        {
+          "title": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221027300054"
+          "url": "https://www.yna.co.kr/view/AKR20261219040200075"
+        }
+      ]
+    },
+    {
+      "title": "핵연료",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612202225005"
         },
         {
-          "title": "[인터뷰] 손훈모 순천시장, “미래산업 ·교통·생태로 순천 도약”...국고확보 총력전",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2663229"
+          "title": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2"
         },
         {
-          "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
+          "title": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088"
+        }
+      ]
+    },
+    {
+      "title": "도미닉 솔란케",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241"
+        },
+        {
+          "title": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261221_0003916936"
+          "url": "https://www.newsis.com/view/NISX20261220_0003916373"
+        },
+        {
+          "title": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44DAMZYMVSTSNBXMRSDSOLDGM/"
+        }
+      ]
+    },
+    {
+      "title": "스토킹",
+      "approx_traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221085800060"
+        },
+        {
+          "title": "트로트 가수 스토킹한 50대女, 출동한 경찰 차로 쳐",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261221/135239508/2"
+        },
+        {
+          "title": "공연 마친 트로트 가수 쫓아가…경찰 다리 친 50대 여성",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902824"
+        }
+      ]
+    },
+    {
+      "title": "lck 어워드",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "[롤짤] \"납득할 만한 결과\" 작년과 달라진 LCK 어워드",
+          "source": "게임메카",
+          "url": "https://www.gamemeca.com/view.php?gid=1786069"
+        },
+        {
+          "title": "‘10년의 수려함’은 현재진행형…‘룰러’ 박재혁 “내년에는 더 많은 상 받겠다”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612171030003"
+        },
+        {
+          "title": "데뷔 첫 '올해의 선수' 품은 '쵸비' \"그동안 다른 선수들의 수상 납득… 올해 상이 더욱 뜻깊어\" [LCK 어워드] (인터뷰)",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2229672"
+        }
+      ]
+    },
+    {
+      "title": "연금",
+      "approx_traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "주택연금 들자 월수입 187만→263만원…41% 껑충",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/economy/12239172"
+        },
+        {
+          "title": "55세 이상 집 있는 국민 5명 중 1명만 \"노후자금 준비 충분\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612211434124XR"
+        },
+        {
+          "title": "주금공 \"주택연금 가입 후 月수입 41% 증가\"",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450629"
         }
       ]
     }
