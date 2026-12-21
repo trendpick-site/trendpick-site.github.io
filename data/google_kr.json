@@ -1,215 +1,193 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T22:19:05+00:00",
+  "fetched_at": "2026-12-21T01:32:56+00:00",
   "items": [
     {
-      "title": "자산",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 13:10:00 -0800",
-      "news": [
-        {
-          "title": "프랑스 하원, 2027년 예산안서 가상자산 과세안 제외…스테이블코인 전환·10만유로 자기보관 신고 빠졌다",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853487"
-        },
-        {
-          "title": "프랑스, 진통 끝 내년 예산안 확정…정부불신임안 4건 부결",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219018600009"
-        },
-        {
-          "title": "佛의회, 진통끝에 내년 예산안 통과…정부불신임안 4건 부결",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915897"
-        }
-      ]
-    },
-    {
-      "title": "로베르트 레반도프스키",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 12:50:00 -0800",
-      "news": [
-        {
-          "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612191141003"
-        },
-        {
-          "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485"
-        },
-        {
-          "title": "'민재야 내가 갈게'…'폴란드 레전드 ST' 뮌헨 복귀 가능성 시사! 'SON 절친' 부상 공백 메울까, \"나를 필요로 하면 기꺼이 도울 것\"",
-          "source": "네이트",
-          "url": "https://m.news.nate.com/view/20261218n23624"
-        }
-      ]
-    },
-    {
-      "title": "레알마드리드",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 12:40:00 -0800",
-      "news": [
-        {
-          "title": "두바이 최초 자선 갈라 디너 개최… 레알 마드리드 재단 후원 위해 스타·레전드 한자리에",
-          "source": "뉴스와이어",
-          "url": "https://www.newswire.co.kr/newsRead.php?no=1049965"
-        },
-        {
-          "title": "“모리뉴는 훌륭하지만 난 떠나고 싶다”···브라질 신성 엔드릭의 공개 이적 요구 ‘레알과 갈등 고조’",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612190855003"
-        },
-        {
-          "title": "“엔드리키? 절대 안 팔지!” 무리뉴의 이적설 원천차단, 헛물만 켠 밀란",
-          "source": "풋볼리스트",
-          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218098"
-        }
-      ]
-    },
-    {
-      "title": "알라베스 대 엘체",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 12:30:00 -0800",
-      "news": [
-        {
-          "title": "알라베스, 엘체 2-0 제압…9경기 연속 무패",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1181694"
-        }
-      ]
-    },
-    {
-      "title": "deportivo vs real madrid",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo",
-          "source": "madridistahoy.com",
-          "url": "https://madridistahoy.com/2026/12/20/mourinho-vuelve-a-la-delantera-de-gala-vinicius-es-suplente-el-once-del-real-madrid-ante-el-rc-deportivo/"
-        },
-        {
-          "title": "EN VIVO: Real Madrid le gana a Deportivo 1 a 0",
-          "source": "DSports",
-          "url": "https://www.directvsports.com/futbol/en-vivo-real-madrid-le-gana-a-deportivo-1-a-0-20261217-0019.html"
-        },
-        {
-          "title": "Regalo de Soriano, asistencia de Güler, gol de Mbappé",
-          "source": "BeSoccer ES",
-          "url": "https://es.besoccer.com/noticia/cuantos-goles-marca-mbappe-madrid-deportivo-riazor-1448881"
-        }
-      ]
-    },
-    {
-      "title": "아탈란타 대 나폴리",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1181787"
-        },
-        {
-          "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1181674"
-        },
-        {
-          "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1181671"
-        }
-      ]
-    },
-    {
-      "title": "데포르티보 대 레알 마드리드",
-      "approx_traffic": "5000+",
-      "published": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom"
-        },
-        {
-          "title": "경기 프리뷰: 데포르티보 vs 레알 마드리드, 12월 21일 새벽 3시: 실수는 용납되지 않는다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-deportivo-vs-real-madrid-3h00-ngay-21-12-khong-duoc-phep-buoc-hut"
-        },
-        {
-          "title": "데포르티보 vs 레알 마드리드 경기 예측, 12월 21일 오전 3시: 반드시 이겨야 하는 경기.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-vs-real-madrid-3h00-ngay-21-12-menh-lenh-phai-thang"
-        }
-      ]
-    },
-    {
-      "title": "프리미어리그 순위",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "탐색전 할 시간이 어딨어? ‘초전박살’ EPL···“킥오프 후 15분이 무섭다” 확 바뀐 득점공식, 왜?",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612161548011"
-        },
-        {
-          "title": "2026/27 잉글랜드 프리미어 리그 순위 - 16라운드 (최신)",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/bxh-ngoai-hang-anh-2026-27-vong-16-moi-nhat"
-        },
-        {
-          "title": "프리미어리그 경기 결과 (12월 15일): 최신 스코어·일정·기록 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/competition/4"
-        }
-      ]
-    },
-    {
-      "title": "손태영",
+      "title": "총학생회",
       "approx_traffic": "2000+",
-      "published": "Sun, 20 Dec 2026 10:30:00 -0800",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
       "news": [
         {
-          "title": "와, 진짜 붕어빵이네…손태영·권상우 11살 딸 최초 공개",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261220_0003916479"
+          "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743676"
         },
         {
-          "title": "권상우·손태영 딸 리호 얼굴 공개…뉴욕 전시회서 '붕어빵 닮은꼴'",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853763"
+          "title": "오늘은 중앙대 학생총회…모레 대학생 총궐기 행진",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261221094621UWn"
         },
         {
-          "title": "인형이야? '뉴욕대 합격' 아들은 권상우, 딸은 손태영 '똑닮'..붕어빵 가족 [핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/MM3DSODBHBRWCN3GGI2DCYTDMY/"
+          "title": "“23일 신촌서 총궐기 국회로”…30개 대학 총학, 조희대 탄핵 반대 행진 나선다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612202258001"
         }
       ]
     },
     {
-      "title": "샬케 대 묀헨글라트바흐",
-      "approx_traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 10:30:00 -0800",
+      "title": "한국산업인력공단",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
       "news": [
         {
-          "title": "‘황희찬 선제골·아이한 90+4분 극장골’ 샬케, 묀헨글라트바흐 2-1 제압…홈 첫 승",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853796"
+          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
         },
         {
-          "title": "16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 '코리안 분데스리거' 나란히 강등권",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-20/202612200100117510009013"
+          "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html"
         },
         {
-          "title": "韓 국대 카스트로프, 황희찬과 정면 충돌! \"두럽지 않다\" 당찬 각오 내놨다…분데스리가 잔류 경쟁 속 '코리안 더비' 앞두고 자신감",
-          "source": "www.xportsnews.com",
-          "url": "https://www.xportsnews.com/article/2230330"
+          "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
+        }
+      ]
+    },
+    {
+      "title": "인벤",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "인터엑스",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
+        },
+        {
+          "title": "\"AI보다 샐러드가 낫다고?\"…공모주에 5.8조 몰린 뜻밖의 회사",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01328406645680816"
+        },
+        {
+          "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/"
+        }
+      ]
+    },
+    {
+      "title": "안랩",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220864"
+        },
+        {
+          "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20129033"
+        },
+        {
+          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122119586"
+        }
+      ]
+    },
+    {
+      "title": "민생지원금",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "중국",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
+      "news": [
+        {
+          "title": "경산시, 중국 장쑤성 경제대표단 맞아 경제 협력 논의",
+          "source": "메트로신문",
+          "url": "https://www.metroseoul.co.kr/article/20261218500307"
+        },
+        {
+          "title": "조현일 경산시장, 중국 장쑤성 경제대표단과 협력방안 모색",
+          "source": "스트레이트뉴스",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318103"
+        },
+        {
+          "title": "화장품·렌즈 생산시설 둘러본 장쑤성 대표단, 경산시와 기업 교류 논의",
+          "source": "오늘경제",
+          "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822508"
+        }
+      ]
+    },
+    {
+      "title": "저축",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+        },
+        {
+          "title": "한국투자증권, '개인연금 MP랩' 출시…포트폴리오·매매 ·리밸런싱까지",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261221000036"
+        },
+        {
+          "title": "한국투자증권, 연금저축 투자일임 서비스 '한국투자 개인연금 MP랩' 출시",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261221000270"
+        }
+      ]
+    },
+    {
+      "title": "우회전",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261221580002"
+        },
+        {
+          "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220058100004"
+        },
+        {
+          "title": "초록불 횡단보도 초1 어린이 허망한 죽음…‘일단멈춤’ 무시 우회전 차량 집중 단속 [세상&]",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10975441"
+        }
+      ]
+    },
+    {
+      "title": "광주시",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 15:30:00 -0800",
+      "news": [
+        {
+          "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221027300054"
+        },
+        {
+          "title": "[인터뷰] 손훈모 순천시장, “미래산업 ·교통·생태로 순천 도약”...국고확보 총력전",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2663229"
+        },
+        {
+          "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261221_0003916936"
         }
       ]
     }
