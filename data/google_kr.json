@@ -1,215 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-22T07:01:15+00:00",
+  "fetched_at": "2026-12-22T14:57:14+00:00",
   "items": [
     {
-      "title": "장동혁",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "title": "hlb이노베이션",
+      "approx_traffic": "100+",
+      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
       "news": [
         {
-          "title": "김무성·이재오 ‘대통합’ 촉구…장동혁 “싸움 동력 떨어뜨려” 신경전",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/"
-        },
-        {
-          "title": "국힘 전직의원 110명 “분열로 투쟁동력 상실…대통합 이뤄야”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261222/135245111/2"
-        },
-        {
-          "title": "[단독] “대법원장 탄핵에도 못 뭉치나”...국힘 전직 당대표들 한자리 모인다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12240034"
-        }
-      ]
-    },
-    {
-      "title": "다산정약용함",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:30:00 -0800",
-      "news": [
-        {
-          "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/industry-company/2026/12/22/GUKBX43HZFATHJZVSTU7NHTM6Q/"
-        },
-        {
-          "title": "HD현대중공업, 최신예 이지스구축함 다산정약용함 인도",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222038700003"
-        },
-        {
-          "title": "HD현대重 해양방산 50년 글로벌 ‘함정 명가’ 도약…“2035년 방산 연간 매출 10조원 목표”",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11640499"
-        }
-      ]
-    },
-    {
-      "title": "김민우",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261221070234680"
-        }
-      ]
-    },
-    {
-      "title": "시즌2",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "정다정, 쿠팡플레이 '가족계획' 시즌2 합류···사건의 시작 알리는 최유빈 역",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261222000237"
-        },
-        {
-          "title": "박병은, 이런 비주얼 처음이야…가발에 콧수염+왕점까지(‘가족계획2’)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MY2GMYZTGE2WCNRRGU2WKMZSMU/"
-        },
-        {
-          "title": "전혜진, 쇼트커트 벗고 긴 생머리 변신…우아한 얼굴 뒤 서늘한 빌런(‘가족계획2’)",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261220173631575"
-        }
-      ]
-    },
-    {
-      "title": "3기 신도시",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "추경호 대구시장 \"돔구장 유치 마지막까지 최선을 다해달라\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221123200053"
-        },
-        {
-          "title": "광명시, 광명시흥 3기 신도시 ‘5만 석 돔구장 품은 복합 돔시티’로 조성",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339941"
-        },
-        {
-          "title": "부산시, '북항 돔 아레나' 정부 현장실사 준비에 총력",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1221179"
-        }
-      ]
-    },
-    {
-      "title": "철도",
-      "approx_traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "경기도 29일 도민 대상 국가철도망 사업 설명",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222132400060"
-        },
-        {
-          "title": "경기도, 29일 GTX와 경기남부광역철도 등 국가철도망 사업 도민설명회 개최",
-          "source": "경기도뉴스포털",
-          "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72350"
-        },
-        {
-          "title": "경기도, 29일 철도망 확충 도민설명회 개최… 국가철도망 계획안 신규사업 29개 공유",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612221413293379d94aa4ada6_12"
-        }
-      ]
-    },
-    {
-      "title": "미스터트롯",
-      "approx_traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "트로트 경연은 재기의 무대가 아니다 [지승훈의 훈풍]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/musics/12237503"
-        },
-        {
-          "title": "박지후→설운도 아들 터졌다…‘미스터트롯4’ 1000만뷰↑",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261222/135244200/1"
-        },
-        {
-          "title": "박지현, ‘미스터트롯4’서 송도현 재도전에 반가움",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=465782"
-        }
-      ]
-    },
-    {
-      "title": "국무회 의",
-      "approx_traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612221023001"
-        },
-        {
-          "title": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257"
-        },
-        {
-          "title": "李, 국무회의서 ‘대학가 曺탄핵 규탄’ 언급 안해…“모두의 AI, 안보자산”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1"
-        }
-      ]
-    },
-    {
-      "title": "전기 요금",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222064100530"
-        },
-        {
-          "title": "브리핑하는 김성환 기후에너지환경부 장관",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261222_0021576518"
-        },
-        {
-          "title": "내년 4월 산업용 전기요금 지역별 차등‥남부권 킬로와트시당 최대 16.4원↓",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10002358_36932.html"
-        }
-      ]
-    },
-    {
-      "title": "스마트폰",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "삼성전자 하반기 성과급, 메모리 100%…모바일·TV는 25%(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222074551003"
-        },
-        {
-          "title": "삼성전자, 하반기 성과급 메모리 100%…스마트폰·가전은 반토막",
+          "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/industry/2026/12/22/2026122215334735803"
+          "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427"
         },
         {
-          "title": "삼성전자, 22일 TAI 공지…메모리 100% 유력·DX 하락 전망",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003856"
+          "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20129515"
+        },
+        {
+          "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612224492i"
+        }
+      ]
+    },
+    {
+      "title": "sri lanka vs india",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
+        },
+        {
+          "title": "Axar Patel Takes Three Wickets as India Restricts Sri Lanka",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/axar-patel-three-wickets-india"
+        },
+        {
+          "title": "'Vaibhav Sooryavanshi same as other batters': Sri Lanka captain Kusal Mendis not intimidated by teenage sensation ahead of IND vs SL 1st T20I",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/articles/vaibhav-sooryavanshi-same-other-batters-104900292.html"
+        }
+      ]
+    },
+    {
+      "title": "송지효",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:40:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612221535003"
+        },
+        {
+          "title": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
+          "source": "www.diarypoint.com",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=8444"
+        },
+        {
+          "title": "`송지효 정산금 미지급` 前 소속사 대표, 국세 2억9400만원 체납자 명단에…[MD이슈]",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026122215542016326"
+        }
+      ]
+    },
+    {
+      "title": "정유미",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "유인영, 첫 손님 ‘강타♥’ 정유미에 긴장 “오자마자 욕할 것 같아”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261221/135243004/1"
+        },
+        {
+          "title": "유인영 크리스마스 홈파티, 고속터미널서 트리 용품 쇼핑부터 무알콜 칵테일 제조까지",
+          "source": "팸타임스 FAM Times",
+          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707369"
+        },
+        {
+          "title": "'7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026121613240000946"
+        }
+      ]
+    },
+    {
+      "title": "부천 하나은행",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "[엠빅뉴스] 입국 사흘 만의 데뷔전! 강렬했던 델라로사!!",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/original/mbig/10002398_29041.html"
+        },
+        {
+          "title": "새 얼굴 델라로사 12점 6리바운드…여자농구 신한은행 단독 선두",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221166100007"
+        },
+        {
+          "title": "'25점차 대패' 이상범 감독 쓴소리 \"2점 성공률 30%대, 이러면 시즌 내내 힘들어→부상 복귀도 무소용\" [부천 현장]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/21/2026122121321947327"
+        }
+      ]
+    },
+    {
+      "title": "한기호",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "한기호 의원, 예비역 활용 '한시 기간제 군인' 신설 추진",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222117500062"
+        },
+        {
+          "title": "한기호 의원, ‘한시기간제 군인’ 신설… 군인사법·군인연금법 개정안 패키지 대표발의",
+          "source": "강원도민일보",
+          "url": "https://www.kado.net/news/curationView.html?idxno=2093132"
+        },
+        {
+          "title": "숙련 예비역 다시 군으로…'한시기간제 군인' 제도 신설 추진",
+          "source": "강원신문",
+          "url": "https://www.gwnews.org/news/articleView.html?idxno=273863"
+        }
+      ]
+    },
+    {
+      "title": "민지",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222179700005"
+        },
+        {
+          "title": "어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/22/GRRWENTCME3TGZBXGM2WKZRTGU/"
+        },
+        {
+          "title": "뉴진스 민지, 배우 소속사 찾는다⋯어도어 \"여러 회사와 미팅 중\"",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2664220"
+        }
+      ]
+    },
+    {
+      "title": "복지",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "포항시 '내년 복지 예산 1조1537억' 편성…\"촘촘한 서비스\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919399"
+        },
+        {
+          "title": "전시성 덜고 민생 채웠다…포항 내년 예산 3조2천825억 확정",
+          "source": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122116503541850"
+        },
+        {
+          "title": "포항시 \"내년 아동 기본수당 인상·노인 사회참여 기회 확대할 것\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6395007"
+        }
+      ]
+    },
+    {
+      "title": "연비",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
+      "news": [
+        {
+          "title": "[타보니]뷰익 엘렉트라 E7, ‘평균 연비 99.9㎞/ℓ’의 비밀은?",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612221700001"
+        },
+        {
+          "title": "[시승기] 뷰익 첫타자, PHEV 엘렉트라 E7…전기차 승차감에 주행거리 넉넉",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1222086"
+        },
+        {
+          "title": "[시승기] 허리가 먼저 반했다…달리는 라운지 뷰익 엘렉트라 E7",
+          "source": "전기신문",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376390"
+        }
+      ]
+    },
+    {
+      "title": "xbox",
+      "approx_traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "news": [
+        {
+          "title": "Xbox is down, stopping users from signing in and playing games",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+        },
+        {
+          "title": "Xbox Live Facing ‘Major Outage’ As Company Reports Problems Signing Players In",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/xbox-live-down-in-major-outage/"
+        },
+        {
+          "title": "Is Xbox Network Down Right Now? Xbox Live Server Status (December 22)",
+          "source": "VICE",
+          "url": "https://www.vice.com/en/article/is-the-xbox-network-down-december-22-202/"
         }
       ]
     }
