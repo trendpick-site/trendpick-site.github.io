@@ -1,220 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-24T01:53:35+00:00",
+  "fetched_at": "2026-12-24T08:46:01+00:00",
   "items": [
     {
-      "title": "필라데피아 대 휴스턴",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:50:00 -0800",
+      "title": "005930",
+      "approx_traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
       "news": [
         {
-          "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
+          "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+          "source": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/"
         },
         {
-          "title": "LeBron James ruled out for Sixers' game against Houston Rockets | PHL17 Morning News",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/videos/lebron-james-ruled-sixers-game-005625747.html"
+          "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html"
         },
         {
-          "title": "Polymarket Promo Code SIBONUS70: Deposit $10, Get $70 Trading Bonus for Nuggets vs. Lakers",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/prediction-markets/polymarket-promo-code-sibonus70-deposit-10-get-70-trading-bonus-for-nuggets-vs-lakers-01macs9ayefw-dp"
+          "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090"
         }
       ]
     },
     {
-      "title": "대동",
+      "title": "방화",
       "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:50:00 -0800",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
       "news": [
         {
-          "title": "AI트랙터 안팔려 재고 쌓이는데 900억 공장·로봇 투자...뼈아픈 오판",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05415286645681144&mediaCodeNo=257"
-        },
-        {
-          "title": "은행권, 대동 관련 여신 6340억…연말 충당금 부담 커진다",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20130468"
-        },
-        {
-          "title": "대동 회생 신청에 진주 협력업체 '비상'…대금 360억 묶여",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223070500052"
-        }
-      ]
-    },
-    {
-      "title": "디즈니",
-      "approx_traffic": "100+",
-      "published": "Wed, 23 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "‘재혼 황후’, 디즈니+ 역대 로컬 오리지널 시청 1위…글로벌 신작 주목도 3위",
-          "source": "싱글리스트",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792145"
-        },
-        {
-          "title": "신민아·이세영은 그렇다 치고, 시녀장 이봉련이 전세계 주목받은 비결(‘재혼 황후’)",
-          "source": "엔터미디어",
-          "url": "https://www.entermedia.co.kr/news/articleView.html?idxno=32152"
-        }
-      ]
-    },
-    {
-      "title": "제논",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 28% 상승(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223079851008"
-        },
-        {
-          "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 170%대 상승",
-          "source": "에너지경제신문",
-          "url": "https://www.ekn.kr/web/view.php?key=20261224020487690"
-        },
-        {
-          "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01804006645681800"
-        }
-      ]
-    },
-    {
-      "title": "하나은행",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "하나금융, 포용금융 조직 강화…미래사업 등 ‘3총괄 체계’로 재편",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261223/135258685/1"
-        },
-        {
-          "title": "[인사] 하나증권",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2664988"
-        },
-        {
-          "title": "하나증권, 각자대표 체제 조직개편…AI디지털그룹·정보보안실 신설",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261224000041"
-        }
-      ]
-    },
-    {
-      "title": "김민수",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "'2경기 연속골' 레인저스 김민수 향한 사령탑의 극찬...\"노력에 대한 보상 받고 있다\"",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261224000175"
-        },
-        {
-          "title": "'혈 뚫린' 김민수·황희찬‥나란히 2경기 연속골",
+          "title": "\"담뱃불 실수\"라더니‥'서대문 빌라 화재' 20대 방화 혐의 구속 송치",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002178_37004.html"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002939_36918.html"
         },
         {
-          "title": "모레노호 측면 신구 경쟁 '후끈'",
-          "source": "아주경제",
-          "url": "https://www.ajunews.com/view/20261222044327529"
+          "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/IPT20261223000012365?section=gallery/index"
+        },
+        {
+          "title": "[속보]“담배 피우다 실수로” 거짓말?…서대문구 빌라 화재 낸 20대 고의성 정황",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008139"
         }
       ]
     },
     {
-      "title": "인천국제공항",
+      "title": "이해욱",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612241444001"
+        },
+        {
+          "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224071200003"
+        },
+        {
+          "title": "’갑질 논란’ 이해욱 DL 회장, 25일 만에 사과…이사회 조치 수용키로",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224153609CSQ"
+        }
+      ]
+    },
+    {
+      "title": "삼전닉스",
       "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "published": "Wed, 23 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "인천공항, 개항 이후 '무중단 운영'... 재난 대응 역량 국제인증 획득",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612240928528229"
-        },
-        {
-          "title": "'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261224_0003922414"
-        },
-        {
-          "title": "인천공항공사, 업무 연속성 국제표준 ISO 22301 인증 획득",
+          "title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612249798h"
+          "url": "https://www.hankyung.com/article/202612240098i"
+        },
+        {
+          "title": "[단독] “5년도 부족”…삼성·SK, 메모리 LTA 7년으로",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20130367"
+        },
+        {
+          "title": "HBM 증산하는 韓美, D램·낸드 키우는 中…내년 지각변동 더 커지나",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/industry/general-industry/6395538"
         }
       ]
     },
     {
-      "title": "루닛",
+      "title": "울진군",
       "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257"
+          "title": "울진군 청소년방과후아카데미, 겨울캠프 운영… 88명에 특별한 추억 선사",
+          "source": "스트레이트뉴스",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318516"
         },
         {
-          "title": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/"
-        },
-        {
-          "title": "루닛 백승욱 의장·서범석 대표, 주식 일부매도 \"사전공시\"",
-          "source": "바이오스펙테이터",
-          "url": "https://www.biospectator.com/news/view/30813"
+          "title": "황이주 울진군수 \"청소년 건강한 성장 지원\"…겨울캠프 운영",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792341"
         }
       ]
     },
     {
-      "title": "배재대",
+      "title": "전국노래자랑",
       "approx_traffic": "100+",
-      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920754"
+          "title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261224/135260483/1"
         },
         {
-          "title": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
-          "source": "금강일보",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201388"
+          "title": "‘전국노래자랑’ 2026 연말결선, 이찬원·박서진·영탁 등 9팀 총출동",
+          "source": "천지일보",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3460194"
         },
         {
-          "title": "[포토뉴스] 배재대 성인학습자 3년 대학생활 사진전...배움과 성장의 순간 기록",
-          "source": "데일리한국",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438527"
+          "title": "이찬원·영탁·박서진 출격...‘전국노래자랑’ 연말결선 130분 특별 편성",
+          "source": "싱글리스트",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=792113"
         }
       ]
     },
     {
-      "title": "중앙대",
+      "title": "여수시",
       "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12241545"
+          "title": "유족과 시민이 지켜온 여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612241525159007"
         },
         {
-          "title": "“이 대통령, 안녕하신가” 외친 중앙대생 징계 받는다?…“사실아냐” 학교측 해명",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11640973"
-        },
-        {
-          "title": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
+          "title": "6·25 전몰군경 잠든 여수 순국장병 공동묘지, 국가가 관리한다",
           "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645681800&mediaCodeNo=257"
+        },
+        {
+          "title": "여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261224000304"
+        }
+      ]
+    },
+    {
+      "title": "권고",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "\"1억8500만원 받고 나가실래요?\"…돈 잘 버는 이마트의 속내 [분석+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612240194g"
+        },
+        {
+          "title": "“회사 나가면 40개월치 월급 준다”…매출 최대 찍은 이마트에서 무슨 일이",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20130888"
+        },
+        {
+          "title": "이마트, 사원·대리급 대상 권고사직…노조 \"사원에는 인색\" 반발",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222148100030"
+        }
+      ]
+    },
+    {
+      "title": "스파이더맨",
+      "approx_traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612232019025"
+        },
+        {
+          "title": "'어벤져스: 둠스데이' 쿠키 차별? 일반관도 본다..\"팬 의견 경청\" 논란 일단락 [공식입장]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/movie/2026/12/24/MQZWCYRQMZQTKOBUMVTGCMLEGM/"
+        },
+        {
+          "title": "성탄절까지 집어삼킨 닥터 둠…‘어벤져스’ 500만 넘본다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261224/135260507/1"
+        }
+      ]
+    },
+    {
+      "title": "sbs",
+      "approx_traffic": "500+",
+      "published": "Wed, 23 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "So Ji-sub, Who Scored 23.1% With Agent Kim Reactivated, Targets SBS Drama Awards Grand Prize After APAN [Breakthrough]",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/hot-issues/12242368"
+        },
+        {
+          "title": "Nominees for SBS Drama Awards Unveiled... Lim Ji-yeon, So Ji-sub, and More",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903856"
+        },
+        {
+          "title": "Jang Na-ra's Late Surge Is Formidable: 16% 'Good Partner 2' in Grand Prize Race With So Ji-sub, Kim Ji-won",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/en/entertainment/1000023290"
         }
       ]
     }
