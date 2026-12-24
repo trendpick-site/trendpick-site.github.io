@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-23T21:17:37+00:00",
+  "fetched_at": "2026-12-24T01:53:35+00:00",
   "items": [
     {
-      "title": "김민석",
-      "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-          "source": "시사IN",
-          "url": "https://www.sisain.co.kr/news/articleView.html?idxno=59018"
-        },
-        {
-          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2"
-        },
-        {
-          "title": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223078651001"
-        }
-      ]
-    },
-    {
-      "title": "al-ahli vs al-nassr",
-      "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "Al-Nassr Beat Al-Ahli 3-1 to Win Saudi Super Cup Title",
-          "source": "Dawan Africa",
-          "url": "https://www.dawan.africa/news/al-nassr-beat-al-ahli-3-1-to-win-saudi-super-cup-title"
-        },
-        {
-          "title": "Clasico skirmishes reach Kuwait: Al-Nassr celebrate with black sunglasses and Simakan returns Demiral's slap",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/clasico-skirmishes-reach-kuwait-al-nassr-celebrate-with-black-sunglasses-and-simakan-returns-demiral-s-slap/blt4779df04a66393e2"
-        },
-        {
-          "title": "Saudi Arabian Super Cup: Ronaldo and Mané level on goals scored",
-          "source": "Foot-Africa.com",
-          "url": "https://foot-africa.com/en/news/saudi-arabian-super-cup-ronaldo-and-mane-level-on-goals-scored-1457867/"
-        }
-      ]
-    },
-    {
-      "title": "al nassr",
-      "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: Logo of fashion house Dior in Paris",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUWTk0Tg"
-        },
-        {
-          "title": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xRzE2NUk"
-        },
-        {
-          "title": "Licensable picture: The Cold Moon, which is December's full moon and this year's closest supermoon, rises near the Makkah Royal Clock Tower in the holy city of Mecca",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/the-cold-moon-which-is-decembers-full-moon-and-this-years-closest-supermoon-rises-near-the-makkah-royal-clock-tower-in-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlVEUEE1WVdDVg"
-        }
-      ]
-    },
-    {
-      "title": "국가보안법 폐지",
+      "title": "필라데피아 대 휴스턴",
       "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 08:10:00 -0800",
+      "published": "Wed, 23 Dec 2026 16:50:00 -0800",
       "news": [
         {
-          "title": "국가보안법 제정 78년, 경남에서 울려퍼빈 '아듀! 국가보안법'",
-          "source": "통일뉴스",
-          "url": "https://www.tongilnews.com/news/articleView.html?idxno=218640"
+          "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
         },
         {
-          "title": "[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권",
-          "source": "시사포커스",
-          "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369429"
+          "title": "LeBron James ruled out for Sixers' game against Houston Rockets | PHL17 Morning News",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/videos/lebron-james-ruled-sixers-game-005625747.html"
         },
         {
-          "title": "[국민청원] \"국가보안법 전면 폐지 반대\"",
-          "source": "전국매일신문",
-          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325315"
+          "title": "Polymarket Promo Code SIBONUS70: Deposit $10, Get $70 Trading Bonus for Nuggets vs. Lakers",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/prediction-markets/polymarket-promo-code-sibonus70-deposit-10-get-70-trading-bonus-for-nuggets-vs-lakers-01macs9ayefw-dp"
         }
       ]
     },
     {
-      "title": "알아흘리 사우디 대 알나스르",
-      "approx_traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 07:30:00 -0800",
-      "news": [
-        {
-          "title": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854694"
-        },
-        {
-          "title": "[오피셜] ‘드디어 우승!’ 호날두 ‘두 번 결승 패배’ 설욕···개인 통산 ‘992호 골’ 작렬→알 나스르, ...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612240557003"
-        },
-        {
-          "title": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612"
-        }
-      ]
-    },
-    {
-      "title": "고려대",
+      "title": "대동",
       "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "published": "Wed, 23 Dec 2026 16:50:00 -0800",
       "news": [
         {
-          "title": "고려대 학생총회 관람기",
-          "source": "OhmyNews",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296696"
-        },
-        {
-          "title": "기말고사 기간인데도…“부끄럽지 않고 싶었다”",
-          "source": "채널A",
-          "url": "https://ichannela.com/news/detail/000000565198.do"
-        },
-        {
-          "title": "고대생들은 왜 시험공부를 광장에서 했나요? (125)",
-          "source": "브런치",
-          "url": "https://brunch.co.kr/@8c6605cc7cfc42e/177"
-        }
-      ]
-    },
-    {
-      "title": "연세대",
-      "approx_traffic": "100+",
-      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261223516523"
-        },
-        {
-          "title": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
+          "title": "AI트랙터 안팔려 재고 쌓이는데 900억 공장·로봇 투자...뼈아픈 오판",
           "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05415286645681144&mediaCodeNo=257"
         },
         {
-          "title": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
-          "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026122209305955205"
+          "title": "은행권, 대동 관련 여신 6340억…연말 충당금 부담 커진다",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20130468"
+        },
+        {
+          "title": "대동 회생 신청에 진주 협력업체 '비상'…대금 360억 묶여",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223070500052"
         }
       ]
     },
     {
-      "title": "심형탁",
-      "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1"
-        },
-        {
-          "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791651"
-        },
-        {
-          "title": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/"
-        }
-      ]
-    },
-    {
-      "title": "김희애",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 06:40:00 -0800",
-      "news": [
-        {
-          "title": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GUYDAM3CMRTDIOLGGVQTQNDDMQ/"
-        },
-        {
-          "title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919818"
-        },
-        {
-          "title": "“AI 아니었어?” 김희애, 너무 예쁜 ‘20대 사진’ 드라마에 그대로 썼다",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612231723003"
-        }
-      ]
-    },
-    {
-      "title": "신유빈",
+      "title": "디즈니",
       "approx_traffic": "100+",
-      "published": "Wed, 23 Dec 2026 06:10:00 -0800",
+      "published": "Wed, 23 Dec 2026 16:30:00 -0800",
       "news": [
         {
-          "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+          "title": "‘재혼 황후’, 디즈니+ 역대 로컬 오리지널 시청 1위…글로벌 신작 주목도 3위",
+          "source": "싱글리스트",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=792145"
+        },
+        {
+          "title": "신민아·이세영은 그렇다 치고, 시녀장 이봉련이 전세계 주목받은 비결(‘재혼 황후’)",
+          "source": "엔터미디어",
+          "url": "https://www.entermedia.co.kr/news/articleView.html?idxno=32152"
+        }
+      ]
+    },
+    {
+      "title": "제논",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 28% 상승(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223079851008"
+        },
+        {
+          "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 170%대 상승",
+          "source": "에너지경제신문",
+          "url": "https://www.ekn.kr/web/view.php?key=20261224020487690"
+        },
+        {
+          "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01804006645681800"
+        }
+      ]
+    },
+    {
+      "title": "하나은행",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "하나금융, 포용금융 조직 강화…미래사업 등 ‘3총괄 체계’로 재편",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261223/135258685/1"
+        },
+        {
+          "title": "[인사] 하나증권",
           "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2664449"
+          "url": "https://www.etoday.co.kr/news/view/2664988"
         },
         {
-          "title": "전국남녀종합탁구선수권대회 제천서 23일 개막",
-          "source": "충청매일",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158"
+          "title": "하나증권, 각자대표 체제 조직개편…AI디지털그룹·정보보안실 신설",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261224000041"
+        }
+      ]
+    },
+    {
+      "title": "김민수",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
+      "news": [
+        {
+          "title": "'2경기 연속골' 레인저스 김민수 향한 사령탑의 극찬...\"노력에 대한 보상 받고 있다\"",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261224000175"
         },
         {
-          "title": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
-          "source": "천지일보",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3459140"
+          "title": "'혈 뚫린' 김민수·황희찬‥나란히 2경기 연속골",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002178_37004.html"
+        },
+        {
+          "title": "모레노호 측면 신구 경쟁 '후끈'",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261222044327529"
+        }
+      ]
+    },
+    {
+      "title": "인천국제공항",
+      "approx_traffic": "500+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "인천공항, 개항 이후 '무중단 운영'... 재난 대응 역량 국제인증 획득",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612240928528229"
+        },
+        {
+          "title": "'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003922414"
+        },
+        {
+          "title": "인천공항공사, 업무 연속성 국제표준 ISO 22301 인증 획득",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612249798h"
+        }
+      ]
+    },
+    {
+      "title": "루닛",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257"
+        },
+        {
+          "title": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/"
+        },
+        {
+          "title": "루닛 백승욱 의장·서범석 대표, 주식 일부매도 \"사전공시\"",
+          "source": "바이오스펙테이터",
+          "url": "https://www.biospectator.com/news/view/30813"
+        }
+      ]
+    },
+    {
+      "title": "배재대",
+      "approx_traffic": "100+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261223_0003920754"
+        },
+        {
+          "title": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
+          "source": "금강일보",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201388"
+        },
+        {
+          "title": "[포토뉴스] 배재대 성인학습자 3년 대학생활 사진전...배움과 성장의 순간 기록",
+          "source": "데일리한국",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438527"
+        }
+      ]
+    },
+    {
+      "title": "중앙대",
+      "approx_traffic": "200+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12241545"
+        },
+        {
+          "title": "“이 대통령, 안녕하신가” 외친 중앙대생 징계 받는다?…“사실아냐” 학교측 해명",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11640973"
+        },
+        {
+          "title": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257"
         }
       ]
     }
