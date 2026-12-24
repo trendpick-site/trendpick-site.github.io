@@ -1,220 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-24T08:46:01+00:00",
+  "fetched_at": "2026-12-24T16:25:54+00:00",
   "items": [
     {
-      "title": "005930",
-      "approx_traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
-      "news": [
-        {
-          "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/"
-        },
-        {
-          "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html"
-        },
-        {
-          "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090"
-        }
-      ]
-    },
-    {
-      "title": "방화",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
-      "news": [
-        {
-          "title": "\"담뱃불 실수\"라더니‥'서대문 빌라 화재' 20대 방화 혐의 구속 송치",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002939_36918.html"
-        },
-        {
-          "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/IPT20261223000012365?section=gallery/index"
-        },
-        {
-          "title": "[속보]“담배 피우다 실수로” 거짓말?…서대문구 빌라 화재 낸 20대 고의성 정황",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008139"
-        }
-      ]
-    },
-    {
-      "title": "이해욱",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
-      "news": [
-        {
-          "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612241444001"
-        },
-        {
-          "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261224071200003"
-        },
-        {
-          "title": "’갑질 논란’ 이해욱 DL 회장, 25일 만에 사과…이사회 조치 수용키로",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224153609CSQ"
-        }
-      ]
-    },
-    {
-      "title": "삼전닉스",
-      "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612240098i"
-        },
-        {
-          "title": "[단독] “5년도 부족”…삼성·SK, 메모리 LTA 7년으로",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20130367"
-        },
-        {
-          "title": "HBM 증산하는 韓美, D램·낸드 키우는 中…내년 지각변동 더 커지나",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/industry/general-industry/6395538"
-        }
-      ]
-    },
-    {
-      "title": "울진군",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "울진군 청소년방과후아카데미, 겨울캠프 운영… 88명에 특별한 추억 선사",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318516"
-        },
-        {
-          "title": "황이주 울진군수 \"청소년 건강한 성장 지원\"…겨울캠프 운영",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792341"
-        }
-      ]
-    },
-    {
-      "title": "전국노래자랑",
+      "title": "천천히 강렬하게 파트3",
       "approx_traffic": "100+",
-      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
       "news": [
         {
-          "title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261224/135260483/1"
+          "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+          "source": "미디어오늘",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307"
         },
         {
-          "title": "‘전국노래자랑’ 2026 연말결선, 이찬원·박서진·영탁 등 9팀 총출동",
-          "source": "천지일보",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3460194"
-        },
-        {
-          "title": "이찬원·영탁·박서진 출격...‘전국노래자랑’ 연말결선 130분 특별 편성",
-          "source": "싱글리스트",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792113"
-        }
-      ]
-    },
-    {
-      "title": "여수시",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "유족과 시민이 지켜온 여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612241525159007"
-        },
-        {
-          "title": "6·25 전몰군경 잠든 여수 순국장병 공동묘지, 국가가 관리한다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645681800&mediaCodeNo=257"
-        },
-        {
-          "title": "여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261224000304"
-        }
-      ]
-    },
-    {
-      "title": "권고",
-      "approx_traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "\"1억8500만원 받고 나가실래요?\"…돈 잘 버는 이마트의 속내 [분석+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612240194g"
-        },
-        {
-          "title": "“회사 나가면 40개월치 월급 준다”…매출 최대 찍은 이마트에서 무슨 일이",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20130888"
-        },
-        {
-          "title": "이마트, 사원·대리급 대상 권고사직…노조 \"사원에는 인색\" 반발",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222148100030"
-        }
-      ]
-    },
-    {
-      "title": "스파이더맨",
-      "approx_traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 22:50:00 -0800",
-      "news": [
-        {
-          "title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612232019025"
-        },
-        {
-          "title": "'어벤져스: 둠스데이' 쿠키 차별? 일반관도 본다..\"팬 의견 경청\" 논란 일단락 [공식입장]",
+          "title": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
           "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/movie/2026/12/24/MQZWCYRQMZQTKOBUMVTGCMLEGM/"
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/"
         },
         {
-          "title": "성탄절까지 집어삼킨 닥터 둠…‘어벤져스’ 500만 넘본다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261224/135260507/1"
+          "title": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668"
         }
       ]
     },
     {
-      "title": "sbs",
+      "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
       "approx_traffic": "500+",
-      "published": "Wed, 23 Dec 2026 22:50:00 -0800",
+      "published": "Thu, 24 Dec 2026 06:40:00 -0800",
       "news": [
         {
-          "title": "So Ji-sub, Who Scored 23.1% With Agent Kim Reactivated, Targets SBS Drama Awards Grand Prize After APAN [Breakthrough]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/hot-issues/12242368"
+          "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069"
         },
         {
-          "title": "Nominees for SBS Drama Awards Unveiled... Lim Ji-yeon, So Ji-sub, and More",
+          "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
           "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903856"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607"
         },
         {
-          "title": "Jang Na-ra's Late Surge Is Formidable: 16% 'Good Partner 2' in Grand Prize Race With So Ji-sub, Kim Ji-won",
+          "title": "성시경, 24일 감성 발라드로 컴백…발라드 황태자의 귀환",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252824/1"
+        }
+      ]
+    },
+    {
+      "title": "에어버스 a321neo",
+      "approx_traffic": "100+",
+      "published": "Thu, 24 Dec 2026 06:40:00 -0800",
+      "news": [
+        {
+          "title": "Magnifica Air: Luxury Airline Plans, Fleet and Launch Date",
+          "source": "MiGFlug",
+          "url": "https://migflug.com/afterburner/de/magnifica-air-luxury-airline-airbus-a220-a321neo-launch-2027-2028-private-class/"
+        },
+        {
+          "title": "United Airlines to debut luxe new 'Coastliner' plane just after the holidays",
+          "source": "The Points Guy",
+          "url": "https://thepointsguy.com/news/united-airlines-airbus-a321-coastliner-plane-debut-set"
+        },
+        {
+          "title": "United Unveils New Coastliner Plane With Lie Flat Seats Bigger Screens And Self Serve Bar",
+          "source": "News12 | New Jersey",
+          "url": "https://newjersey.news12.com/2026/12/18/united-unveils-new-coastliner-plane-with-lie-flat-seats-bigger-screens-and-self-serve-bar/42jT8wy2rAcBDchr5Jym7I"
+        }
+      ]
+    },
+    {
+      "title": "소방",
+      "approx_traffic": "100+",
+      "published": "Thu, 24 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/releasecopy/2405511.htm"
+        },
+        {
+          "title": "전남광주통합특별시 소방학교, 신임 소방관 155명 배출",
+          "source": "m.thepowernews.co.kr",
+          "url": "https://www.thepowernews.co.kr/view.php?ud=202612241705308683caa2b7671d_7"
+        },
+        {
+          "title": "전남광주 새내기 소방관 155명 \"시민 생명 지킨다\" 엄숙 선서",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/en/entertainment/1000023290"
+          "url": "https://www.news1.kr/local/gwangju-jeonnam/6398492"
+        }
+      ]
+    },
+    {
+      "title": "서장훈",
+      "approx_traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "news": [
+        {
+          "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1"
+        },
+        {
+          "title": "'이혼숙려캠프' 규칙 부부, 임신 중 외도에 만취 폭행까지",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792589"
+        },
+        {
+          "title": "아내 출산일에 외도한 남편 난동 \"너 때문에 그녀랑 연락 안 돼\" ('이혼숙려캠프')",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261223160629022"
+        }
+      ]
+    },
+    {
+      "title": "유럽 중앙은행",
+      "approx_traffic": "500+",
+      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "news": [
+        {
+          "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594"
+        },
+        {
+          "title": "해킹에 금융망 마비될라…캐나다 ATM서 소액권 인출 늘어",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02109046645681800"
+        },
+        {
+          "title": "세계 곳곳 사이버 공격에 은행·마트 마비… \"집에 비상용 현금 보관하라\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/23/NJN64DUKLFGURONGSEOKQOEPLI/"
+        }
+      ]
+    },
+    {
+      "title": "중소벤처기업진흥공단",
+      "approx_traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "이상민",
+      "approx_traffic": "10000+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612241944001"
+        },
+        {
+          "title": "이상민, 채권자들 직접 만났다⋯이혜영 40억 대위변제 주장에 \"그런 사실 없다\"",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665300"
+        },
+        {
+          "title": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261224031307577"
+        }
+      ]
+    },
+    {
+      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "approx_traffic": "500+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/ball-by-ball-commentary"
+        },
+        {
+          "title": "Record-breaker Ishan Kishan powers Team India with a commanding 82 off 54",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/videos/s-record-breaker-ishan-kishan-powers-team-india-with-a-commanding-82-off-54-9v8yje"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE Score, 2nd T20I: India Shock SL With 3 Wickets In 1 Over; Ishan Kishan Breaks Pakistan Star's World Record",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-vs-sri-lanka-live-score-2nd-t20i-ind-vs-sl-live-updates-cricket-match-results-vaibhav-sooryavanshi-abhishek-sharma-shreyas-iyer-12508767"
+        }
+      ]
+    },
+    {
+      "title": "나홀로집에2",
+      "approx_traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/"
+        },
+        {
+          "title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+          "source": "제주교통복지신문",
+          "url": "https://www.jejutwn.com/news/article.html?no=465882"
+        },
+        {
+          "title": "‘나 홀로 집에’ 케빈 털모자, 경매가1억3000만 원 낙찰",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261223/135254316/1"
         }
       ]
     }
