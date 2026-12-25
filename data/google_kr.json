@@ -1,225 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-25T08:56:35+00:00",
+  "fetched_at": "2026-12-25T16:30:38+00:00",
   "items": [
     {
-      "title": "달",
+      "title": "삼성전기",
       "approx_traffic": "100+",
-      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
       "news": [
         {
-          "title": "오늘 놓치면 474년간 못 본다…크리스마스 이브에 뜬 ‘수퍼문’",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261224020846611"
+          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612251927i"
         },
         {
-          "title": "한 해를 닫는 빛…전 세계 밤하늘에 뜬 올해 마지막 슈퍼문",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/IPT20261224000003365"
+          "title": "[마감분석] 삼성전기 1.18% 상승한 94만원에 거래 마감",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1193146"
         },
         {
-          "title": "크리스마스이브 밝힐 수퍼문… 9년 만에 가장 큰 보름달",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/24/3U7NBCBXDZEWVFLYWMHP36OSBA/"
-        }
-      ]
-    },
-    {
-      "title": "닛케이 평균주가",
-      "approx_traffic": "100+",
-      "published": "Thu, 24 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855159"
-        },
-        {
-          "title": "日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓",
+          "title": "\"삼전 2배·하닉 4배 오를 때 삼성전기는 8~9배\"…대형주 1픽 꼽힌 이유는",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261225_0003924049"
-        },
-        {
-          "title": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/gmc/article/25490837"
+          "url": "https://www.newsis.com/view/NISX20261216_0003911398"
         }
       ]
     },
     {
-      "title": "관세청",
+      "title": "이선민",
       "approx_traffic": "100+",
-      "published": "Thu, 24 Dec 2026 23:20:00 -0800",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
       "news": [
         {
-          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225038000002"
+          "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/"
         },
         {
-          "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1223679"
+          "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/"
         },
         {
-          "title": "관세청, 해킹 발견 이틀 뒤 대책회의·사흘 뒤 공개…피해자 개별 통지는 아직도 ‘예정’",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358672"
+          "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855076"
         }
       ]
     },
     {
-      "title": "세종역",
-      "approx_traffic": "500+",
-      "published": "Thu, 24 Dec 2026 22:40:00 -0800",
+      "title": "대한민국",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "임혜인",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
+          "title": "임혁필 딸 임혜인, 서울예대 수시 합격..\"재수하며 맘 고생 많았는데\"",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/"
         },
         {
-          "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
-          "source": "뉴데일리 충청세종",
-          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html"
+          "title": "임혁필 둘째도 연예계 가나…임혜인 서울예대 연기전공 합격",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261225_0003924036"
         },
         {
-          "title": "안동지역 경제·시민사회단체, `세종~안동 고속철도 국가계획 반영 강력 촉구`",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026122409580064578"
+          "title": "'내새연3' 출연 임혁필 딸, 서울예대 합격 '눈물'…\"재수 마음고생 많았는데\" [★해시태그]",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2232226"
         }
       ]
     },
     {
-      "title": "노화",
-      "approx_traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 22:40:00 -0800",
+      "title": "천천히 강렬 하게",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
       "news": [
         {
-          "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
-          "source": "보그 코리아 (Vogue Korea)",
-          "url": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/"
+          "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
+          "source": "미디어오늘",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339"
         },
         {
-          "title": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분 [똑똑한 웰니스]",
+          "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641202"
+        },
+        {
+          "title": "공유, 송혜교 진짜 여친처럼 챙기네..추울까봐 난로도 샀다 '스윗' [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GE4TGY3DMIZWMYRUGNSTKMTEGA/"
+        }
+      ]
+    },
+    {
+      "title": "배준호",
+      "approx_traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "news": [
+        {
+          "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1"
+        },
+        {
+          "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923399"
+        },
+        {
+          "title": "\"계약 1년 반 남았는데 빨리 붙잡아라\" 英 BBC, 엄지성 재계약 촉구… '126G 경쟁자' 밀어낸 24세의 반란",
           "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612221434478320"
-        },
-        {
-          "title": "성분으론 부족해…2027년 뷰티 시장 ‘효능 경쟁’ 본격화",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612230031"
+          "url": "https://www.fnnews.com/news/202612240558555611"
         }
       ]
     },
     {
-      "title": "석유",
+      "title": "시가총액",
+      "approx_traffic": "500+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612102543i"
+        },
+        {
+          "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/26/GFSGMYRVGA4WCYZVGNTDSODBHE/"
+        },
+        {
+          "title": "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
+          "source": "스트레이트뉴스",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318269"
+        }
+      ]
+    },
+    {
+      "title": "너의 그라운드",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855097"
+        },
+        {
+          "title": "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/HAYWCMRUGMZWCYRRGU2WIMZRGE/"
+        },
+        {
+          "title": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261224000188"
+        }
+      ]
+    },
+    {
+      "title": "성시경",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "성시경 - 사랑에 빠지고 싶다 | KBS 261225 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC1&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480"
+        },
+        {
+          "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/"
+        },
+        {
+          "title": "성시경, 시상식 뺨쳤던 '하정우 결혼식' 축가 비화..\"유명인 너무 많아 긴장\" (고막남친)",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261225061335451"
+        }
+      ]
+    },
+    {
+      "title": "미디어오늘",
       "approx_traffic": "100+",
-      "published": "Thu, 24 Dec 2026 22:40:00 -0800",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
       "news": [
         {
-          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261224116100003"
-        },
-        {
-          "title": "기름값 다시 ‘동결’…최고가격제 해제시 물가 괜찮나?",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748031"
-        },
-        {
-          "title": "14차 석유 최고가격 동결…정유사 3분기 손실보전 1조78억",
-          "source": "전기신문",
-          "url": "https://www.electimes.com/news/articleView.html?idxno=376638"
-        }
-      ]
-    },
-    {
-      "title": "조희대 대법원장 탄핵소추",
-      "approx_traffic": "2000+",
-      "published": "Thu, 24 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "운동권 여당 의원들 “86세대 낡은정치, 떠날 때 됐다”",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25490762"
-        },
-        {
-          "title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612251614001"
-        },
-        {
-          "title": "'올공' 푸드트럭, '윤 어게인'도 왔지만‥\"선 긋겠다\"",
+          "title": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003051_37004.html"
-        }
-      ]
-    },
-    {
-      "title": "외야수",
-      "approx_traffic": "10000+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
-      "news": [
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html"
+        },
         {
-          "title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
+          "title": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1"
+        },
+        {
+          "title": "[무등의 아침] 신장식 “이언주, 조희대 탄핵 소추 철회 주장…철새는 바람의 방향을 살핀다”",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747490"
-        },
-        {
-          "title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/25/ME2GKZTEGI4TAMZWMUZTIOJVG4/"
-        },
-        {
-          "title": "'국대 유격수' NC 김주원, 10년 310억 '역대 최고액' 계약",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907716"
-        }
-      ]
-    },
-    {
-      "title": "당구",
-      "approx_traffic": "2000+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
-          "source": "mkbn.mk.co.kr",
-          "url": "https://mkbn.mk.co.kr/news/sports/12242065"
-        },
-        {
-          "title": "“당구치는 스타일 바꾸며 시행착오도” ‘제천 청풍호배’로 돌아온 당구천재 김행직",
-          "source": "mkbn.mk.co.kr",
-          "url": "https://mkbn.mk.co.kr/news/sports/12241367"
-        },
-        {
-          "title": "제2회 청풍호배 3쿠션 16일 개막…조명우 부자 복식·박세정 2연패 도전",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301301"
-        }
-      ]
-    },
-    {
-      "title": "xrp 레저",
-      "approx_traffic": "2000+",
-      "published": "Thu, 24 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-          "source": "코인리더스",
-          "url": "https://www.coinreaders.com/280983"
-        },
-        {
-          "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
-          "source": "블루밍비트",
-          "url": "https://bloomingbit.io/feed/news/127224"
-        },
-        {
-          "title": "“양자컴퓨터 해킹 막아라”… 리플·XRP 레저 재단, 양자내성암호 도입 2027년으로 1년 앞당겨",
-          "source": "블록체인투데이",
-          "url": "https://blockchaintoday.co.kr/news/articleView.html?idxno=67451"
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748480"
         }
       ]
     }
