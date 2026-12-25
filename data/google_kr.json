@@ -1,27 +1,93 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-25T16:30:38+00:00",
+  "fetched_at": "2026-12-25T21:35:21+00:00",
   "items": [
     {
+      "title": "재난지원금",
+      "approx_traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "일조량 부족…시설 재배 작물도 직격탄",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747698"
+        },
+        {
+          "title": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224108251030"
+        },
+        {
+          "title": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
+          "source": "부산일보",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122510340179762"
+        }
+      ]
+    },
+    {
+      "title": "nba",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
+        },
+        {
+          "title": "The San Antonio Spurs held off New York's fourth-quarter surge",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame"
+        },
+        {
+          "title": "Wemby Joins Exclusive NBA Club with 40-Point Game in Spurs' Christmas Win vs. Knicks",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25548937-wemby-joins-exclusive-nba-club-40-point-game-spurs-christmas-win-vs-knicks"
+        }
+      ]
+    },
+    {
+      "title": "뉴욕 대 샌안토니오",
+      "approx_traffic": "500+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855222"
+        },
+        {
+          "title": "NBA 소셜미디어 영상 조회수 1위 ‘외계인’ 웸바냐마",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/"
+        },
+        {
+          "title": "‘웸반야마 25점·16리바운드’ 샌안토니오, 브루클린에 94-90 역전승",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665115"
+        }
+      ]
+    },
+    {
       "title": "삼성전기",
-      "approx_traffic": "100+",
+      "approx_traffic": "200+",
       "published": "Fri, 25 Dec 2026 07:20:00 -0800",
       "news": [
         {
-          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612251927i"
+          "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+          "source": "디일렉",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=67378"
         },
         {
-          "title": "[마감분석] 삼성전기 1.18% 상승한 94만원에 거래 마감",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1193146"
+          "title": "반도체 유리기판 기업 글라시온, ‘구멍 안 뚫는 유리기판’ 신기술 개발",
+          "source": "주간동아",
+          "url": "https://weekly.donga.com/economy/article/all/11/6512119/1"
         },
         {
-          "title": "\"삼전 2배·하닉 4배 오를 때 삼성전기는 8~9배\"…대형주 1픽 꼽힌 이유는",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261216_0003911398"
+          "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261222121054"
         }
       ]
     },
@@ -36,14 +102,9 @@
           "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/"
         },
         {
-          "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/"
-        },
-        {
-          "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855076"
+          "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261225074241729"
         }
       ]
     },
@@ -52,6 +113,28 @@
       "approx_traffic": "200+",
       "published": "Fri, 25 Dec 2026 06:50:00 -0800",
       "news": []
+    },
+    {
+      "title": "리사",
+      "approx_traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 06:40:00 -0800",
+      "news": [
+        {
+          "title": "무엇이든 해줄지니 - 비서진 : 이서진×김광규, 리사 굿즈 티셔츠 직접 구매해 입고 노리는 친밀도 상승",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485226017"
+        },
+        {
+          "title": "리사, 루이비통 2세와 결별 후..'결혼' 간절 \"父손잡고 버진로드 걷고 싶어” ('비서진')",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261224164850545"
+        },
+        {
+          "title": "김광규, ‘모발이식’도 못하는데 더 빠졌다..이서진 “머리털이 없어” (‘비서진’)[순간포착]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GA4DEY3DME3TINJWMU3GMMTCME/"
+        }
+      ]
     },
     {
       "title": "임혜인",
@@ -76,30 +159,8 @@
       ]
     },
     {
-      "title": "천천히 강렬 하게",
-      "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
-          "source": "미디어오늘",
-          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339"
-        },
-        {
-          "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641202"
-        },
-        {
-          "title": "공유, 송혜교 진짜 여친처럼 챙기네..추울까봐 난로도 샀다 '스윗' [핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GE4TGY3DMIZWMYRUGNSTKMTEGA/"
-        }
-      ]
-    },
-    {
       "title": "배준호",
-      "approx_traffic": "100+",
+      "approx_traffic": "200+",
       "published": "Fri, 25 Dec 2026 05:30:00 -0800",
       "news": [
         {
@@ -120,90 +181,24 @@
       ]
     },
     {
-      "title": "시가총액",
-      "approx_traffic": "500+",
-      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612102543i"
-        },
-        {
-          "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/26/GFSGMYRVGA4WCYZVGNTDSODBHE/"
-        },
-        {
-          "title": "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318269"
-        }
-      ]
-    },
-    {
-      "title": "너의 그라운드",
-      "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855097"
-        },
-        {
-          "title": "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/HAYWCMRUGMZWCYRRGU2WIMZRGE/"
-        },
-        {
-          "title": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261224000188"
-        }
-      ]
-    },
-    {
-      "title": "성시경",
-      "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "성시경 - 사랑에 빠지고 싶다 | KBS 261225 방송",
-          "source": "대한민국 대표 공영미디어 KBS",
-          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC1&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480"
-        },
-        {
-          "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/"
-        },
-        {
-          "title": "성시경, 시상식 뺨쳤던 '하정우 결혼식' 축가 비화..\"유명인 너무 많아 긴장\" (고막남친)",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261225061335451"
-        }
-      ]
-    },
-    {
-      "title": "미디어오늘",
+      "title": "천천히 강렬 하게",
       "approx_traffic": "100+",
-      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
       "news": [
         {
-          "title": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html"
+          "title": "김국희, '천천히 강렬하게'서 제인킴→'크로스 2' 비서실장…성탄절 나란히 공개",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855226"
         },
         {
-          "title": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1"
+          "title": "크리스마스에만 신작 두 편... 넷플릭스 틀면 나온다는 대세 배우 김국희",
+          "source": "Daum",
+          "url": "https://v.daum.net/v/6PFUMlvmhz"
         },
         {
-          "title": "[무등의 아침] 신장식 “이언주, 조희대 탄핵 소추 철회 주장…철새는 바람의 방향을 살핀다”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748480"
+          "title": "김국희, '천천히 강렬하게' 제인킴..조용히 강렬하다",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/MU3TKY3CG5SWMZJRGEZWENJQMQ/"
         }
       ]
     }
