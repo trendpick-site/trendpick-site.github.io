@@ -1,209 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-26T15:15:36+00:00",
+  "fetched_at": "2026-12-26T19:41:48+00:00",
   "items": [
     {
-      "title": "울브스 대 스완지 시티",
-      "approx_traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 06:10:00 -0800",
+      "title": "hull vs liverpool",
+      "approx_traffic": "100+",
+      "published": "Sat, 26 Dec 2026 10:20:00 -0800",
       "news": [
         {
-          "title": "Wolverhampton Wanderers v Swansea City: Championship stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t"
-        },
-        {
-          "title": "Preview: Wolverhampton Wanderers vs Swansea City - prediction, team news, lineups",
+          "title": "Preview: Hull City vs Liverpool - prediction, team news, lineups",
           "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html"
+          "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html"
         },
         {
-          "title": "LIVESTREAMs!FREE*Swansea vs Wolves Live Streams On EFL Championship TV",
+          "title": "+$$% 2026 EPL Streams: Premier League Soccer Live Stream From Anywhere",
           "source": "Steady",
-          "url": "https://steady.page/en/wolves-vs-swansea/posts/754e5126-8dbc-4ca4-b871-7b60646328c3"
+          "url": "https://steady.page/en/topevant/posts/6af71bba-18a9-4440-9995-92a1febc384f"
+        },
+        {
+          "title": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t"
         }
       ]
     },
     {
-      "title": "박주민",
+      "title": "에버튼 대 선덜랜드 순위",
       "approx_traffic": "500+",
-      "published": "Sat, 26 Dec 2026 06:10:00 -0800",
+      "published": "Sat, 26 Dec 2026 09:10:00 -0800",
       "news": [
         {
-          "title": "국회, 조희대 업추비 등 의혹 정조준‥24개 항목 사실조회 신청",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html"
+          "title": "데이비드 모예스, 에버턴 최다 경기 감독에게 아직 없는 트로피",
+          "source": "Martin Cid Magazine",
+          "url": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/"
         },
         {
-          "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
+          "title": "선덜랜드, 에버턴 원정서 2-0 승리…17라운드 무패 이어가",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1199221"
+        },
+        {
+          "title": "에버턴, 프리미어리그 6경기 무승…감독 경질론 확산",
+          "source": "bnt뉴스",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612260012"
+        }
+      ]
+    },
+    {
+      "title": "엄지성",
+      "approx_traffic": "100+",
+      "published": "Sat, 26 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855368"
+        },
+        {
+          "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261226/135268347/2"
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1"
         },
         {
-          "title": "박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12334916"
-        }
-      ]
-    },
-    {
-      "title": "xrp",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "A proposal would burn 30.8 billion XRP held in Ripple escrow, but it has not yet gone to a formal vote.",
-          "source": "Pluang",
-          "url": "https://pluang.com/en/news-feed/usulan-pembakaran-30-8-miliar-xrp-milik-ripple"
-        },
-        {
-          "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-          "source": "CryptoSlate",
-          "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
-        },
-        {
-          "title": "Proposal targets 30.8B XRP escrow; voting has not begun",
-          "source": "The Cryptonomist",
-          "url": "https://en.cryptonomist.ch/2026/12/26/xrp-escrow-burn/"
-        }
-      ]
-    },
-    {
-      "title": "토트넘 대 본머스",
-      "approx_traffic": "10000+",
-      "published": "Sat, 26 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "6861억원 가까이 쓰고도 모자란다고?…토트넘 데제르비 감독 “경쟁하려면 돈 더 써야”",
+          "title": "‘韓 국대’ 엄지성 또 해냈다! 막을 수가 없다, 공격 포인트 추가···울버햄튼전 ‘선발+90분 활약’ 1도움→...",
           "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612261114003"
-        },
-        {
-          "title": "프리미어리그: 데 제르비 \"EPL 경쟁하려면 지출 필요하지만, 명확한 구상이 더 중요\"",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/article/100105601"
-        },
-        {
-          "title": "프리미어 리그 토트넘 대 본머스 축구 예측",
-          "source": "Laodong.vn",
-          "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-tottenham-vs-bournemouth-tai-premier-league-1822922.ldo"
+          "url": "https://sports.khan.co.kr/article/202612270328003"
         }
       ]
     },
     {
-      "title": "죽음",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 05:50:00 -0800",
+      "title": "헐 시티 대 리버풀",
+      "approx_traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
       "news": [
         {
-          "title": "그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641686"
+          "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614"
         },
         {
-          "title": "'그것이 알고 싶다'(그알) 부산 모텔 사망 사건의 충격적인 진실",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793352"
+          "title": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
+          "source": "베스트일레븐",
+          "url": "https://www.besteleven.com/news/articleView.html?idxno=315160"
         },
         {
-          "title": "나체 폭군이 동거녀 폰 체크..영도 '학대치사 사건' 전말 경악 ('그알')",
+          "title": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
+          "source": "풋볼리스트",
+          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218226"
+        }
+      ]
+    },
+    {
+      "title": "레스터 시티 대 afc 윔블던",
+      "approx_traffic": "100+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Leicester City 4-1 AFC Wimbledon: Foxes fight back to thump Dons",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t"
+        },
+        {
+          "title": "Preview: Leicester City vs AFC Wimbledon - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html"
+        },
+        {
+          "title": "Russell Martin feels communication is improving in Leicester’s squad",
+          "source": "Chester Standard",
+          "url": "https://www.chesterstandard.co.uk/sport/national/26848172.russell-martin-feels-communication-improving-leicesters-squad/"
+        }
+      ]
+    },
+    {
+      "title": "기사",
+      "approx_traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:00:00 -0800",
+      "news": [
+        {
+          "title": "서해안고속도로 고창 대산휴게소 인근서 눈길 차량 추돌 사고",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748841"
+        },
+        {
+          "title": "서해안고속도로에서 승합차 방호벽 들이받고 넘어져",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612211720394838"
+        },
+        {
+          "title": "고창 서해안고속도로서 트럭 2대 추돌…2명 부상",
+          "source": "전북중앙",
+          "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1060987"
+        }
+      ]
+    },
+    {
+      "title": "웨스트 햄 대 노리치 시티",
+      "approx_traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:50:00 -0800",
+      "news": [
+        {
+          "title": "웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 무료 생중계 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/live/4563776"
+        },
+        {
+          "title": "Scott Parker \"Jarrod Bowen, 이번 주말 잔디 훈련 가능성\"…Norwich전 결장",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/news/522526"
+        }
+      ]
+    },
+    {
+      "title": "군함",
+      "approx_traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003338_36925.html"
+        },
+        {
+          "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
+          "source": "VOA 한국어 홈페이지",
+          "url": "https://www.voakorea.com/a/8240345.html"
+        },
+        {
+          "title": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226047500009"
+        }
+      ]
+    },
+    {
+      "title": "임종훈",
+      "approx_traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1"
+        },
+        {
+          "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MNTDINJVGBRDOZDBGNSWCM3GMM/"
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/"
+        },
+        {
+          "title": "'세계 1위' 임종훈-신유빈, 탁구 종합선수권 4강 안착…대회 2연패 순항",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261226000141"
         }
       ]
     },
     {
-      "title": "pss vs persija jakarta",
-      "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 05:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "승무원",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0800",
+      "title": "셀틱 대 머더웰",
+      "approx_traffic": "500+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
       "news": [
         {
-          "title": "[길따라] \"마일리지 표가 이렇게 많아?\"…아시아나의 마지막 성탄 선물",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225056000805"
+          "title": "셀틱, 머더웰과 1-1 무승부…막판 동점골 허용",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1199223"
         },
         {
-          "title": "[박태일의 여행] 승무원 이윤혜",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/columnists/12242967"
-        },
-        {
-          "title": "역사 속으로 사라진 색동 날개, 대격변 맞은 한국 항공 산업",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/byteplus/byte/contents/261223220538078jx"
-        }
-      ]
-    },
-    {
-      "title": "แอสตันวิลลา พบ ลีดส์",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0800",
-      "news": [
-        {
-          "title": "สุดยอดที่สุดในพรีเมียร์ลีก! แอสตัน วิลลา ยืดสถิติไร้พ่าย 13 นัด ชนะ 7 เสมอ 6",
+          "title": "하트 오브 미들로디언 대 하이버니언 중계 – 스코티시 프리미어십 실시간 무료 생중계 | All Football",
           "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100106354"
+          "url": "https://m.dongqiudi.com/ko/live/4557671"
         },
         {
-          "title": "\"สิงห์ผงาด\" เปิดถ้ำอัด \"ยูงทอง\" ศึกบ็อกซิงเดย์",
-          "source": "เดลินิวส์",
-          "url": "https://www.dailynews.co.th/news/6467772/"
-        },
-        {
-          "title": "ดูบอลสด ถ่ายทอดสด แอสตัน วิลล่า พบ ลีดส์ พรีเมียร์ลีก วันนี้ 26 ธ.ค.69",
-          "source": "posttoday",
-          "url": "https://www.posttoday.com/lifestyle/753886"
-        }
-      ]
-    },
-    {
-      "title": "明天的天氣",
-      "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 04:30:00 -0800",
-      "news": [
-        {
-          "title": "明天的天氣／週日清晨低溫恐探8度！西半部轉乾冷 跨年夜又有冷空氣",
-          "source": "newsdaily.tw",
-          "url": "https://newsdaily.tw/news/kt34jj4x36n"
-        },
-        {
-          "title": "寒流冰封東亞！衛星雲圖驚見千公里冷平流雲系 台灣明轉乾冷",
-          "source": "Newtalk新聞",
-          "url": "https://newtalk.tw/news/view/2026-12-26/1078909"
-        },
-        {
-          "title": "今晚到明晨最冷！低溫下探6度 下週一陽光露臉回暖",
-          "source": "自由時報",
-          "url": "https://video.ltn.com.tw/article/Zy4CvYIZS_8/PLI7xntdRxhw25xi0xfr9JyGul5rEME7cJ"
-        }
-      ]
-    },
-    {
-      "title": "로또1256",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "[속보]로또 1256회 당첨번호 ‘9·10·15·21·23·40’…보너스 ‘28’",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01476006645682456&mediaCodeNo=257"
-        },
-        {
-          "title": "1256회 로또 1등 15명…당첨금 각 20억1천만원(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226050100002"
-        },
-        {
-          "title": "올해 마지막 로또...15명에게 20억씩 받게 한 명당은",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261226580105"
+          "title": "폴커크 대 던디 유나이티드 킥오프 시간·방송·성적·맞대결·부상 | 스코티시 프리미어십",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/qa/match/54482705"
         }
       ]
     }
