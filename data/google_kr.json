@@ -1,193 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-26T01:44:44+00:00",
+  "fetched_at": "2026-12-26T08:35:26+00:00",
   "items": [
     {
-      "title": "세종특별자치시",
-      "approx_traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "4개 특별자치시도, 재정·자치권 공동 대응",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8746016"
-        },
-        {
-          "title": "한은도 세종 가는데 국회는 여의도에…행정수도법 연내 처리 무산",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612231640436236"
-        },
-        {
-          "title": "연내 제정 무산된 행정수도특별법...대통령 “임기 내 이전 목표\"",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0115_202612240228029220"
-        }
-      ]
-    },
-    {
-      "title": "대전 날씨",
-      "approx_traffic": "100+",
-      "published": "Fri, 25 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "서울 체감 영하 21도 최강 한파‥서해안 폭설",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html"
-        },
-        {
-          "title": "영하 16도 강추위, 내일까지 전국 덮친다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/WH5YQ5UNRBGKHPL67JNC6V73QE/"
-        },
-        {
-          "title": "충남·세종·충남 한파주의보…서해안 2∼7㎝ 눈",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226006600063"
-        }
-      ]
-    },
-    {
-      "title": "용인서울고속도로",
+      "title": "고우림",
       "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 16:30:00 -0800",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257"
-        },
-        {
-          "title": "용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기 착공 필요성 커져",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340156"
-        },
-        {
-          "title": "수원 도심 8.3㎞ 터널로 잇는다…오산~용인 고속도로 민자심의 통과",
-          "source": "뉴스타운",
-          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726759"
-        }
-      ]
-    },
-    {
-      "title": "정철원",
-      "approx_traffic": "2000+",
-      "published": "Fri, 25 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/"
-        },
-        {
-          "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1"
-        },
-        {
-          "title": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745197"
-        }
-      ]
-    },
-    {
-      "title": "김포시",
-      "approx_traffic": "500+",
-      "published": "Fri, 25 Dec 2026 16:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "음악회",
-      "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20130555"
-        },
-        {
-          "title": "왈츠부터 국악까지…골라 즐기는 신년음악회",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612249873i"
-        },
-        {
-          "title": "“포옹하라, 만인이여”…세밑에 울려 퍼지는 ‘환희의 송가’",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8746641"
-        }
-      ]
-    },
-    {
-      "title": "야구",
-      "approx_traffic": "5000+",
-      "published": "Fri, 25 Dec 2026 15:50:00 -0800",
-      "news": [
-        {
-          "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/"
-        },
-        {
-          "title": "'김혜성 경쟁자 왔다' 다저스, 토로 마이너 계약…빅리그 오르면 120만달러",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854810"
-        },
-        {
-          "title": "‘전체 2순위 출신’ 외야수 커스타드, 다저스와 마이너 계약",
+          "title": "고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로 해야 할 듯”(불후)",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/sports/12242129"
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243113"
+        },
+        {
+          "title": "“♥김연아에겐 비밀” 고우림, ‘우림찡’ 전격 변신 (불후)",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529424"
+        },
+        {
+          "title": "'김연아 남편' 고우림, 걸그룹 댄스 커버에 \"아내에게 비밀\" (불후)",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/26/MFSDGODFGVSDIYJSG4ZDOYZVMY/"
         }
       ]
     },
     {
-      "title": "대전광역시",
+      "title": "jyp 엔터테인먼트",
       "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "대한민국 축구 국가대표팀",
-      "approx_traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:50:00 -0800",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428"
-        },
-        {
-          "title": "\"아틀레티코서 450경기 뛰고 은퇴하고 싶다\" 이강인 동료 깜짝 고백…계약 만료 6개월 앞둔 베테랑 미친 충성심",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102636"
-        },
-        {
-          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-          "source": "금강일보",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
-        }
-      ]
-    },
-    {
-      "title": "인공지능",
-      "approx_traffic": "5000+",
-      "published": "Fri, 25 Dec 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+          "title": "트와이스 미사모, 내년 日 라이브 투어…4개 도시 8회",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1"
+          "url": "https://www.donga.com/news/Culture/article/all/20261226/135268801/1"
         },
         {
-          "title": "코딩 대신 합동결혼식…오픈AI 에이전트의 '딴짓'",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612260941062314"
+          "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225026100005"
         },
         {
-          "title": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
+          "title": "후쿠오카→도쿄돔…트와이스 미사모, 2027년 日 4개 도시 투어",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261225000056"
+        }
+      ]
+    },
+    {
+      "title": "김성원",
+      "approx_traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "항공안전기술원 이전 후폭풍…드론산업 기반 흔들리는 인천",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340190"
+        },
+        {
+          "title": "‘한은 세종, 금감원 서울’…국힘 “자해적 정책” 민주 “방치가 자해적”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261226/135269049/1"
+        },
+        {
+          "title": "2차 공공기관 이전 여야 대립‥\"전면 재검토\"·\"방치는 자해\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003283_36911.html"
+        }
+      ]
+    },
+    {
+      "title": "수원 kt 대 부산 kcc",
+      "approx_traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612261624003"
+        },
+        {
+          "title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
+          "source": "스포츠월드",
+          "url": "https://www.sportsworldi.com/newsView/20261226503640"
+        },
+        {
+          "title": "연패 탈출 시급한 KT, 문경은 감독이 강조한 건 ‘트랜지션 수비+공격 패턴 다변화’ [SS수원in]",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1658831"
+        }
+      ]
+    },
+    {
+      "title": "성리",
+      "approx_traffic": "500+",
+      "published": "Fri, 25 Dec 2026 23:00:00 -0800",
+      "news": [
+        {
+          "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434"
+        },
+        {
+          "title": "김용빈, 과반 득표로 트로트 왕좌 수성…팬투표 2연패 달성",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854870"
+        },
+        {
+          "title": "김용빈 68.7% 대 성리 29.5%…스타덤 표심은 김용빈",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1189907"
+        }
+      ]
+    },
+    {
+      "title": "미확인비행체",
+      "approx_traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612251603001"
+          "url": "https://www.khan.co.kr/article/202612261007001"
+        },
+        {
+          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+          "source": "news.sbs.co.kr",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507&plink=ORI&cooper=RSS"
+        },
+        {
+          "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226002300071"
+        }
+      ]
+    },
+    {
+      "title": "필리버스터",
+      "approx_traffic": "500+",
+      "published": "Fri, 25 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261409001"
+        },
+        {
+          "title": "정점식, 이 대통령 '필버 철회' 요청 일축‥\"염치없는 작태\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003288_36911.html"
+        },
+        {
+          "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293751.html"
+        }
+      ]
+    },
+    {
+      "title": "스테픈 커리",
+      "approx_traffic": "100+",
+      "published": "Fri, 25 Dec 2026 22:40:00 -0800",
+      "news": [
+        {
+          "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854904"
+        },
+        {
+          "title": "‘오른쪽 팔꿈치 통증’ 스테픈 커리, 덴버와의 크리스마스 경기 출전 불투명",
+          "source": "루키",
+          "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133204"
+        },
+        {
+          "title": "'부상 안고 뛰었다?' 평상시와 달랐던 커리, 걱정되는 몸 상태",
+          "source": "점프볼",
+          "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065561705451039&dt=m"
+        }
+      ]
+    },
+    {
+      "title": "소비",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612239164i"
+        },
+        {
+          "title": "배달거지 허위 환불 사기죄 처벌은… 305회 770여만원 편취 징역 1년",
+          "source": "https://www.diarypoint.com/",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=8680"
+        },
+        {
+          "title": "[이슈] 회 네 점 남기고 환불해달라…번지는 '거지 소비'",
+          "source": "인벤",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767907"
+        }
+      ]
+    },
+    {
+      "title": "박충권",
+      "approx_traffic": "200+",
+      "published": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261136001"
+        },
+        {
+          "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334826"
+        },
+        {
+          "title": "김어준 “이렇게까지 무지한가, 모욕감 든다”...‘조희대 탄핵 규탄’ 대학생 비판",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261225580108"
         }
       ]
     }
