@@ -1,210 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-27T09:25:56+00:00",
+  "fetched_at": "2026-12-27T16:37:06+00:00",
   "items": [
     {
-      "title": "종이팩",
+      "title": "알나스르 대 알와슬",
+      "approx_traffic": "500+",
+      "published": "Sun, 27 Dec 2026 07:20:00 -0800",
+      "news": [
+        {
+          "title": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6"
+        },
+        {
+          "title": "Why is Cristiano Ronaldo Not Playing for Al Nassr vs. Al Wasl?",
+          "source": "Athlon Sports",
+          "url": "https://athlonsports.com/soccer/why-is-cristiano-ronaldo-not-playing-for-al-nassr-vs-al-wasl"
+        },
+        {
+          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+          "source": "jadwallive.com",
+          "url": "https://jadwallive.com/en/news/22048"
+        }
+      ]
+    },
+    {
+      "title": "coventry city vs chelsea",
       "approx_traffic": "100+",
-      "published": "Sun, 27 Dec 2026 00:20:00 -0800",
+      "published": "Sun, 27 Dec 2026 06:50:00 -0800",
       "news": [
         {
-          "title": "“종이팩, 헹군 뒤 말리지 않고 펼쳐 버리세요”…새해 분리배출 의무화",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612271220001"
+          "title": "Gruev own goal helps Aston Villa beat Leeds 2-0 and extend unbeaten run",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/"
         },
         {
-          "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12243562"
+          "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo"
+        },
+        {
+          "title": "Licensable picture: Premier League - Coventry City v Chelsea",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/premier-league-coventry-city-v-chelsea/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxMjdHMFg"
         }
       ]
     },
     {
-      "title": "독재",
-      "approx_traffic": "5000+",
-      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612271717001"
-        },
-        {
-          "title": "李 “권한은 의사 반해 강제할 수 있는 힘”…野 “국민 무시하는 독재 선언”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131353"
-        },
-        {
-          "title": "李 \"권한은 강제할 수 있는 힘\" 파장...野 \"독재 선언이냐\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/27/KUJMN2R5ZFAZRBK3HYFTED6WOU/"
-        }
-      ]
-    },
-    {
-      "title": "서울 날씨",
-      "approx_traffic": "100+",
-      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "경기 시흥·광명에 대설주의보…부천 등 4곳 대설주의보 유지",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227048000527"
-        },
-        {
-          "title": "인천 전역 대설주의보…밤사이 많은 눈에 비상근무",
-          "source": "기호일보",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045342"
-        },
-        {
-          "title": "출근길 눈 ‘펑펑’ 빙판길 주의…수도권·강원 최대 7㎝ 눈",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612271701001"
-        }
-      ]
-    },
-    {
-      "title": "노무라 증권",
-      "approx_traffic": "200+",
-      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
-      "news": [
-        {
-          "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/stock/12243534"
-        }
-      ]
-    },
-    {
-      "title": "이대호",
-      "approx_traffic": "200+",
-      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
-      "news": [
-        {
-          "title": "런닝맨 : [선공개] 류현진, 괴력으로 지석진 ‘마지막 풍선’ 빼앗으며 복수 성공",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC485231680"
-        },
-        {
-          "title": "류현진 이어 이대호도 상식 박살 “고조선 언젠데요?” (런닝맨)",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261227/135270229/1"
-        },
-        {
-          "title": "류현진·이대호, ‘런닝맨’서 예능 맞대결…야구 전설들의 유쾌한 귀환",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855471"
-        }
-      ]
-    },
-    {
-      "title": "완주군",
-      "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 23:50:00 -0800",
-      "news": [
-        {
-          "title": "완주군 농촌 빈집 정비 성과 거둬",
-          "source": "전북중앙",
-          "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1061082"
-        },
-        {
-          "title": "빈집 철거해 주차장·주택으로",
-          "source": "완주신문",
-          "url": "https://www.wj1news.com/news/article.html?no=18348"
-        },
-        {
-          "title": "용인 처인구 마평동 빈집 터, 시민 무료 주차장으로",
-          "source": "광역행정신문",
-          "url": "https://www.wide-news.kr/14669"
-        }
-      ]
-    },
-    {
-      "title": "윤태화",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
-          "source": "전남일보|진일보",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974"
-        },
-        {
-          "title": "이찬원, '전국노래자랑' 연말결선서 축하 무대…박서진·강문경과 트리오",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793740"
-        },
-        {
-          "title": "‘전국노래자랑’ 연말결선 방송 시작…영탁·이찬원 등 9팀 출연",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=465981"
-        }
-      ]
-    },
-    {
-      "title": "엠마왓슨",
-      "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "\"연기 안 하고 뭐 했나보니…\" 엠마 왓슨 석사 학위 취득",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610"
-        },
-        {
-          "title": "엠마 왓슨 옥스퍼드 석사 취득",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311034"
-        },
-        {
-          "title": "'해리 포터' 배우가 세계 명문 대학에서 석사 학위를 받았습니다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/dien-vien-harry-potter-tot-nghiep-thac-si-tai-dai-hoc-hang-dau-the-gioi"
-        }
-      ]
-    },
-    {
-      "title": "창원 lg 대 고양 소노",
+      "title": "첼시",
       "approx_traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "published": "Sun, 27 Dec 2026 06:40:00 -0800",
       "news": [
         {
-          "title": "[AI프리뷰] 27일 KBL 창원 LG-소노전, '부상 이탈' 마레이 공백 메워야 하는 LG",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261226000085"
+          "title": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829"
         },
         {
-          "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
-          "source": "한국아이닷컴",
-          "url": "https://www.hankooki.com/news/articleView.html?idxno=351581"
+          "title": "첼시, 코번트리 시티에 3-1 승리…주앙 페드루 해트트릭",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1201317"
         },
         {
-          "title": "갈길 바쁜 프로농구, 외인 교체로 반등 노린다",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261223.22015007299"
+          "title": "Chelsea, 10위 추락 뒤 Coventry 원정…João Pedro 선발 복귀 가능성",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/news/530521"
         }
       ]
     },
     {
-      "title": "일기예보",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "title": "제니",
+      "approx_traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "12월 27일 날씨 예보: 기온이 섭씨 3도 아래로 떨어지는 지역은 어디일까요?",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c"
+          "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257"
         },
         {
-          "title": "12월 27일 일기예보: 베트남 북부는 맑은 날씨를 보이겠지만, 기온이 매우 낮겠고, 산간 지역은 특히 심한 추위가 예상됩니다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-bac-bo-ngay-nang-troi-ret-dam-vung-nui-ret-hai"
+          "title": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/"
         },
         {
-          "title": "12월 27일 날씨 예보: 하노이와 여러 지방 및 도시 지역은 맑은 낮과 매우 추운 밤을 맞이할 것입니다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-ha-noi-va-nhieu-tinh-thanh-ngay-nang-dem-ret-dam"
+          "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122743887"
+        }
+      ]
+    },
+    {
+      "title": "원더독스",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 06:00:00 -0800",
+      "news": [
+        {
+          "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855601"
+        },
+        {
+          "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257"
+        },
+        {
+          "title": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/"
+        }
+      ]
+    },
+    {
+      "title": "천위페이",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "청담동",
+      "approx_traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "news": [
+        {
+          "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10980818"
+        },
+        {
+          "title": "청담동 청담브르넨 경매 3회 유찰…최저가 33억",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1201286"
+        },
+        {
+          "title": "김생민 말 듣고 6억에 낙찰받은 김영철 청담동 아파트, 12년 만에 25억",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=61133"
+        }
+      ]
+    },
+    {
+      "title": "김지영",
+      "approx_traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "news": [
+        {
+          "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2232718"
+        },
+        {
+          "title": "김지영 KB스타즈 경기서 12점·6어시스트",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1201268"
+        },
+        {
+          "title": "얼굴엔 미소, 플레이는 탱크…WKBL 뒤흔드는 사쿠라",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641148"
+        }
+      ]
+    },
+    {
+      "title": "coventry vs chelsea",
+      "approx_traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "news": [
+        {
+          "title": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+        },
+        {
+          "title": "Coventry 1-3 Chelsea: Premier League – as it happened",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live"
+        },
+        {
+          "title": "Joao Pedro answers Chelsea's call to rediscover scoring touch",
+          "source": "BeSoccer Livescore",
+          "url": "https://www.besoccer.com/new/joao-pedro-answers-chelseas-call-to-rediscover-scoring-touch-1449780"
+        }
+      ]
+    },
+    {
+      "title": "india vs sri lanka",
+      "approx_traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "Live Blog - Sooryavanshi's 25-ball 66 sets up mammoth India total",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog"
+        },
+        {
+          "title": "See it to believe it: 33-run over, ft. Sooryavanshi Storm",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/videos/s-see-it-to-believe-it-33-run-over-ft-sooryavanshi-storm-fs29gj"
+        },
+        {
+          "title": "IND vs SL | Vaibhav Sooryavanshi Smashes His Fastest T20I Fifty in 17 Balls as India Plunder 102 in Six Overs",
+          "source": "Open Magazine",
+          "url": "https://openthemagazine.com/sports/ind-vs-sl-vaibhav-sooryavanshi-smashes-his-fastest-t20i-fifty-in-17-balls-as-india-plunder-102-in-six-overs"
         }
       ]
     }
