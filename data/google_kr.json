@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-27T16:37:06+00:00",
+  "fetched_at": "2026-12-27T20:59:31+00:00",
   "items": [
     {
-      "title": "알나스르 대 알와슬",
-      "approx_traffic": "500+",
-      "published": "Sun, 27 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
-          "source": "Bolavip US",
-          "url": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6"
-        },
-        {
-          "title": "Why is Cristiano Ronaldo Not Playing for Al Nassr vs. Al Wasl?",
-          "source": "Athlon Sports",
-          "url": "https://athlonsports.com/soccer/why-is-cristiano-ronaldo-not-playing-for-al-nassr-vs-al-wasl"
-        },
-        {
-          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-          "source": "jadwallive.com",
-          "url": "https://jadwallive.com/en/news/22048"
-        }
-      ]
-    },
-    {
-      "title": "coventry city vs chelsea",
-      "approx_traffic": "100+",
-      "published": "Sun, 27 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "Gruev own goal helps Aston Villa beat Leeds 2-0 and extend unbeaten run",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/"
-        },
-        {
-          "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo"
-        },
-        {
-          "title": "Licensable picture: Premier League - Coventry City v Chelsea",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/premier-league-coventry-city-v-chelsea/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxMjdHMFg"
-        }
-      ]
-    },
-    {
-      "title": "첼시",
-      "approx_traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 06:40:00 -0800",
-      "news": [
-        {
-          "title": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829"
-        },
-        {
-          "title": "첼시, 코번트리 시티에 3-1 승리…주앙 페드루 해트트릭",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1201317"
-        },
-        {
-          "title": "Chelsea, 10위 추락 뒤 Coventry 원정…João Pedro 선발 복귀 가능성",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/news/530521"
-        }
-      ]
-    },
-    {
-      "title": "제니",
-      "approx_traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257"
-        },
-        {
-          "title": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/"
-        },
-        {
-          "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122743887"
-        }
-      ]
-    },
-    {
-      "title": "원더독스",
+      "title": "재판",
       "approx_traffic": "200+",
-      "published": "Sun, 27 Dec 2026 06:00:00 -0800",
+      "published": "Sun, 27 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855601"
+          "title": "전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226048300004"
         },
         {
-          "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257"
+          "title": "내일부터 법원 2주간 동계 휴정기…'내란 혐의' 재판은 계속",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923691"
         },
         {
-          "title": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/"
+          "title": "법원 휴정에도 연말 나흘 연속 계엄 재판…내달 7일 尹·신원식 증인신문",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261227134605687"
         }
       ]
     },
     {
-      "title": "천위페이",
-      "approx_traffic": "200+",
-      "published": "Sun, 27 Dec 2026 05:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "청담동",
-      "approx_traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
-      "news": [
-        {
-          "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10980818"
-        },
-        {
-          "title": "청담동 청담브르넨 경매 3회 유찰…최저가 33억",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1201286"
-        },
-        {
-          "title": "김생민 말 듣고 6억에 낙찰받은 김영철 청담동 아파트, 12년 만에 25억",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=61133"
-        }
-      ]
-    },
-    {
-      "title": "김지영",
+      "title": "premier league",
       "approx_traffic": "100+",
-      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "published": "Sun, 27 Dec 2026 10:40:00 -0800",
       "news": [
         {
-          "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
-          "source": "엑스포츠뉴스",
-          "url": "https://www.xportsnews.com/article/2232718"
-        },
-        {
-          "title": "김지영 KB스타즈 경기서 12점·6어시스트",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1201268"
-        },
-        {
-          "title": "얼굴엔 미소, 플레이는 탱크…WKBL 뒤흔드는 사쿠라",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641148"
-        }
-      ]
-    },
-    {
-      "title": "coventry vs chelsea",
-      "approx_traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+          "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
           "source": "BBC",
           "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
         },
         {
-          "title": "Coventry 1-3 Chelsea: Premier League – as it happened",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live"
+          "title": "Team news: Dowman one of four changes for Palace trip",
+          "source": "Arsenal.com",
+          "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp"
         },
         {
-          "title": "Joao Pedro answers Chelsea's call to rediscover scoring touch",
-          "source": "BeSoccer Livescore",
-          "url": "https://www.besoccer.com/new/joao-pedro-answers-chelseas-call-to-rediscover-scoring-touch-1449780"
+          "title": "Arteta springs a surprise: 16-year-old wonderkid to start in derby against Crystal Palace",
+          "source": "fc-arsenal.com",
+          "url": "https://fc-arsenal.com/arteta-springs-a-surprise-16-year-old-wonderkid-to-start-in-derby-against-crystal-palace/"
         }
       ]
     },
     {
-      "title": "india vs sri lanka",
-      "approx_traffic": "2000+",
-      "published": "Sun, 27 Dec 2026 05:10:00 -0800",
+      "title": "프리미어리그",
+      "approx_traffic": "500+",
+      "published": "Sun, 27 Dec 2026 10:30:00 -0800",
       "news": [
         {
-          "title": "Live Blog - Sooryavanshi's 25-ball 66 sets up mammoth India total",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog"
+          "title": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227014900007"
         },
         {
-          "title": "See it to believe it: 33-run over, ft. Sooryavanshi Storm",
-          "source": "BCCI",
-          "url": "https://www.bcci.tv/videos/s-see-it-to-believe-it-33-run-over-ft-sooryavanshi-storm-fs29gj"
+          "title": "뉴캐슬 1-2 시티, 2분 하이라이트",
+          "source": "Manchester City FC",
+          "url": "https://kr.mancity.com/citytv/mens/newcastle-1-2-city-2-minute-highlights-63933938"
         },
         {
-          "title": "IND vs SL | Vaibhav Sooryavanshi Smashes His Fastest T20I Fifty in 17 Balls as India Plunder 102 in Six Overs",
-          "source": "Open Magazine",
-          "url": "https://openthemagazine.com/sports/ind-vs-sl-vaibhav-sooryavanshi-smashes-his-fastest-t20i-fifty-in-17-balls-as-india-plunder-102-in-six-overs"
+          "title": "'도나룸마가 또 사고 쳤다!' 상대에게 공 던져주고 철퍼덕→홀란 1골 1도움으로 수습...맨시티, 뉴캐슬 2-1 격파·2위 탈환",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261226170024921"
+        }
+      ]
+    },
+    {
+      "title": "크리스털 팰리스 대 아스널",
+      "approx_traffic": "5000+",
+      "published": "Sun, 27 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "크리스탈 팰리스 vs 아스널 예측: 홈팀은 큰 도전에 직면할 것입니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-crystal-palace-vs-arsenal-chu-nha-dung-truoc-thu-thach-lon"
+        },
+        {
+          "title": "프리미어리그: 미켈 아르테타와 토마스 프랑크, 11번째 맞대결 예고",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100106742"
+        },
+        {
+          "title": "프리미어 리그 크리스탈 팰리스 대 아스날 축구 예측",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-crystal-palace-vs-arsenal-tai-premier-league-1823486.ldo"
+        }
+      ]
+    },
+    {
+      "title": "코번트리 시티 fc 대 첼시",
+      "approx_traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "'주앙 페드루 해트트릭' 첼시, 코번트리 원정 3-1 승리…복귀전 선발서 시즌 8호골",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855610"
+        },
+        {
+          "title": "fbl - eng - pr - coventry - chelsea",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793860"
+        },
+        {
+          "title": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829"
+        }
+      ]
+    },
+    {
+      "title": "맨유",
+      "approx_traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "‘최악 성적’에 성탄 연휴도 포기한 맨유 감독 “연휴 내내 노팅엄전 승리만 생각”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131257"
+        },
+        {
+          "title": "'맨유 망하면 아디다스도 떠난다' 53년 만의 강등 공포에 1조 5300억 초대형 계약까지 풍전등화...충격적인 계약 조항 공개",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/27/MFTDEMRYGI3GIZDCGAZTGYRYGA/"
+        },
+        {
+          "title": "90년 만에 20위로 성탄 맞은 맨유…‘복싱데이 안방 불패’ 지킬까",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645682456&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "title": "무료중계",
+      "approx_traffic": "100+",
+      "published": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587"
+        },
+        {
+          "title": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496"
+        },
+        {
+          "title": "‘맨체스터 유나이티드 초대형 호재!’ HERE WE GO 기자 확인→이것도 못 이기면 큰일...강등권 ‘단두대 매치’ 앞두고 상대 핵심 미드필더&스트라이커 결장",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102725"
+        }
+      ]
+    },
+    {
+      "title": "แมนยู พบ ฟอเรสต์",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
+          "source": "Sanook",
+          "url": "https://www.sanook.com/sport/1674897/"
+        },
+        {
+          "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/th/article/100107963"
+        },
+        {
+          "title": "โปเช็ตติโน โว แมนยู สมควรชนะ ฟอเรสต์ แล้ว - หวัง แรชฟอร์ด อยู่กับทีมต่อ | Khaosod",
+          "source": "LINE TODAY",
+          "url": "https://today.line.me/th/v3/article/mWvYgoe"
+        }
+      ]
+    },
+    {
+      "title": "알나스르",
+      "approx_traffic": "100+",
+      "published": "Sun, 27 Dec 2026 08:20:00 -0800",
+      "news": [
+        {
+          "title": "AFC 챔피언스 리그 알 나스르 대 알 와슬 경기 예측",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo"
+        },
+        {
+          "title": "알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·Sadio Mané 휴식",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/news/533586"
+        },
+        {
+          "title": "손흥민 옛 스승도 뿔났다…호날두와 우승하자마자 亞 축구 향해 작심 발언 \"도대체 어떻게 이런 일정을 짜나\"",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102903"
+        }
+      ]
+    },
+    {
+      "title": "굴",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 08:10:00 -0800",
+      "news": [
+        {
+          "title": "전남광주해수원, 굴 양식 다각화로 생산성 향상 가능성 확인 > 뉴스",
+          "source": "더코리아",
+          "url": "https://www.thekorea.kr/news/580908"
+        },
+        {
+          "title": "경남 양식업 기후변화 대응…거제 개조개·멍게 시험연구 성과",
+          "source": "GIB 거제인터넷방송",
+          "url": "https://www.gibnews.kr/news/articleView.html?idxno=61868"
+        },
+        {
+          "title": "경남도, 연구·교습어장 시험연구 보고회 및 역량강화 워크숍 개최",
+          "source": "웹이코노미",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425198"
         }
       ]
     }
