@@ -1,209 +1,210 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-27T02:31:22+00:00",
+  "fetched_at": "2026-12-27T09:25:56+00:00",
   "items": [
     {
-      "title": "보일러",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227015300003"
-        },
-        {
-          "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261227000020"
-        },
-        {
-          "title": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366"
-        }
-      ]
-    },
-    {
-      "title": "네이버클라우드",
-      "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html"
-        },
-        {
-          "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261225205751"
-        },
-        {
-          "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=148245"
-        }
-      ]
-    },
-    {
-      "title": "기안84",
-      "approx_traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "트와이스",
+      "title": "종이팩",
       "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "published": "Sun, 27 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "[포토] 나연, 한 컷",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/"
+          "title": "“종이팩, 헹군 뒤 말리지 않고 펼쳐 버리세요”…새해 분리배출 의무화",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612271220001"
         },
         {
-          "title": "트와이스 나연, 달라진 얼굴? 일 잘하면 됐지‥신동엽 성시경 옆 기 안 죽는 진행 빛났다[KBS 연예대상③]",
-          "source": "뉴스엔",
-          "url": "https://m.newsen.com/news_view.php?uid=202612262037476110"
-        },
-        {
-          "title": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
-          "source": "iMBC 연예",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529493"
+          "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12243562"
         }
       ]
     },
     {
-      "title": "하계 올림픽 탁구 혼합 복식",
-      "approx_traffic": "500+",
-      "published": "Sat, 26 Dec 2026 17:00:00 -0800",
+      "title": "독재",
+      "approx_traffic": "5000+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1"
+          "title": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612271717001"
         },
         {
-          "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
+          "title": "李 “권한은 의사 반해 강제할 수 있는 힘”…野 “국민 무시하는 독재 선언”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131353"
+        },
+        {
+          "title": "李 \"권한은 강제할 수 있는 힘\" 파장...野 \"독재 선언이냐\"",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/"
+          "url": "https://www.chosun.com/politics/assembly/2026/12/27/KUJMN2R5ZFAZRBK3HYFTED6WOU/"
+        }
+      ]
+    },
+    {
+      "title": "서울 날씨",
+      "approx_traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "경기 시흥·광명에 대설주의보…부천 등 4곳 대설주의보 유지",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227048000527"
         },
         {
-          "title": "‘세계 1위’ 임종훈-신유빈, 종합탁구선수권 혼합복식 4강…대회 2연패 순항",
+          "title": "인천 전역 대설주의보…밤사이 많은 눈에 비상근무",
+          "source": "기호일보",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045342"
+        },
+        {
+          "title": "출근길 눈 ‘펑펑’ 빙판길 주의…수도권·강원 최대 7㎝ 눈",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612271701001"
+        }
+      ]
+    },
+    {
+      "title": "노무라 증권",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/stock/12243534"
+        }
+      ]
+    },
+    {
+      "title": "이대호",
+      "approx_traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "런닝맨 : [선공개] 류현진, 괴력으로 지석진 ‘마지막 풍선’ 빼앗으며 복수 성공",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC485231680"
+        },
+        {
+          "title": "류현진 이어 이대호도 상식 박살 “고조선 언젠데요?” (런닝맨)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261227/135270229/1"
+        },
+        {
+          "title": "류현진·이대호, ‘런닝맨’서 예능 맞대결…야구 전설들의 유쾌한 귀환",
           "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855391"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855471"
         }
       ]
     },
     {
-      "title": "폭음",
+      "title": "완주군",
       "approx_traffic": "100+",
-      "published": "Sat, 26 Dec 2026 16:50:00 -0800",
+      "published": "Sat, 26 Dec 2026 23:50:00 -0800",
       "news": [
         {
-          "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225023000530"
+          "title": "완주군 농촌 빈집 정비 성과 거둬",
+          "source": "전북중앙",
+          "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1061082"
         },
         {
-          "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76"
+          "title": "빈집 철거해 주차장·주택으로",
+          "source": "완주신문",
+          "url": "https://www.wj1news.com/news/article.html?no=18348"
         },
         {
-          "title": "술, '조금씩 자주'vs'가끔 폭음'…어떤 게 더 안 좋을까?",
-          "source": "KBC광주방송",
-          "url": "https://www.ikbc.co.kr/article/view/kbc202612260005"
+          "title": "용인 처인구 마평동 빈집 터, 시민 무료 주차장으로",
+          "source": "광역행정신문",
+          "url": "https://www.wide-news.kr/14669"
         }
       ]
     },
     {
-      "title": "박정우",
-      "approx_traffic": "5000+",
-      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/"
-        },
-        {
-          "title": "'충격 이적' KIA 구상 뒤엎나, 당돌한 각오 일찍이 외쳤다…\"감독님, 단단히 잘못 보셨어요\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-12-25/202612250100148410011162"
-        },
-        {
-          "title": "KIA 박정우 199일 1군 완주…외야 주전 도약 정조준",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1199808"
-        }
-      ]
-    },
-    {
-      "title": "서희원",
-      "approx_traffic": "5000+",
-      "published": "Sat, 26 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261226_0003924500"
-        },
-        {
-          "title": "구준엽·故 서희원 신혼집 138억에 매각…매입가보다 8억 낮아",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026122709580466229"
-        },
-        {
-          "title": "‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HBSTAOLFHBQWMNDFME3GGNJWME/"
-        }
-      ]
-    },
-    {
-      "title": "박승규",
-      "approx_traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "\"적응하면 테임즈급 활약 기대\" SSG가 구자욱에 308억 베팅한 이유, '美 107홈런' 거포에게 있었다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/"
-        },
-        {
-          "title": "'2군 출발→데뷔 첫 KS 우승' 삼성 안방마님 꿈꾸는 26살 포수, \"내년은 너야\" 강민호 한마디에 \"내가 보여줘야\"",
-          "source": "네이트",
-          "url": "https://m.news.nate.com/view/20261224n03252"
-        },
-        {
-          "title": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612240644393595"
-        }
-      ]
-    },
-    {
-      "title": "thứ hạng của newcastle gặp man city",
+      "title": "윤태화",
       "approx_traffic": "200+",
-      "published": "Sat, 26 Dec 2026 16:20:00 -0800",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
-          "source": "Tin tức 24h",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html"
+          "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974"
         },
         {
-          "title": "مباراة نيوكاسل ضد مانشستر سيتي مباشرة: نيوكاسل يملك الأفضلية في التعادل السلبي.",
+          "title": "이찬원, '전국노래자랑' 연말결선서 축하 무대…박서진·강문경과 트리오",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793740"
+        },
+        {
+          "title": "‘전국노래자랑’ 연말결선 방송 시작…영탁·이찬원 등 9팀 출연",
+          "source": "제주교통복지신문",
+          "url": "https://www.jejutwn.com/news/article.html?no=465981"
+        }
+      ]
+    },
+    {
+      "title": "엠마왓슨",
+      "approx_traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "\"연기 안 하고 뭐 했나보니…\" 엠마 왓슨 석사 학위 취득",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610"
+        },
+        {
+          "title": "엠마 왓슨 옥스퍼드 석사 취득",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311034"
+        },
+        {
+          "title": "'해리 포터' 배우가 세계 명문 대학에서 석사 학위를 받았습니다.",
           "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ar/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang"
+          "url": "https://www.vietnam.vn/ko/dien-vien-harry-potter-tot-nghiep-thac-si-tai-dai-hoc-hang-dau-the-gioi"
+        }
+      ]
+    },
+    {
+      "title": "창원 lg 대 고양 소노",
+      "approx_traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "[AI프리뷰] 27일 KBL 창원 LG-소노전, '부상 이탈' 마레이 공백 메워야 하는 LG",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261226000085"
         },
         {
-          "title": "Chích chòe gãy cánh",
-          "source": "Báo Lâm Đồng",
-          "url": "https://baolamdong.vn/chich-choe-gay-canh-481405.html"
+          "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
+          "source": "한국아이닷컴",
+          "url": "https://www.hankooki.com/news/articleView.html?idxno=351581"
+        },
+        {
+          "title": "갈길 바쁜 프로농구, 외인 교체로 반등 노린다",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261223.22015007299"
+        }
+      ]
+    },
+    {
+      "title": "일기예보",
+      "approx_traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "12월 27일 날씨 예보: 기온이 섭씨 3도 아래로 떨어지는 지역은 어디일까요?",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c"
+        },
+        {
+          "title": "12월 27일 일기예보: 베트남 북부는 맑은 날씨를 보이겠지만, 기온이 매우 낮겠고, 산간 지역은 특히 심한 추위가 예상됩니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-bac-bo-ngay-nang-troi-ret-dam-vung-nui-ret-hai"
+        },
+        {
+          "title": "12월 27일 날씨 예보: 하노이와 여러 지방 및 도시 지역은 맑은 낮과 매우 추운 밤을 맞이할 것입니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-ha-noi-va-nhieu-tinh-thanh-ngay-nang-dem-ret-dam"
         }
       ]
     }
