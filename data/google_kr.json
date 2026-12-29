@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-29T02:21:28+00:00",
+  "fetched_at": "2026-12-29T09:59:27+00:00",
   "items": [
     {
-      "title": "서울시교육청",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:50:00 -0800",
+      "title": "마이클 버리",
+      "approx_traffic": "500+",
+      "published": "Tue, 29 Dec 2026 00:40:00 -0800",
       "news": [
         {
-          "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228145000530"
+          "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612297809i"
         },
         {
-          "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261228001095"
+          "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170"
         },
         {
-          "title": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
-          "source": "톱뉴스",
-          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106"
+          "title": "또 돈 냄새 맡았나…'빅쇼트' 주인공이 작정하고 사들이는 종목",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122418305820202"
         }
       ]
     },
     {
-      "title": "추미애",
-      "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 16:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "재산세",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228058300060"
-        },
-        {
-          "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
-          "source": "주간한국",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774"
-        },
-        {
-          "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131452"
-        }
-      ]
-    },
-    {
-      "title": "방학",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/RPR20261228004400353"
-        },
-        {
-          "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261228000678"
-        },
-        {
-          "title": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925660"
-        }
-      ]
-    },
-    {
-      "title": "송가인",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261229000057"
-        },
-        {
-          "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
-          "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261229503302"
-        },
-        {
-          "title": "진진경, 송가인 ‘서울의 달’ 리메이크 음원 발매",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312449"
-        }
-      ]
-    },
-    {
-      "title": "южная корея",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "Выстрел за полтора доллара: Южная Корея наращивает выпуск лазерных комплексов против дронов",
-          "source": "Правда.Ру",
-          "url": "https://military.pravda.ru/news/2468529-south-korea-laser-defense/"
-        },
-        {
-          "title": "Южная Корея планирует урегулировать трансграничные расчеты в стейблкоинах в 2027 году",
-          "source": "Финансы Mail",
-          "url": "https://finance.mail.ru/article/yuzhnaya-koreya-razrabotaet-pravila-raschetov-v-stejblkoinah-69244798/"
-        },
-        {
-          "title": "Kakao Pay договорилась с Coinbase о сотрудничестве по стейблкоину с привязкой к воне",
-          "source": "ForkLog",
-          "url": "https://forklog.com/kakao-pay-dogovorilas-s-coinbase-o-sotrudnichestve-po-stejblkoinu-s-privyazkoj-k-vone"
-        }
-      ]
-    },
-    {
-      "title": "cj제일제당",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228039100030"
-        },
-        {
-          "title": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918"
-        },
-        {
-          "title": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261229_0003927215"
-        }
-      ]
-    },
-    {
-      "title": "고향사랑기부",
-      "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/4252"
-        },
-        {
-          "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855943"
-        },
-        {
-          "title": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1224597"
-        }
-      ]
-    },
-    {
-      "title": "성빈",
+      "title": "탄핵",
       "approx_traffic": "5000+",
-      "published": "Mon, 28 Dec 2026 16:20:00 -0800",
+      "published": "Tue, 29 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131738"
+          "title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/"
         },
         {
-          "title": "가족 만류에도 예고 편입하더니…무용으로 4개 대학 합격한 성동일 딸",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/culture/12244283"
+          "title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612291636001"
         },
         {
-          "title": "‘성동일 딸’ 성빈, 대학 줄줄이 합격…일반고→예고 편입 합격신화 [왓IS]",
-          "source": "일간스포츠",
-          "url": "https://isplus.com/article/view/isp202612280110"
+          "title": "국회 소추단 측, 첫 변론준비기일 종료…이 시각 헌법재판소",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/replay/view.php?idx=21&key=202612291743374230"
         }
       ]
     },
     {
-      "title": "돔 경기장",
+      "title": "대한민국 청와대",
       "approx_traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 16:20:00 -0800",
+      "published": "Tue, 29 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "부산 북항 돔구장 발표평가…전재수 시장이 직접 PPT 발표",
+          "title": "장차관급 인사 임명장 수여식",
+          "source": "대한민국 청와대",
+          "url": "https://www.president.go.kr/photos/president/8je9LYMn"
+        },
+        {
+          "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1"
+        },
+        {
+          "title": "서울대어린이병원, 크리스마스이브 환아 위한 '우리들의 메리 크리스마스' 행사 성료",
+          "source": "로이슈",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612282015191500f34b3b3f63_12"
+        }
+      ]
+    },
+    {
+      "title": "김민수",
+      "approx_traffic": "500+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "news": [
+        {
+          "title": "스코틀랜드 뒤흔든 김민수, 손흥민-이강인 잇는 20살 특급",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261228580038"
+        },
+        {
+          "title": "\"매 경기 긴장했다, 팬들 행복하게 해주고파\".. '15G 무득점→5G 4골' 김민수, 남모를 속앓이 고백",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261228155057859"
+        },
+        {
+          "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/GIZGCNJSMNRDIODCMIZDSYTCGQ/"
+        }
+      ]
+    },
+    {
+      "title": "은행",
+      "approx_traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "[인사] 신한투자증권",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229049100051"
+          "url": "https://www.yna.co.kr/view/AKR20261229122800008"
         },
         {
-          "title": "인천, 접근성·규모 압도…복합 돔 최종 관문 넘는다",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340338"
+          "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1225187"
         },
         {
-          "title": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261228.22006005875"
+          "title": "신한금융, 다시 ‘1등 금융지주’ 노린다",
+          "source": "스트레이트뉴스",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318675"
+        }
+      ]
+    },
+    {
+      "title": "코스피",
+      "approx_traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 23:50:00 -0800",
+      "news": [
+        {
+          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229134051008"
+        },
+        {
+          "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1225135"
+        },
+        {
+          "title": "코스피, 2% 가까이 반등해 5,200선 회복‥코스닥 3%대 급등",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10003940_36932.html"
+        }
+      ]
+    },
+    {
+      "title": "국민건강보험공단",
+      "approx_traffic": "500+",
+      "published": "Mon, 28 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/"
+        },
+        {
+          "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229077800001"
+        },
+        {
+          "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/economy/12245155"
+        }
+      ]
+    },
+    {
+      "title": "여군",
+      "approx_traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
+          "source": "데일리NK",
+          "url": "https://www.dailynk.com/20261229-2/"
+        },
+        {
+          "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641412"
+        },
+        {
+          "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261223580462"
+        }
+      ]
+    },
+    {
+      "title": "김민",
+      "approx_traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만 원 전액 기부",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/"
+        },
+        {
+          "title": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8"
+        },
+        {
+          "title": "배우 김민, 사랑의열매에 1천만원 기부",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229143200005"
+        }
+      ]
+    },
+    {
+      "title": "오상욱",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/"
+        },
+        {
+          "title": "하루카, 패딩 입은 남성 품에 안긴 영상 공개 … N번째 '♥ 오상욱 열애설'",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950180.html"
+        },
+        {
+          "title": "'오상욱 열애설' 하루카, 키 큰 남성 품에 안겼다",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927312"
         }
       ]
     }
