@@ -1,225 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-28T18:57:00+00:00",
+  "fetched_at": "2026-12-29T02:21:28+00:00",
   "items": [
     {
-      "title": "전라남도",
-      "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
-      "news": [
-        {
-          "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
-          "source": "노컷뉴스",
-          "url": "https://www.nocutnews.co.kr/news/6628040"
-        },
-        {
-          "title": "전남전문건설협, 꿈실현금1000만 원 기탁",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925815"
-        },
-        {
-          "title": "강원도회 철원군협의회, 철원군에 지역인재 육성 장학금 4100만원 전달",
-          "source": "대한전문건설신문",
-          "url": "https://www.koscaj.com/news/articleView.html?idxno=328228"
-        }
-      ]
-    },
-    {
-      "title": "롯데그룹",
-      "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228050700004"
-        },
-        {
-          "title": "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612281438001"
-        },
-        {
-          "title": "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261227232318471"
-        }
-      ]
-    },
-    {
-      "title": "삼성",
-      "approx_traffic": "2000+",
-      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228024500003"
-        },
-        {
-          "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 ‘2027 삼성전자 세일 페스타’ 진행 - 삼성전자 뉴스룸",
-          "source": "samsung.com",
-          "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%8D%94%ED%95%98%EA%B3%A0-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%84%93%ED%9E%8C-2027-%EC%82%BC"
-        },
-        {
-          "title": "'삼세페'서 갤럭시Z폴드8도 세일한다...스마트폰 첫 포함",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612280931281636"
-        }
-      ]
-    },
-    {
-      "title": "옥주현",
-      "approx_traffic": "2000+",
-      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736"
-        },
-        {
-          "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/"
-        },
-        {
-          "title": "핑클, KBS 설 특집 컴백쇼 ‘나우핑클’ 내년 2월 7일 공개 [공식]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12244098"
-        }
-      ]
-    },
-    {
-      "title": "달 착륙",
-      "approx_traffic": "500+",
-      "published": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612281611001"
-        },
-        {
-          "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
-          "source": "진해신문",
-          "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625"
-        },
-        {
-          "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
-          "source": "Dosya Haber",
-          "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869"
-        }
-      ]
-    },
-    {
-      "title": "카카오",
+      "title": "서울시교육청",
       "approx_traffic": "200+",
-      "published": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "published": "Mon, 28 Dec 2026 16:50:00 -0800",
       "news": [
         {
-          "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+          "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228037900017"
+          "url": "https://www.yna.co.kr/view/AKR20261228145000530"
         },
         {
-          "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
-          "source": "Daum",
-          "url": "https://v.daum.net/v/KO1fb7tWdM"
+          "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261228001095"
         },
         {
-          "title": "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612281146597809204ead0791_12"
+          "title": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
+          "source": "톱뉴스",
+          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106"
         }
       ]
     },
     {
-      "title": "화사",
+      "title": "추미애",
       "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7"
-        },
-        {
-          "title": "화사 공연료 4억원설…젠슨 황이 좋아하는 가수 부른 대만 기업",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112"
-        },
-        {
-          "title": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/"
-        }
-      ]
+      "published": "Mon, 28 Dec 2026 16:50:00 -0800",
+      "news": []
     },
     {
-      "title": "2028",
-      "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "title": "재산세",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:40:00 -0800",
       "news": [
         {
-          "title": "The 2028 Democratic presidential primary tiers",
-          "source": "Slow Boring",
-          "url": "https://www.slowboring.com/p/the-2028-democratic-presidential"
-        },
-        {
-          "title": "Poll: Americans are all over the place on who should run in 2028",
-          "source": "Politico",
-          "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066"
-        },
-        {
-          "title": "What It’ll Take to Be Trump’s Heir Apparent",
-          "source": "New York Magazine",
-          "url": "https://nymag.com/intelligencer/article/gop-path-to-2028-presidential-nomination.html"
-        }
-      ]
-    },
-    {
-      "title": "에이티즈",
-      "approx_traffic": "100+",
-      "published": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+          "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228080400005"
+          "url": "https://www.yna.co.kr/view/AKR20261228058300060"
         },
         {
-          "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261228580524"
+          "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+          "source": "주간한국",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774"
         },
         {
-          "title": "“에이티즈 산, 연인과 성탄절 식사” 의혹에…소속사 “법적 대응”",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261228061611457"
+          "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131452"
         }
       ]
     },
     {
-      "title": "서울 이랜드 fc",
-      "approx_traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "title": "방학",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
       "news": [
         {
-          "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/"
+          "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/RPR20261228004400353"
         },
         {
-          "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
+          "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261228000678"
+        },
+        {
+          "title": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261228_0003926662"
+          "url": "https://www.newsis.com/view/NISX20261228_0003925660"
+        }
+      ]
+    },
+    {
+      "title": "송가인",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261229000057"
         },
         {
-          "title": "서울 이랜드, ‘공격형 풀백’ 김주성 영입 “목표는 오직 승격뿐”",
+          "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
           "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261228511765"
+          "url": "https://www.sportsworldi.com/newsView/20261229503302"
+        },
+        {
+          "title": "진진경, 송가인 ‘서울의 달’ 리메이크 음원 발매",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312449"
+        }
+      ]
+    },
+    {
+      "title": "южная корея",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "Выстрел за полтора доллара: Южная Корея наращивает выпуск лазерных комплексов против дронов",
+          "source": "Правда.Ру",
+          "url": "https://military.pravda.ru/news/2468529-south-korea-laser-defense/"
+        },
+        {
+          "title": "Южная Корея планирует урегулировать трансграничные расчеты в стейблкоинах в 2027 году",
+          "source": "Финансы Mail",
+          "url": "https://finance.mail.ru/article/yuzhnaya-koreya-razrabotaet-pravila-raschetov-v-stejblkoinah-69244798/"
+        },
+        {
+          "title": "Kakao Pay договорилась с Coinbase о сотрудничестве по стейблкоину с привязкой к воне",
+          "source": "ForkLog",
+          "url": "https://forklog.com/kakao-pay-dogovorilas-s-coinbase-o-sotrudnichestve-po-stejblkoinu-s-privyazkoj-k-vone"
+        }
+      ]
+    },
+    {
+      "title": "cj제일제당",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228039100030"
+        },
+        {
+          "title": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918"
+        },
+        {
+          "title": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927215"
+        }
+      ]
+    },
+    {
+      "title": "고향사랑기부",
+      "approx_traffic": "200+",
+      "published": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4252"
+        },
+        {
+          "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855943"
+        },
+        {
+          "title": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1224597"
+        }
+      ]
+    },
+    {
+      "title": "성빈",
+      "approx_traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131738"
+        },
+        {
+          "title": "가족 만류에도 예고 편입하더니…무용으로 4개 대학 합격한 성동일 딸",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/culture/12244283"
+        },
+        {
+          "title": "‘성동일 딸’ 성빈, 대학 줄줄이 합격…일반고→예고 편입 합격신화 [왓IS]",
+          "source": "일간스포츠",
+          "url": "https://isplus.com/article/view/isp202612280110"
+        }
+      ]
+    },
+    {
+      "title": "돔 경기장",
+      "approx_traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "부산 북항 돔구장 발표평가…전재수 시장이 직접 PPT 발표",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229049100051"
+        },
+        {
+          "title": "인천, 접근성·규모 압도…복합 돔 최종 관문 넘는다",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340338"
+        },
+        {
+          "title": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261228.22006005875"
         }
       ]
     }
