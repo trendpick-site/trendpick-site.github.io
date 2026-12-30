@@ -1,220 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-30T03:43:43+00:00",
+  "fetched_at": "2026-12-30T11:48:14+00:00",
   "items": [
     {
-      "title": "테슬라",
-      "approx_traffic": "1000+",
-      "published": "Tue, 29 Dec 2026 18:40:00 -0800",
+      "title": "미스터 트롯 4",
+      "approx_traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 02:40:00 -0800",
       "news": [
         {
-          "title": "\"전원 끊기면 문 안 열려\" 美 테슬라 결함 조사 370만 대로 확대",
-          "source": "다나와 자동차",
-          "url": "https://auto.danawa.com/news/6093453"
+          "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/"
         },
         {
-          "title": "배터리 방전되면 차 문 못 연다… 美, 테슬라 370만대 정밀 조사",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004414"
+          "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1"
         },
         {
-          "title": "美 당국, 테슬라 전동 도어핸들 조사 370만 대로 확대…리콜 압박 커져",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856092"
-        }
-      ]
-    },
-    {
-      "title": "제미나이 해킹",
-      "approx_traffic": "100+",
-      "published": "Tue, 29 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12245656"
-        },
-        {
-          "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230006600091"
-        },
-        {
-          "title": "구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출",
-          "source": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39947"
-        }
-      ]
-    },
-    {
-      "title": "인공지능",
-      "approx_traffic": "1000+",
-      "published": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "news": [
-        {
-          "title": "AI비서가 같은 민원 3회 반복하면 상담 종료…가이드라인 마련",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230087600530"
-        },
-        {
-          "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261230000092"
-        },
-        {
-          "title": "(설명) 국민일보 \"청년 취업난 중병인데… 공공일자리만 늘리는 정부\" 기사 관련",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978881"
-        }
-      ]
-    },
-    {
-      "title": "이승엽",
-      "approx_traffic": "100+",
-      "published": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "news": [
-        {
-          "title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru"
-        },
-        {
-          "title": "'역시 국민타자' 군인 3명 밥값 대신 내고 후다닥…\"남의 아들 같지 않아서\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/30/MY4GKNRYME3TCNRVHEZTKODCG4/"
-        },
-        {
-          "title": "\"남의 아들 같지 않아\"…군인 3명 냉면값에 수육시켜주고 간 이승엽 \"민망해\" [따뜻했슈]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612300919531279"
-        }
-      ]
-    },
-    {
-      "title": "전북경찰청",
-      "approx_traffic": "500+",
-      "published": "Tue, 29 Dec 2026 18:10:00 -0800",
-      "news": [
-        {
-          "title": "전북경찰청, 도내 기술보유 기업 대상 '기술 유출 방지' 집체 교육",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/jeonbuk/6402029"
-        },
-        {
-          "title": "공주경찰서, 산업기술 유출 사전 예방 현장 간담회 개최 ‘에버그린텍’ 방문,",
-          "source": "충남일보",
-          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=928531"
-        }
-      ]
-    },
-    {
-      "title": "홈플러스",
-      "approx_traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 18:00:00 -0800",
-      "news": [
-        {
-          "title": "홈플러스, 공소청 기소에 “깊은 유감…매각·경영 정상화 차질 없어야”",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05169286645683440&mediaCodeNo=257"
-        },
-        {
-          "title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230035951004"
-        },
-        {
-          "title": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1225088"
-        }
-      ]
-    },
-    {
-      "title": "교수신문",
-      "approx_traffic": "500+",
-      "published": "Tue, 29 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "교수는 줄고 있는데 ‘논문·저술’은 늘었다… 연구비는 '상위 20곳’으로 더 쏠려",
-          "source": "교수신문",
-          "url": "https://www.kyosu.net/news/articleView.html?idxno=214245"
-        },
-        {
-          "title": "2025년 국내 대학 논문 수 7만 편 돌파 ...역대 최다",
-          "source": "YTN 사이언스",
-          "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281103375665"
-        },
-        {
-          "title": "국내 대학 논문 수, 10년만에 7만편 돌파…역대 최다",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1223966"
-        }
-      ]
-    },
-    {
-      "title": "엑소",
-      "approx_traffic": "200+",
-      "published": "Tue, 29 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230067000005"
-        },
-        {
-          "title": "SM “첸백시, 내년 1월7일 계약 종료…엑소 명칭·음원 사용 불가”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261230/135289302/1"
-        },
-        {
-          "title": "SM, 변백현·김종대·김민석 '완전 손절'…\"엑소 및 첸백시 모든 권리 사용X\"",
+          "title": "[강일홍의 클로즈업] \"오디션 넘치는데 한방이 없다\" 트로트 가요계 '역설'",
           "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/entertain/2407011.htm"
+          "url": "https://news.tf.co.kr/read/column/2405740.htm"
         }
       ]
     },
     {
-      "title": "성과급",
-      "approx_traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 17:30:00 -0800",
+      "title": "반도체산업",
+      "approx_traffic": "100+",
+      "published": "Wed, 30 Dec 2026 02:40:00 -0800",
       "news": [
         {
-          "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229135800002"
+          "title": "월가 \"메모리 가격 정점 온다\"…그래도 삼전닉스는 'HBM 방패'",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01656406645683440&mediaCodeNo=257"
         },
         {
-          "title": "“성과급만 1인당 4천만원” 연봉 1억대 은행권 역대급 돈잔치",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261230580044"
+          "title": "[2027 신년기획] 차이나 기술 쇼크 … 5년뒤 반도체도 추월",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1225898"
         },
         {
-          "title": "신한은행, '520%+α' 역대급 성과급 받는다…노조도 찬성",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451725"
+          "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261229101708"
         }
       ]
     },
     {
-      "title": "국민건강보험공단",
-      "approx_traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 17:30:00 -0800",
+      "title": "뉴스",
+      "approx_traffic": "20000+",
+      "published": "Wed, 30 Dec 2026 02:30:00 -0800",
       "news": [
         {
-          "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229077800001"
+          "title": "'좌파방송' 의혹에 일사천리 진행된 YTN 민영화‥\"이제라도 비극 되돌려야\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004291_37004.html"
         },
         {
-          "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+          "title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/TDFDVJBF35HHJGRI6DB2YVDTHY/"
+        },
+        {
+          "title": "YTN '유진 체제' 2년10개월 만에 원점…지분 39.17% 어디로",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230170300005"
+        }
+      ]
+    },
+    {
+      "title": "주호영",
+      "approx_traffic": "500+",
+      "published": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "news": [
+        {
+          "title": "‘장동혁 사퇴’ 주장한 주호영, 의원들 접촉…50명 동참시 집단행동도 가능",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261230/135290876/1"
+        },
+        {
+          "title": "\"張 체제선 통합 대신 분열\"…국힘 내부서 잇단 '비대위' 요구(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229072051001"
+        },
+        {
+          "title": "개혁신당 비대위원장 “장동혁 끌어내리면 보수가 총선에서 이기느냐”",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612300832001"
+        }
+      ]
+    },
+    {
+      "title": "해돋이",
+      "approx_traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "새해 첫날 매서운 한파 밀려온다…체감온도 ‘영하 20도’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612301534001"
+        },
+        {
+          "title": "[내일날씨] 해넘이 보기 힘든 31일…강풍·높은 물결에 유의해야",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2667120"
+        },
+        {
+          "title": "내일 전국 눈·비‥수도권 최대 5cm 쌓여",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10004260_36981.html"
+        }
+      ]
+    },
+    {
+      "title": "노무현",
+      "approx_traffic": "500+",
+      "published": "Wed, 30 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298416"
+        },
+        {
+          "title": "김상욱 울산시장, 봉하마을 참배",
+          "source": "울산종합일보",
+          "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065592504654744"
+        },
+        {
+          "title": "'부끄러움을 알고 살겠습니다' 봉하마을서 김상욱이 정치권에 건넨 당부",
+          "source": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2026122916534265939"
+        }
+      ]
+    },
+    {
+      "title": "울산 현대모비스 대 대구 한국가스공사",
+      "approx_traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "노태문",
+      "approx_traffic": "100+",
+      "published": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "\"삼성전자 급락하자 6억어치 사더니\"...자사주 올해만 144억원어치 불어난 '갤럭시맨'",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612301032416450"
+        },
+        {
+          "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229147000003"
+        },
+        {
+          "title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경영인 순위는?",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11642347"
+        }
+      ]
+    },
+    {
+      "title": "스포츠",
+      "approx_traffic": "100+",
+      "published": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "스포츠토토, '슛포베러' 기부금 4천만원 K리그어시스트에 전달",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230085600007"
+        },
+        {
+          "title": "'골로 이어지지않은 슈팅, 새로운 도전의 희망으로'…한국스포츠레저, 슛포베러 기부금 4000만원 전달",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/30/ME4WINZUMQYGEMTFGBSTONZUMY/"
+        },
+        {
+          "title": "빗나간 슈팅 5166번이 밤하늘의 별이 되다…한국스포츠레저, ‘슛포베러’로 4000만원 전달",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/economy/12245155"
+          "url": "https://www.mk.co.kr/news/sports/12245923"
+        }
+      ]
+    },
+    {
+      "title": "이정현 검찰 총장",
+      "approx_traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html"
         },
         {
-          "title": "건보공단, 직원 월급 5192억원 초과 지급…적발되고도 성과급 72억원 더 지급",
-          "source": "MEDI:GATE NEWS",
-          "url": "https://www.medigatenews.com/news/4291188658"
+          "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230154400001"
+        },
+        {
+          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1225907"
         }
       ]
     }
