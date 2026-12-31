@@ -1,190 +1,211 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-31T15:43:47+00:00",
+  "fetched_at": "2026-12-31T21:50:51+00:00",
   "items": [
     {
-      "title": "치지직",
+      "title": "넥슨",
+      "approx_traffic": "100+",
+      "published": "Thu, 31 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
+          "source": "디지털데일리",
+          "url": "https://m.ddaily.co.kr/page/view/2026123108150889218"
+        },
+        {
+          "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+          "source": "IT조선",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270"
+        },
+        {
+          "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
+          "source": "더게임스",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866"
+        }
+      ]
+    },
+    {
+      "title": "new year's day",
       "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 06:40:00 -0800",
+      "published": "Thu, 31 Dec 2026 08:10:00 -0800",
       "news": [
         {
-          "title": "치지직·SOOP, 자체 콘텐츠·스트리머 확보전… ‘한국형 유튜브’ 놓고 격돌",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/30/KUCQGSG4H5CMPGEHX3SWEBIPQE/"
+          "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+          "source": "Gulf Coast News and Weather",
+          "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994"
         },
         {
-          "title": "인터넷 방송에 휴머노이드가 왜?…SOOP의 피지컬 AI 도전",
-          "source": "바이라인네트워크",
-          "url": "https://byline.network/2026/12/26-671/"
+          "title": "Three US grocery store chains to close for New Year’s Day",
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html"
+        },
+        {
+          "title": "Aldi opening hours over the New Year’s period",
+          "source": "Newswav",
+          "url": "https://newswav.com/article/aldi-opening-hours-over-the-new-year-s-period-A2612_t4akVk"
         }
       ]
     },
     {
-      "title": "오세훈",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 06:40:00 -0800",
+      "title": "새해 첫날",
+      "approx_traffic": "200000+",
+      "published": "Thu, 31 Dec 2026 07:50:00 -0800",
       "news": [
         {
-          "title": "[신년사] 오세훈 시장 \"새로운 전성기 열 것…화두는 장풍파랑\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231035300004"
-        },
-        {
-          "title": "서울시, 정부에 재초환 재검토·토허제 완화 촉구…“전월세 불안 대응해야”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20133289"
-        },
-        {
-          "title": "오세훈 서울시장, 주택공급 확대·골목경제 회복 ‘청사진’",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612311743246403"
-        }
-      ]
-    },
-    {
-      "title": "27년",
-      "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "푸틴, 새해 휴전 중 신년사서 \"함께라면 우리는 승리할 것\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231166600108"
-        },
-        {
-          "title": "새해 휴전 속 푸틴 “함께라면 우리는 승리할 것”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753587"
-        },
-        {
-          "title": "[세계 정상 신년사] 푸틴, 우크라전 승리 자신…\"함께 승리할 것\"(종합)",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261231_0003932008"
-        }
-      ]
-    },
-    {
-      "title": "ddp",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Diamond Dallas Page: Rey Mysterio Does Everything To Hold Back The Hands Of Time",
-          "source": "Fightful",
-          "url": "https://www.fightful.com/wrestling/diamond-dallas-page-rey-mysterio-does-everything-to-hold-back-the-hands-of-time/"
-        },
-        {
-          "title": "Exclusive: DDP Picks Rey Mysterio's Ideal WWE Retirement Rival",
-          "source": "ClutchPoints",
-          "url": "https://clutchpoints.com/wwe/exclusive-ddp-names-rey-mysterio-ideal-wwe-retirement-opponent"
-        },
-        {
-          "title": "Pitch Made For THIS WWE Star To Be Rey Mysterio’s Final Opponent",
-          "source": "TJR Wrestling",
-          "url": "https://tjrwrestling.net/news/rey-mysterios-final-opponent-this-wwe-star/"
-        }
-      ]
-    },
-    {
-      "title": "베스티",
-      "approx_traffic": "500+",
-      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231075500005"
-        },
-        {
-          "title": "13년 전 그대로 '냉동 비주얼'..베스티, 역주행곡 '완전체' 무대 [2026 MBC 가요대제전]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GBRDMNBWHAYGMODDMU4DSMZUGI/"
-        },
-        {
-          "title": "[잇슈 컬처] 베스티 ‘연애의 조건’, 해외서 음원 무단 유통",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8752594"
-        }
-      ]
-    },
-    {
-      "title": "박성현",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 05:50:00 -0800",
-      "news": [
-        {
-          "title": "박성현·윤이나, 팬들과 함께 연말 나눔 실천…동물 보호·소아환아 지원",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02817526645684096&mediaCodeNo=257"
-        },
-        {
-          "title": "프로골퍼 박성현, 팬카페와 동물보호단체에 2천500만원 기부",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231084200007"
-        },
-        {
-          "title": "박성현, 팬카페와 함께 동물 보호에 2500만원 기부",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/people/2026/12/31/SKQ7SCBMQ5F5RP67P73XEL5GLM/"
-        }
-      ]
-    },
-    {
-      "title": "연준",
-      "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231007100072"
-        },
-        {
-          "title": "매파적 의사록에 인플레 우려 커져…모건스탠리, 2027년 세 차례 인상 예상",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04139366645684096"
-        },
-        {
-          "title": "美연준, 내달에 또 금리 올릴 듯…위원 대다수 “인플레 위험 커”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261231/135296105/1"
-        }
-      ]
-    },
-    {
-      "title": "청년문화예술패스",
-      "approx_traffic": "500+",
-      "published": "Thu, 31 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "[새해 달라지는 것] 청년문화패스 19∼34세로 확대…10만∼15만원 지원",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229155100005"
-        },
-        {
-          "title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612312023035"
-        },
-        {
-          "title": "내년 K컬처 위해 '지갑' 열린다…내가 받는 지원금 얼마?",
+          "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/culture/2026/12/31/2026123109543320663"
+          "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547"
+        },
+        {
+          "title": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101008700054"
+        },
+        {
+          "title": "[뉴스7 헤드라인]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753201"
         }
       ]
     },
     {
-      "title": "육군사관학교",
+      "title": "주가",
+      "approx_traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
+        },
+        {
+          "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/"
+        },
+        {
+          "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096"
+        }
+      ]
+    },
+    {
+      "title": "멜론",
       "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 05:00:00 -0800",
+      "published": "Thu, 31 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12246671"
+        },
+        {
+          "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856149"
+        },
+        {
+          "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/"
+        }
+      ]
+    },
+    {
+      "title": "이상미",
+      "approx_traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 07:20:00 -0800",
       "news": []
     },
     {
-      "title": "진세연",
+      "title": "이찬원",
+      "approx_traffic": "200+",
+      "published": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "news": [
+        {
+          "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
+        },
+        {
+          "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2667350"
+        },
+        {
+          "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/entertain/12247555"
+        }
+      ]
+    },
+    {
+      "title": "디스패치",
+      "approx_traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/entertain/12246832"
+        },
+        {
+          "title": "디스패치 '2027년 1월 1일 열애설' 3년 연속 침묵 깰까?",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797399"
+        },
+        {
+          "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
+          "source": "제주교통복지신문",
+          "url": "https://www.jejutwn.com/news/article.html?no=466252"
+        }
+      ]
+    },
+    {
+      "title": "이도현",
       "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 05:00:00 -0800",
-      "news": []
+      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/"
+        },
+        {
+          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
+        },
+        {
+          "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1"
+        }
+      ]
+    },
+    {
+      "title": "황정음",
+      "approx_traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "news": [
+        {
+          "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20133108"
+        },
+        {
+          "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/entertain/12246625"
+        },
+        {
+          "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261230015354191"
+        }
+      ]
     }
   ]
 }
