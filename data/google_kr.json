@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-31T00:39:16+00:00",
+  "fetched_at": "2026-12-31T07:21:32+00:00",
   "items": [
     {
-      "title": "이현이",
+      "title": "공공기관",
+      "approx_traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "한은·예보 등 노조 광화문 집결…\"이전 철회\" 촉구",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231120150Yna"
+        },
+        {
+          "title": "[현장에서] 눈 내리는 세밑, 거리로 나온 중앙은행",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452120"
+        },
+        {
+          "title": "\"졸속적 지방이전 재검토\"...한유원·한벤투 등 공공기관, 집회·파업 예고 강력 반발",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2667372"
+        }
+      ]
+    },
+    {
+      "title": "스타일난다",
       "approx_traffic": "200+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "[사진]이지혜-문재완 부부, '연예대상 하트'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/"
+          "title": "대출 없이 부동산 재산만 1500억…'쇼핑몰 신화' 주인공 근황 [집코노미-핫!부동산]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612313377H"
         },
         {
-          "title": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
-          "source": "아주경제",
-          "url": "https://www.ajunews.com/view/20261230231912593"
+          "title": "'6000억 신화' 스타일난다 김소희, 현금으로만 1500억대 부동산 사 모았다",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927956"
         },
         {
-          "title": "린 '우아한 손인사' [포토] - 포토 | 기사",
-          "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/photomovie/2407391.htm"
+          "title": "대출 없이 '올 현금'으로 싹쓸이…'스타일 난다' 김소희, 성수동 빌딩도 470억에 샀다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612310845378514"
         }
       ]
     },
     {
-      "title": "광명시",
-      "approx_traffic": "200+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
-      "news": [
-        {
-          "title": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
-          "source": "메트로신문",
-          "url": "https://www.metroseoul.co.kr/article/20261229501166"
-        },
-        {
-          "title": "이천시, ‘제19회 대한민국 지방재정대상’ 행안부장관상",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261229580472"
-        },
-        {
-          "title": "지방재정난 속 홀로 빛난 광명시, 1천억 '재정 흑자' 비결은",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02043446645684096&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "title": "kbo 리그",
-      "approx_traffic": "2000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news": [
-        {
-          "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177490013168"
-        },
-        {
-          "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 | 스탠딩아웃 STANDING OUT",
-          "source": "Daum",
-          "url": "https://v.daum.net/v/X1uh2pZvgk"
-        },
-        {
-          "title": "CJ ENM, KBO리그 유무선 중계권 2031년까지 독점 연장…5년 계약 체결",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855868"
-        }
-      ]
-    },
-    {
-      "title": "aston villa vs liverpool f.c. standings",
-      "approx_traffic": "2000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news": [
-        {
-          "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa"
-        },
-        {
-          "title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
-          "source": "Steady",
-          "url": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?"
-        },
-        {
-          "title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
-          "source": "Steady",
-          "url": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df"
-        }
-      ]
-    },
-    {
-      "title": "영양군",
+      "title": "스파이더맨: 브랜드 뉴 데이",
       "approx_traffic": "100+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "한화 이글스",
-      "approx_traffic": "500+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308"
+          "title": "[2026 EDITION – MOVIES] 7월 , 8월",
+          "source": "씨네21",
+          "url": "https://cine21.com/news/view/?mag_id=111573"
         },
         {
-          "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-          "source": "스포탈코리아",
-          "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485"
+          "title": "'스파이더맨: 브랜드 뉴 데이' 확장판 넷플릭스 스트리밍 중 | Hypebeast.KR",
+          "source": "Hypebeast.KR",
+          "url": "https://hypebeast.kr/2026/12/sony-marvel-tom-holland-spider-man-brand-new-day-extended-cut-now-streaming-netflix"
         },
         {
-          "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172"
+          "title": "'스파이더맨: 브랜드 뉴 데이' 158쪽 각본 공개… 열일곱 진 그레이와 뒤바뀐 고백",
+          "source": "씨네플레이",
+          "url": "https://www.cineplay.co.kr/ko-kr/articles/31586"
         }
       ]
     },
     {
-      "title": "조선민주주의인민공화국",
+      "title": "토트넘 홋스퍼 fc",
       "approx_traffic": "500+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "트럼프 좋고 \"미국은 불량배\"…철저히 무시당한 한국, 왜?",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12335557"
+          "title": "'토트넘 팬들 설레게 한 손흥민 복귀설' \"이곳은 언제나 나의 집\" 토트넘 울린 손흥민, 은퇴 후엔 '좋은 아빠' 꿈꾼다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/31/GNTGCNTGGQ4GIZTEMQ2GCNBTGI/"
         },
         {
-          "title": "\"김정은, 트럼프와 대화 여지‥미 쿠바 공격에 핵보유 의지 강화\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10004360_36925.html"
+          "title": "손흥민, 토트넘 전격 컴백? \"SON, 어떤 역할이라도 맡고 싶어 해\"…\"은퇴 후 축구 일 안 하겠다\" 발언 번복하나",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2233843"
         },
         {
-          "title": "北 주창일 국무위원회 부위원장에…박정천 국무위원 재진입(종합)",
+          "title": "‘깜짝’ 소식! 손흥민, 토트넘 복귀 원한다…“10년 지내면서 사람들과 깊은 유대감 형성, 은퇴 이후 어떤 형태로든 돌아가길 바라고 있다”",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701857"
+        }
+      ]
+    },
+    {
+      "title": "대한민국 해병대",
+      "approx_traffic": "100+",
+      "published": "Wed, 30 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "[쇼츠] 해병대 고속전투주정 '청새치' 선도함 인도",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230023351504"
-        }
-      ]
-    },
-    {
-      "title": "코번트리 시티 fc 대 브렌트퍼드 fc",
-      "approx_traffic": "500+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "news": [
-        {
-          "title": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt"
+          "url": "https://www.yna.co.kr/view/AKR20261230162700704"
         },
         {
-          "title": "Coventry 1-3 Brentford (Dec 30, 2026) Game Analysis",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878730"
-        },
-        {
-          "title": "Coventry vs Brentford LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13610537/coventry-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
-        }
-      ]
-    },
-    {
-      "title": "새해인사",
-      "approx_traffic": "200+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "news": [
-        {
-          "title": "카카오뱅크, 새해인사 세뱃돈… 최대 5000원 지급",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Economy/2026/12/202612310903356531cd0bfacc1c_1"
-        },
-        {
-          "title": "카카오뱅크, 코카콜라와 세뱃돈 이벤트 \"새해 인사로 돈벌기\"",
-          "source": "시장경제신문",
-          "url": "https://www.meconomynews.com/news/articleView.html?idxno=205359"
-        },
-        {
-          "title": "정동하·알리·권인서, 2027년 새해 인사 전해…팬들에게 덕담",
-          "source": "스타데일리뉴스",
-          "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605764"
-        }
-      ]
-    },
-    {
-      "title": "모두의카드",
-      "approx_traffic": "200+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "news": [
-        {
-          "title": "“아침 7시 전에 버스 타면 교통비 반값”…새해 ‘모두의카드’ 혜택 커진다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12246614"
-        },
-        {
-          "title": "‘모두의카드’ 새벽 첫차도 추가 환급…청소년도 30% 돌려준다",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752560"
-        },
-        {
-          "title": "‘모두의카드’ 새벽 출근하는 근로자, 교통비 50% 환급받는다",
+          "title": "SK오션플랜트, 3600t급 최신예 호위함 ‘전남함’ 적기 인도",
           "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026123109181946826"
+          "url": "https://mobile.busan.com/view/busan/view.php?code=2026123011301802547"
+        },
+        {
+          "title": "방사청, ' 해병대 첫 함정 '청새치' 인도… 해군엔 3600톤급 '전남함' 합류",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261230000612"
+        }
+      ]
+    },
+    {
+      "title": "지예은",
+      "approx_traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "[ET포토] 지에은, '결혼후 첫 공식 자리'",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261230000487"
+        },
+        {
+          "title": "'결혼 19일차' 지예은♥바타, 혼인신고는 아직? 이서진은 알고 있었나",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/31/MIZTQYJUGQYTAN3EMQ2GKYLGGA/"
+        },
+        {
+          "title": "재혼 서인영·'바타♥' 지예은, 신혼여행 미루고 연예대상 참석..'다이아 웨딩반지 포착' [Oh!쎈 이슈]",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261230181353569"
+        }
+      ]
+    },
+    {
+      "title": "천대엽",
+      "approx_traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "대법원장 권한대행 “사법부 초유 비상상황, 국민 신뢰 회복하겠다”… 헌재소장 ”사회적 갈등, 헌법 중요성 되새겨“",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12335674"
+        },
+        {
+          "title": "대법원장 권한대행 \"사법부 존립 근간은 국민 신뢰‥무거운 책임감\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004412_36918.html"
+        },
+        {
+          "title": "천대엽 대법원장 권한대행 “초유의 비상 상황 하루빨리 해소되길…국민께 송구”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612311200121"
+        }
+      ]
+    },
+    {
+      "title": "박용진",
+      "approx_traffic": "500+",
+      "published": "Wed, 30 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "[전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국내 도입 허용해야 내년 자율주행 특구 속도 낼 것” 미국도 중국도 자율주행 중 우리나라는 언제?",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753026"
+        },
+        {
+          "title": "박용진 규제합리화위 부위원장 “안전성 전제로 테슬라 FSD 국내 도입 허용해야”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12246763"
+        },
+        {
+          "title": "[NNA] 대만, 테슬라 'TAD' 일반 도로 시험 승인…2027년 판매 기대",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261230135607097"
+        }
+      ]
+    },
+    {
+      "title": "이서진",
+      "approx_traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231001400005"
+        },
+        {
+          "title": "'국민MC' 유재석, SBS서 9번째 대상... \"언젠가 조용히 사라지겠다\" [앵커리포트]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612311422133921_005.html"
+        },
+        {
+          "title": "이서진, 시상식 안 왔으면 어쩔 뻔..\"트로피 두 개\" 멋쩍은 웃음 [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MQ2TGMRYMJTGENLCG4YTKMLGGI/"
+        }
+      ]
+    },
+    {
+      "title": "담보 대출",
+      "approx_traffic": "500+",
+      "published": "Wed, 30 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "KB국민은행, 1월부터 모기지보험·대환대출 재개",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231050000002"
+        },
+        {
+          "title": "새해 은행 대출 문턱 낮아진다… 신용대출 한도 연소득까지 확대",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/31/45Y7U7L5LBCGVP3NPUX55TLDUY/"
+        },
+        {
+          "title": "은행권, 새해 중도상환수수료 다시 내린다…조기상환 부담 완화",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010012057"
         }
       ]
     }
