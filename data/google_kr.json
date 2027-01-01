@@ -1,209 +1,193 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-31T21:50:51+00:00",
+  "fetched_at": "2027-01-01T02:42:01+00:00",
   "items": [
     {
-      "title": "넥슨",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
-          "source": "디지털데일리",
-          "url": "https://m.ddaily.co.kr/page/view/2026123108150889218"
-        },
-        {
-          "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270"
-        },
-        {
-          "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
-          "source": "더게임스",
-          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866"
-        }
-      ]
-    },
-    {
-      "title": "new year's day",
+      "title": "김상환",
       "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 08:10:00 -0800",
+      "published": "Thu, 31 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
-          "source": "Gulf Coast News and Weather",
-          "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994"
+          "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612311200111"
         },
         {
-          "title": "Three US grocery store chains to close for New Year’s Day",
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html"
+          "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s"
         },
         {
-          "title": "Aldi opening hours over the New Year’s period",
-          "source": "Newswav",
-          "url": "https://newswav.com/article/aldi-opening-hours-over-the-new-year-s-period-A2612_t4akVk"
-        }
-      ]
-    },
-    {
-      "title": "새해 첫날",
-      "approx_traffic": "200000+",
-      "published": "Thu, 31 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547"
-        },
-        {
-          "title": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
+          "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101008700054"
-        },
-        {
-          "title": "[뉴스7 헤드라인]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753201"
+          "url": "https://www.yna.co.kr/view/MYH20261231008000038"
         }
       ]
     },
     {
-      "title": "주가",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 07:30:00 -0800",
-      "news": [
-        {
-          "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
-        },
-        {
-          "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/"
-        },
-        {
-          "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096"
-        }
-      ]
-    },
-    {
-      "title": "멜론",
+      "title": "여자 월드컵",
       "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 07:30:00 -0800",
+      "published": "Thu, 31 Dec 2026 17:20:00 -0800",
       "news": [
         {
-          "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12246671"
-        },
-        {
-          "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856149"
-        },
-        {
-          "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
+          "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/"
+          "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/"
+        },
+        {
+          "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044"
+        },
+        {
+          "title": "학교에서 성인까지…넓어지는 한국 여자 생활축구의 무대",
+          "source": "유스연합",
+          "url": "https://www.youthassembly.kr/news/1092796"
         }
       ]
     },
     {
-      "title": "이상미",
-      "approx_traffic": "1000+",
-      "published": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "title": "대구신문",
+      "approx_traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 17:10:00 -0800",
       "news": []
     },
     {
-      "title": "이찬원",
-      "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
-        },
-        {
-          "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2667350"
-        },
-        {
-          "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12247555"
-        }
-      ]
+      "title": "용인반도체클러스터",
+      "approx_traffic": "500+",
+      "published": "Thu, 31 Dec 2026 17:00:00 -0800",
+      "news": []
     },
     {
-      "title": "디스패치",
-      "approx_traffic": "1000+",
-      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
-      "news": [
-        {
-          "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12246832"
-        },
-        {
-          "title": "디스패치 '2027년 1월 1일 열애설' 3년 연속 침묵 깰까?",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797399"
-        },
-        {
-          "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=466252"
-        }
-      ]
-    },
-    {
-      "title": "이도현",
+      "title": "신춘문예",
       "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "published": "Thu, 31 Dec 2026 17:00:00 -0800",
       "news": [
         {
-          "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+          "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701010600035"
+        },
+        {
+          "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2"
+        },
+        {
+          "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/"
-        },
-        {
-          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
-        },
-        {
-          "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1"
+          "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/"
         }
       ]
     },
     {
-      "title": "황정음",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "title": "뉴올리언스 대 la 레이커스",
+      "approx_traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 16:50:00 -0800",
       "news": [
         {
-          "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20133108"
+          "title": "Lakers vs. Pelicans Preview: Last game of the year",
+          "source": "Silver Screen and Roll",
+          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson"
         },
         {
-          "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+          "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns"
+        },
+        {
+          "title": "Lakers' Walker Kessler Update Could Open Door for Rookie's First NBA Start",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/lakers-walker-kessler-could-open-200229367.html"
+        }
+      ]
+    },
+    {
+      "title": "어벤져 스 둠스 데이",
+      "approx_traffic": "100+",
+      "published": "Thu, 31 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101026000005"
+        },
+        {
+          "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860"
+        },
+        {
+          "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "title": "인천국제공항",
+      "approx_traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12246625"
+          "url": "https://www.mk.co.kr/news/society/12247481"
         },
         {
-          "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261230015354191"
+          "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231134400065"
+        },
+        {
+          "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1"
+        }
+      ]
+    },
+    {
+      "title": "김준수",
+      "approx_traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911"
+        },
+        {
+          "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856645"
+        },
+        {
+          "title": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/"
+        }
+      ]
+    },
+    {
+      "title": "올림픽선수기자촌아파트",
+      "approx_traffic": "100+",
+      "published": "Thu, 31 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12246908"
+        },
+        {
+          "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+          "source": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026123009353812630"
+        },
+        {
+          "title": "올림픽선수촌 상가 분리 가능…단독 재건축 속도",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1218654"
         }
       ]
     }
