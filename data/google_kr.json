@@ -1,193 +1,188 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2027-01-01T02:42:01+00:00",
+  "fetched_at": "2027-01-01T10:15:39+00:00",
   "items": [
     {
-      "title": "김상환",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 17:30:00 -0800",
+      "title": "음악회",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:50:00 -0800",
       "news": [
         {
-          "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612311200111"
+          "title": "정미년, 1월 인천 문화나들이",
+          "source": "기호일보",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672"
         },
         {
-          "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s"
-        },
-        {
-          "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261231008000038"
+          "title": "대전시립교향악단, ‘신년음악회’ 개최",
+          "source": "뉴스미터",
+          "url": "https://newsmeter.co.kr/article/1011316"
         }
       ]
     },
     {
-      "title": "여자 월드컵",
+      "title": "최주환",
       "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 17:20:00 -0800",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
       "news": [
         {
-          "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/"
+          "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20270101000191"
         },
         {
-          "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
+          "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
           "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044"
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006"
         },
         {
-          "title": "학교에서 성인까지…넓어지는 한국 여자 생활축구의 무대",
-          "source": "유스연합",
-          "url": "https://www.youthassembly.kr/news/1092796"
+          "title": "“다가올 2027년에는 또 어떤 시간들이 기다리고 있을지 모르겠지만…” 8월 이후 1군에서 사라진 최주환의 먹먹한 연말 인사",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261230141033749"
         }
       ]
     },
     {
-      "title": "대구신문",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 17:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "용인반도체클러스터",
+      "title": "이투데이",
       "approx_traffic": "500+",
-      "published": "Thu, 31 Dec 2026 17:00:00 -0800",
+      "published": "Fri, 1 Jan 2027 00:10:00 -0800",
       "news": []
     },
     {
-      "title": "신춘문예",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 17:00:00 -0800",
+      "title": "광주광역시",
+      "approx_traffic": "500+",
+      "published": "Fri, 1 Jan 2027 00:00:00 -0800",
       "news": [
         {
-          "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202701010600035"
-        },
-        {
-          "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2"
-        },
-        {
-          "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/"
-        }
-      ]
-    },
-    {
-      "title": "뉴올리언스 대 la 레이커스",
-      "approx_traffic": "1000+",
-      "published": "Thu, 31 Dec 2026 16:50:00 -0800",
-      "news": [
-        {
-          "title": "Lakers vs. Pelicans Preview: Last game of the year",
-          "source": "Silver Screen and Roll",
-          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson"
-        },
-        {
-          "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns"
-        },
-        {
-          "title": "Lakers' Walker Kessler Update Could Open Door for Rookie's First NBA Start",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-walker-kessler-could-open-200229367.html"
-        }
-      ]
-    },
-    {
-      "title": "어벤져 스 둠스 데이",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101026000005"
-        },
-        {
-          "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
+          "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860"
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751"
         },
         {
-          "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "title": "인천국제공항",
-      "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12247481"
-        },
-        {
-          "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+          "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231134400065"
+          "url": "https://www.yna.co.kr/view/AKR20261231073800062"
         },
         {
-          "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1"
+          "title": "철원사랑상품권 새해부터 구매 할인율 12%→13% 상향",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1226268"
         }
       ]
     },
     {
-      "title": "김준수",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 16:20:00 -0800",
+      "title": "레알 마드리드 cf",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:00:00 -0800",
       "news": [
         {
-          "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
-          "source": "대한민국 대표 공영미디어 KBS",
-          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911"
-        },
-        {
-          "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+          "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
           "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856645"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856726"
         },
         {
-          "title": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/"
+          "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257"
+        },
+        {
+          "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202701010835003"
         }
       ]
     },
     {
-      "title": "올림픽선수기자촌아파트",
-      "approx_traffic": "100+",
-      "published": "Thu, 31 Dec 2026 16:20:00 -0800",
+      "title": "아버지",
+      "approx_traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 23:50:00 -0800",
       "news": [
         {
-          "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+          "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12246908"
+          "url": "https://www.mk.co.kr/news/economy/12247683"
         },
         {
-          "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
-          "source": "MTN 머니투데이방송",
-          "url": "https://news.mtn.co.kr/article/2026123009353812630"
+          "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431"
         },
         {
-          "title": "올림픽선수촌 상가 분리 가능…단독 재건축 속도",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1218654"
+          "title": "월급 350만원인데 은퇴하면 月520만원?…“세 가지만 하면 됩니다”",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02374726645683112&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "title": "대한민국의 국회의장",
+      "approx_traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "장동혁",
+      "approx_traffic": "500+",
+      "published": "Thu, 31 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "오세훈 \"저부터 통합과 화합에 앞장‥갈등과 반목 안 돼\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2027/politics/article/10004672_36911.html"
+        },
+        {
+          "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8754101"
+        },
+        {
+          "title": "[동정] 오세훈 서울시장, 쪽방주민 위한 '동행식당' 방문",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101060800004"
+        }
+      ]
+    },
+    {
+      "title": "김밥",
+      "approx_traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230022800030"
+        },
+        {
+          "title": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701010724001"
+        },
+        {
+          "title": "대표 외식메뉴 김밥, 가격 상승률 1위",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20270101_0002340103&provider_id=&cID=&type=photoMain&catg=&idx=7"
+        }
+      ]
+    },
+    {
+      "title": "대동모빌리티",
+      "approx_traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1226272"
+        },
+        {
+          "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102"
+        },
+        {
+          "title": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+          "source": "영남일보",
+          "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710"
         }
       ]
     }
