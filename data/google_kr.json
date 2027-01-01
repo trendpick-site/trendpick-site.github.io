@@ -1,188 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2027-01-01T10:15:39+00:00",
+  "fetched_at": "2027-01-01T18:31:05+00:00",
   "items": [
     {
-      "title": "음악회",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 00:50:00 -0800",
-      "news": [
-        {
-          "title": "정미년, 1월 인천 문화나들이",
-          "source": "기호일보",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672"
-        },
-        {
-          "title": "대전시립교향악단, ‘신년음악회’ 개최",
-          "source": "뉴스미터",
-          "url": "https://newsmeter.co.kr/article/1011316"
-        }
-      ]
-    },
-    {
-      "title": "최주환",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
-      "news": [
-        {
-          "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20270101000191"
-        },
-        {
-          "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006"
-        },
-        {
-          "title": "“다가올 2027년에는 또 어떤 시간들이 기다리고 있을지 모르겠지만…” 8월 이후 1군에서 사라진 최주환의 먹먹한 연말 인사",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261230141033749"
-        }
-      ]
-    },
-    {
-      "title": "이투데이",
+      "title": "엄지성",
       "approx_traffic": "500+",
-      "published": "Fri, 1 Jan 2027 00:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "광주광역시",
-      "approx_traffic": "500+",
-      "published": "Fri, 1 Jan 2027 00:00:00 -0800",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
       "news": [
         {
-          "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751"
-        },
-        {
-          "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231073800062"
-        },
-        {
-          "title": "철원사랑상품권 새해부터 구매 할인율 12%→13% 상향",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1226268"
-        }
-      ]
-    },
-    {
-      "title": "레알 마드리드 cf",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 00:00:00 -0800",
-      "news": [
-        {
-          "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856726"
-        },
-        {
-          "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257"
-        },
-        {
-          "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202701010835003"
-        }
-      ]
-    },
-    {
-      "title": "아버지",
-      "approx_traffic": "1000+",
-      "published": "Thu, 31 Dec 2026 23:50:00 -0800",
-      "news": [
-        {
-          "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/economy/12247683"
-        },
-        {
-          "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431"
-        },
-        {
-          "title": "월급 350만원인데 은퇴하면 月520만원?…“세 가지만 하면 됩니다”",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02374726645683112&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "title": "대한민국의 국회의장",
-      "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 23:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "장동혁",
-      "approx_traffic": "500+",
-      "published": "Thu, 31 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "오세훈 \"저부터 통합과 화합에 앞장‥갈등과 반목 안 돼\"",
+          "title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2027/politics/article/10004672_36911.html"
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html"
         },
         {
-          "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8754101"
-        },
-        {
-          "title": "[동정] 오세훈 서울시장, 쪽방주민 위한 '동행식당' 방문",
+          "title": "스완지 감독 \"월드클래스처럼 뛰는 엄지성, 팀 떠나지 않을 것\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101060800004"
+          "url": "https://www.yna.co.kr/view/AKR20261231055100007"
+        },
+        {
+          "title": "'7G 6골 2도움' 엄지성, 새해 첫 경기부터 골 폭발…스완지 5경기 무승 탈출",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20270102000003"
         }
       ]
     },
     {
-      "title": "김밥",
-      "approx_traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
+      "title": "al-nassr vs al-hilal",
+      "approx_traffic": "500+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
       "news": [
         {
-          "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230022800030"
+          "title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/editions/english/post/1220745"
         },
         {
-          "title": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202701010724001"
+          "title": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33"
         },
         {
-          "title": "대표 외식메뉴 김밥, 가격 상승률 1위",
-          "source": "뉴시스",
-          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20270101_0002340103&provider_id=&cID=&type=photoMain&catg=&idx=7"
+          "title": "Taib Highlights Al Hilal Depth and Names Summerville and Felix",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/taib-al-hilal-summerville-felix"
         }
       ]
     },
     {
-      "title": "대동모빌리티",
+      "title": "종합병원",
       "approx_traffic": "200+",
-      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
       "news": [
         {
-          "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1226272"
+          "title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230142200056"
         },
         {
-          "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102"
+          "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/kangwon/6404393"
         },
         {
-          "title": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
-          "source": "영남일보",
-          "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710"
+          "title": "우상호 “정은경 복지부 장관에 강릉아산병원 3년간 지원 유지 노력 약속받아”",
+          "source": "강원일보",
+          "url": "https://www.kwnews.co.kr/article/20261229501496"
+        }
+      ]
+    },
+    {
+      "title": "롯데하이마트",
+      "approx_traffic": "500+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "news": [
+        {
+          "title": "삼성스토어 모바일, ‘삼세페’ 맞춰 트레이더스 20개점 동시 오픈",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261231/135297041/1"
+        },
+        {
+          "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261228082143"
+        },
+        {
+          "title": "\"갤럭시Z폴드8 107만원에\"…롯데하이마트, 새해 첫 세일",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261230000145"
+        }
+      ]
+    },
+    {
+      "title": "알나스르 대 알힐랄",
+      "approx_traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 08:00:00 -0800",
+      "news": [
+        {
+          "title": "[사우디 리그] 호날두, 슈팅으로 워밍업",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798865"
+        },
+        {
+          "title": "공식: 알 힐랄, 시모네 인자기 리야드 더비 복귀 확정",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100113951"
+        },
+        {
+          "title": "사우디 프로 리그 알나스르 대 알힐랄 축구 예측",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/the-thao/nhan-dinh-bong-da-al-nassr-vs-al-hilal-tai-giai-saudi-pro-league-1826229.ldo"
+        }
+      ]
+    },
+    {
+      "title": "배준호",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:30:00 -0800",
+      "news": [
+        {
+          "title": "초대박! 韓 축구 이끌 '미래' 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나…\"리옹이 영입 경쟁 선두\"",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8E%E1%85%A9%E1%84%83%E1%85%A2%E1%84%87%E1%85%A1%E1%86%A8-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%87%E1%85%A2%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%84%8F%E1%85%B3-%E1%84%84%E1%85%A5%E1%84%82%E1%85%A1-%E1%84%86%E1%85%A1%E1%84%8E%E1%85%B5%E1%86%B7%E1%84%82%E1%85%A2-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%87%E1%85%B5%E1%86%A8-%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%84%82%E1%85%A1--%E1%84%85%E1%85%B5%E1%84%8B%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%83%E1%85%AE/bltd0a5c9405f3ecc96"
+        },
+        {
+          "title": "\"배준호 이미 리옹행 동의\" 韓 축구, 2027년 1호 빅리거 뜬다! '프랑스 최고 명문'이 부른다...\"영입 작업 속도 낼 계획\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/31/GYYDSOJQMFSTONTCGAZDQODDMM/"
+        },
+        {
+          "title": "\"배준호, 최정상급 선수 될 것\" 英 감독 극찬 터졌다! 15경기 만에 침묵 깬 韓 기대주에 \"정말 오랫동안 이야기해 왔다\"",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261229221141286"
+        }
+      ]
+    },
+    {
+      "title": "챔피언십",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:50:00 -0800",
+      "news": [
+        {
+          "title": "2027년 AFC U17 챔피언십 추첨일이 확정되었습니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/chot-thoi-diem-boc-tham-vck-u17-chau-a-2027"
+        },
+        {
+          "title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html"
+        },
+        {
+          "title": "스완지 감독 \"월드클래스처럼 뛰는 엄지성, 팀 떠나지 않을 것\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231055100007"
+        }
+      ]
+    },
+    {
+      "title": "브리스틀 시티 대 웨스트 햄",
+      "approx_traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "news": [
+        {
+          "title": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt"
+        },
+        {
+          "title": "Live Commentary - Burnley vs Sheff Utd | 01.01.2027",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788"
+        },
+        {
+          "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        }
+      ]
+    },
+    {
+      "title": "네옴 sc 대 알아흘리 사우디",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Video: Neom snatch a dramatic late draw against Al-Ahli and tighten the noose on Bosic",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-neom-snatch-a-dramatic-late-draw-against-al-ahli-and-tighten-the-noose-on-bosic/blt48162d76a1980624"
+        },
+        {
+          "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/article/100114019"
+        },
+        {
+          "title": "Al Ahli Chase Top Three as NEOM Host Saudi Pro League Clash",
+          "source": "www.suaralandak.co.id",
+          "url": "https://www.suaralandak.co.id/en/al-ahli-neom-saudi-clash"
+        }
+      ]
+    },
+    {
+      "title": "스완지 시티 대 찰턴",
+      "approx_traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Swansea City 3-1 Charlton Athletic: Freyr Alexandersson claims first Swans home win",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm4gg348r84lt"
+        },
+        {
+          "title": "Swansea City 3-1 Charlton Athletic: Zan Vipotnik nets as Swans cruise past Addicks",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13628869/swansea-city-3-1-charlton-athletic-zan-vipotnik-nets-as-swans-cruise-past-addicks"
+        },
+        {
+          "title": "Preview: Swansea City vs Charlton Athletic - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-charlton-prediction-team-news-lineups_612108.html"
         }
       ]
     }
