@@ -1,225 +1,188 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2027-01-02T00:09:29+00:00",
+  "fetched_at": "2027-01-02T06:01:22+00:00",
   "items": [
     {
-      "title": "삼성 라이온즈",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
-      "news": [
-        {
-          "title": "10승 투수 없이 우승한 삼성, 내년엔 최강 ‘선발야구’ 시동",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750476"
-        },
-        {
-          "title": "삼성 이 정도면 반칙 수준인데…외국인 투수가 3명? 가성비까지? \"오러클린 너무 훌륭해\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028077"
-        },
-        {
-          "title": "역대급으로 재미 없던 한국시리즈?…어쩌죠, 삼성 야구는 좀 더 재미없어질 예정입니다만",
-          "source": "MHN스포츠",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1759600"
-        }
-      ]
-    },
-    {
-      "title": "그냥사람친구",
-      "approx_traffic": "100+",
-      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
-      "news": [
-        {
-          "title": "“1등 때문 일부러 사고냈냐”..이서진, ‘리틀 한지민’ 정연 의심에 억울 (‘그사친’)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MI3TIM3EMNRGCYJUGYYDSMRSMQ/"
-        },
-        {
-          "title": "트와이스 정연, 벨기에서 팬 만났다..패스 당한 주헌 “너가 더 슈퍼스타” (‘그냥사람친구’)",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20270101040245052"
-        },
-        {
-          "title": "이서진, 한지민 앞서 무릎 꿇었다…무슨 일?",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20270101/135304494/1"
-        }
-      ]
-    },
-    {
-      "title": "두나무",
-      "approx_traffic": "100+",
-      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
-      "news": [
-        {
-          "title": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/opinion/desk/2027/01/01/M3U3T6ZENZDZLH7ANY2PREVE7U/"
-        },
-        {
-          "title": "네이버·두나무 결합 불허 후폭풍…여당 의원·前 금감원장도 쓴소리",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202701020701072850"
-        },
-        {
-          "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1226612"
-        }
-      ]
-    },
-    {
-      "title": "안세영",
-      "approx_traffic": "1000+",
-      "published": "Fri, 1 Jan 2027 14:50:00 -0800",
-      "news": [
-        {
-          "title": "'안세영 라이벌, 15점제 첫 우승!' 미야자키 토모카, 일본배드민턴 선수권 2년 만에 정상",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/sports_general/2027/01/01/MJQWMNRUMVQWEMLDGQYWMOJYGM/"
-        },
-        {
-          "title": "‘빠르고 강렬하게’ 거세지는 스포츠의 쇼츠화 [유병철의 스포츠 렉시오]",
-          "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/sports/2408005.htm"
-        },
-        {
-          "title": "57연승에도 만족 못 한 안세영…15점제 시대, 다시 기록 사냥",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202701010707221351"
-        }
-      ]
-    },
-    {
-      "title": "이란",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 14:50:00 -0800",
-      "news": [
-        {
-          "title": "미·이스라엘, 테헤란 등 이란 전역 공습… \"모즈타바 암살 시도\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2027/01/02/OSCJQ27UKBEMRADBC57GBFLY3Q/"
-        },
-        {
-          "title": "[속보]美, 이란 공습 재개…트럼프 “에너지 시설 공격땐 초토화”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20270102/135304869/1"
-        },
-        {
-          "title": "英, 이란 공관 직원들 일시철수…버넘 총리, 긴급 안보회의 소집(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270102003551085"
-        }
-      ]
-    },
-    {
-      "title": "sk하이닉스",
-      "approx_traffic": "5000+",
-      "published": "Fri, 1 Jan 2027 14:40:00 -0800",
-      "news": [
-        {
-          "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1226647"
-        },
-        {
-          "title": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261231000207"
-        },
-        {
-          "title": "‘SK의 심장’ 서린빌딩, 하이닉스 들어오고 이노베이션 떠난다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/industry-company/2026/12/31/T4AJBNRRUBD5ZGECXMDDUWQWD4/"
-        }
-      ]
-    },
-    {
-      "title": "kf-21 보라매",
+      "title": "대구 한국가스공사 대 수원 kt",
       "approx_traffic": "500+",
-      "published": "Fri, 1 Jan 2027 14:40:00 -0800",
-      "news": [
-        {
-          "title": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html"
-        },
-        {
-          "title": "강신철, 국방장관 최초로 전투기 지휘비행…새해 대비태세 점검(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101038751504"
-        },
-        {
-          "title": "KAI, KF-21 양산 8호기 공군에 인도…첫해 목표 달성",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261231000132"
-        }
-      ]
+      "published": "Fri, 1 Jan 2027 20:50:00 -0800",
+      "news": []
     },
     {
-      "title": "광장시장",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 14:30:00 -0800",
-      "news": [
-        {
-          "title": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202701011023591460"
-        },
-        {
-          "title": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12247649"
-        },
-        {
-          "title": "화장실 앞 바닥에 식재료 발로 '꾹꾹'…광장시장 또 논란",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2027/01/01/2026123123084383770"
-        }
-      ]
-    },
-    {
-      "title": "해병대",
+      "title": "고양 소노 대 부산 kcc",
       "approx_traffic": "1000+",
-      "published": "Fri, 1 Jan 2027 14:20:00 -0800",
+      "published": "Fri, 1 Jan 2027 20:40:00 -0800",
       "news": [
         {
-          "title": "해병 작전은 해병에게…‘준4군’ 본격화",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753703"
+          "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
+          "source": "바스켓코리아",
+          "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396"
         },
         {
-          "title": "해병1사단 작전통제권, 육군서 해병대로 전환…'준4군체제' 일환",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231044100504"
+          "title": "[AI프리뷰] 2일 KBL 고양 소노-부산 KCC전...소노, KCC 상대 홈 4연승 도전",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20270101000163"
         },
         {
-          "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
-          "source": "경북매일",
-          "url": "https://www.kbmaeil.com/article/20261231500138"
+          "title": "‘이재도 복귀’ 소노 vs ‘허훈 3주 부상’ KCC…사령탑은 입 모아 “부상 선수 더 안 나왔으면” [SS고양in]",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1660174"
         }
       ]
     },
     {
-      "title": "김세진",
+      "title": "한화솔루션",
       "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 14:20:00 -0800",
+      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "청년",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
       "news": [
         {
-          "title": "V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/"
+          "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231103900052"
         },
         {
-          "title": "오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승",
+          "title": "여주시-LH, 2028년 착공…고령자 100호·청년 200호 특화주택 조성",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340587"
+        },
+        {
+          "title": "하남시, 교산 청년특화주택 208세대 조성… 국비 8억 원 확보",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798463"
+        }
+      ]
+    },
+    {
+      "title": "최정훈",
+      "approx_traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "news": [
+        {
+          "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20270101160724047"
+        },
+        {
+          "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780"
+        },
+        {
+          "title": "‘그냥사람친구’, 벨기에 초콜릿 건 사진 콘테스트",
+          "source": "비즈엔터",
+          "url": "https://enter.etoday.co.kr/news/view/307485"
+        }
+      ]
+    },
+    {
+      "title": "정전",
+      "approx_traffic": "100+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "news": [
+        {
+          "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270102041000065"
+        },
+        {
+          "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447"
+        },
+        {
+          "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20270102580064"
+        }
+      ]
+    },
+    {
+      "title": "moab",
+      "approx_traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "news": [
+        {
+          "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes"
+        },
+        {
+          "title": "IDF announces strikes targeting Iran’s ballistic missile and air defense capabilities",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/"
+        },
+        {
+          "title": "Live updates: US and Israel launch fresh strikes against Iran as unpopular war intensifies",
+          "source": "AP News",
+          "url": "https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027"
+        }
+      ]
+    },
+    {
+      "title": "국채",
+      "approx_traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
+      "news": [
+        {
+          "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html"
+        },
+        {
+          "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20270101000061"
+        },
+        {
+          "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20133451"
+        }
+      ]
+    },
+    {
+      "title": "불",
+      "approx_traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "news": [
+        {
+          "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20270102/135304310/2"
+          "url": "https://www.donga.com/news/Society/article/all/20270102/135305151/1"
         },
         {
-          "title": "기뻐하는 최가은",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20270101_0021583190"
+          "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102131252g5i"
+        },
+        {
+          "title": "도박판서 날린 1000만원에 앙심 품고 불 지르려 한 50대",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/gwangju-jeonnam/6405624"
+        }
+      ]
+    },
+    {
+      "title": "자산",
+      "approx_traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 18:10:00 -0800",
+      "news": [
+        {
+          "title": "[2026결산②] 가상자산 과세 네번째 유예",
+          "source": "디지털애셋",
+          "url": "https://www.digitalasset.works/news/articleView.html?idxno=45228"
+        },
+        {
+          "title": "UAE 거래소 새해부터 세무정보 수집…2028년 첫 교환",
+          "source": "코인리더스",
+          "url": "https://www.coinreaders.com/282264"
         }
       ]
     }
